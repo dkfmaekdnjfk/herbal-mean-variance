@@ -1,0 +1,4098 @@
+[
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 1.9918807416331152
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0,
+    "se": 1.731290462824383
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0.5,
+    "se": 1.241786347699689
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 1.0,
+    "se": 0.2944486372867095
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 7.743914456598234
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0,
+    "se": 6.786027311075801
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0.5,
+    "se": 5.017280139677274
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 1.0,
+    "se": 2.072687466390756
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 4.299436655604494
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0,
+    "se": 3.894954000584175
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0.5,
+    "se": 3.1935768870239114
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 1.0,
+    "se": 2.2863070659909184
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 6.160436492471761
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0,
+    "se": 5.8203837216000345
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0.5,
+    "se": 5.269316843766371
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 1.0,
+    "se": 4.653443169668384
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": -0.3333333333333333,
+    "se": 4.129550688499766
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0,
+    "se": 3.801968788228892
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0.5,
+    "se": 3.249251195788552
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 1.0,
+    "se": 2.5807557032776276
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "both_increase",
+    "assumed_rho": -0.3333333333333333,
+    "se": 6.307916542814364
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "both_increase",
+    "assumed_rho": 0,
+    "se": 5.881544581712075
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "both_increase",
+    "assumed_rho": 0.5,
+    "se": 5.176552907099472
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "both_increase",
+    "assumed_rho": 1.0,
+    "se": 4.358994532381675
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": -0.3333333333333333,
+    "se": 10.8220572084157
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0,
+    "se": 9.372785071684937
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0.5,
+    "se": 6.629281006765868
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 1.0,
+    "se": 0.21361959960017524
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "interaction",
+    "assumed_rho": -0.3333333333333333,
+    "se": 7.970503957299899
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "interaction",
+    "assumed_rho": 0,
+    "se": 7.003394415091394
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "interaction",
+    "assumed_rho": 0.5,
+    "se": 5.227373464114969
+  },
+  {
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "comparison": "interaction",
+    "assumed_rho": 1.0,
+    "se": 2.3671361036774656
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 4.97081705781074
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0,
+    "se": 4.3149121273401
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0.5,
+    "se": 3.0793884674287737
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 1.0,
+    "se": 0.588897274573419
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 2.618606499648238
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0,
+    "se": 2.522941405053501
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0.5,
+    "se": 2.3722211813684937
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 1.0,
+    "se": 2.2112515309962664
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 2.854096471156269
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0,
+    "se": 2.758175725608021
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0.5,
+    "se": 2.607687353448134
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 1.0,
+    "se": 2.4479651413640133
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 4.789677558156823
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0,
+    "se": 4.168472941817742
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0.5,
+    "se": 3.0048128061494945
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 1.0,
+    "se": 0.8256108849411647
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": -0.3333333333333333,
+    "se": 3.44067822771422
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0,
+    "se": 3.3442986310037166
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0.5,
+    "se": 3.1942813484934813
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 1.0,
+    "se": 3.0368624159374313
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "both_increase",
+    "assumed_rho": -0.3333333333333333,
+    "se": 4.287245943234161
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "both_increase",
+    "assumed_rho": 0,
+    "se": 3.7147498794221216
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "both_increase",
+    "assumed_rho": 0.5,
+    "se": 2.632052431088712
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "both_increase",
+    "assumed_rho": 1.0,
+    "se": 0.23671361036774713
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": -0.3333333333333333,
+    "se": 3.4096122294999405
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0,
+    "se": 3.7611390118774746
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0.5,
+    "se": 4.234056368700508
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 1.0,
+    "se": 4.659216672360279
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "interaction",
+    "assumed_rho": -0.3333333333333333,
+    "se": 5.69510803721541
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "interaction",
+    "assumed_rho": 0,
+    "se": 4.99836973422335
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "interaction",
+    "assumed_rho": 0.5,
+    "se": 3.7158937910907337
+  },
+  {
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "comparison": "interaction",
+    "assumed_rho": 1.0,
+    "se": 1.6223542564228486
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 2.7978622791934082
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0,
+    "se": 2.4251254263096027
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0.5,
+    "se": 1.7207653336040138
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 1.0,
+    "se": 0.20207259421636942
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 1.494356048604214
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0,
+    "se": 1.3102798683233035
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0.5,
+    "se": 0.9707900562600202
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 1.0,
+    "se": 0.4099186911246342
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 2.4197245022247196
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0,
+    "se": 2.124931371440813
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0.5,
+    "se": 1.5829508309904428
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 1.0,
+    "se": 0.704367328411343
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 1.9577878672964886
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0,
+    "se": 1.7557714353905334
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0.5,
+    "se": 1.3990830330374724
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 1.0,
+    "se": 0.9122134253196087
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": -0.3333333333333333,
+    "se": 2.239173954832451
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0,
+    "se": 1.9553772014626742
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0.5,
+    "se": 1.4275503493747603
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 1.0,
+    "se": 0.5022947341949746
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "both_increase",
+    "assumed_rho": -0.3333333333333333,
+    "se": 2.149157457651202
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "both_increase",
+    "assumed_rho": 0,
+    "se": 1.9428244044860736
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "both_increase",
+    "assumed_rho": 0.5,
+    "se": 1.5836982035728904
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "both_increase",
+    "assumed_rho": 1.0,
+    "se": 1.1142860195359778
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": -0.3333333333333333,
+    "se": 3.3996257964010623
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0,
+    "se": 2.9478410178750596
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0.5,
+    "se": 2.0948110495539525
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 1.0,
+    "se": 0.2944486372867065
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "interaction",
+    "assumed_rho": -0.3333333333333333,
+    "se": 3.1806218818896967
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "interaction",
+    "assumed_rho": 0,
+    "se": 2.7564590812610783
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "interaction",
+    "assumed_rho": 0.5,
+    "se": 1.9546440426157732
+  },
+  {
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "comparison": "interaction",
+    "assumed_rho": 1.0,
+    "se": 0.20784609690826344
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 3.4591890507587015
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0,
+    "se": 3.023270855657274
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0.5,
+    "se": 2.213918095443762
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 1.0,
+    "se": 0.8140638795573724
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 2.6413716975171146
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0,
+    "se": 2.344497103147425
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0.5,
+    "se": 1.8100828710310475
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 1.0,
+    "se": 1.0276834791575338
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 3.096254009103402
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0,
+    "se": 2.688822542799481
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0.5,
+    "se": 1.922038848029179
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 1.0,
+    "se": 0.3983716857408424
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 3.0301228431277245
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0,
+    "se": 2.721592670967988
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0.5,
+    "se": 2.178347997910343
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 1.0,
+    "se": 1.4433756729740643
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": -0.3333333333333333,
+    "se": 3.7600472810266035
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0,
+    "se": 3.2629230249374053
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0.5,
+    "se": 2.3258833447387968
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 1.0,
+    "se": 0.415692193816529
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "both_increase",
+    "assumed_rho": -0.3333333333333333,
+    "se": 2.2777644986062784
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "both_increase",
+    "assumed_rho": 0,
+    "se": 1.9975401539560267
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "both_increase",
+    "assumed_rho": 0.5,
+    "se": 1.4809118812407442
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "both_increase",
+    "assumed_rho": 1.0,
+    "se": 0.6293117934166922
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": -0.3333333333333333,
+    "se": 5.285740776424394
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0,
+    "se": 4.632785339296436
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0.5,
+    "se": 3.4275598706173853
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 1.0,
+    "se": 1.426055164898376
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "interaction",
+    "assumed_rho": -0.3333333333333333,
+    "se": 4.287784975952036
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "interaction",
+    "assumed_rho": 0,
+    "se": 3.825811460766635
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "interaction",
+    "assumed_rho": 0.5,
+    "se": 3.0024045918785385
+  },
+  {
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "comparison": "interaction",
+    "assumed_rho": 1.0,
+    "se": 1.8417473587149067
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 236.3450866847035
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0,
+    "se": 204.82919713751747
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0.5,
+    "se": 145.25494828060076
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 1.0,
+    "se": 15.588457268119896
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 133.86020900758953
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0,
+    "se": 116.31709533283002
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0.5,
+    "se": 83.3446658961048
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 1.0,
+    "se": 19.052558883257674
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 202.04619933734628
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0,
+    "se": 177.63257959432255
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0.5,
+    "se": 132.850793499073
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 1.0,
+    "se": 61.19912853410034
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 174.68447746341593
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0,
+    "se": 154.6975543870469
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0.5,
+    "se": 118.5594084555643
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 1.0,
+    "se": 64.66323014923809
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": -0.3333333333333333,
+    "se": 188.05761528496174
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0,
+    "se": 164.4516139578245
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0.5,
+    "se": 120.67449330050378
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 1.0,
+    "se": 45.61067126598044
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "both_increase",
+    "assumed_rho": -0.3333333333333333,
+    "se": 189.13927848722133
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "both_increase",
+    "assumed_rho": 0,
+    "se": 168.64262015674842
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "both_increase",
+    "assumed_rho": 0.5,
+    "se": 132.0618541946664
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "both_increase",
+    "assumed_rho": 1.0,
+    "se": 80.25168741735799
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": -0.3333333333333333,
+    "se": 285.8474729252959
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0,
+    "se": 248.44650665015735
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0.5,
+    "se": 178.1881028576263
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 1.0,
+    "se": 42.14656965084272
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "interaction",
+    "assumed_rho": -0.3333333333333333,
+    "se": 271.98447668121713
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "interaction",
+    "assumed_rho": 0,
+    "se": 235.5518343521584
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "interaction",
+    "assumed_rho": 0.5,
+    "se": 166.57830991258535
+  },
+  {
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "comparison": "interaction",
+    "assumed_rho": 1.0,
+    "se": 3.464101615137886
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 92.01630290334425
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0,
+    "se": 82.14012417813842
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0.5,
+    "se": 64.55230437405004
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 1.0,
+    "se": 39.83716857408418
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 67.77331497147105
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0,
+    "se": 59.00564944703741
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0.5,
+    "se": 42.59499188089292
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 1.0,
+    "se": 12.12435565298215
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 92.39047569960877
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0,
+    "se": 82.38527376499597
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0.5,
+    "se": 64.53164598345012
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 1.0,
+    "se": 39.25981830489455
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 67.339933669901
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0,
+    "se": 58.66287866558658
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0.5,
+    "se": 42.44211744639202
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 1.0,
+    "se": 12.701705922171772
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": -0.3333333333333333,
+    "se": 57.04092098368212
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0,
+    "se": 49.399730093729595
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0.5,
+    "se": 34.93326972004386
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 1.0,
+    "se": 0.5773502691895601
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "both_increase",
+    "assumed_rho": -0.3333333333333333,
+    "se": 100.69260151570224
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "both_increase",
+    "assumed_rho": 0,
+    "se": 88.25153445313761
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "both_increase",
+    "assumed_rho": 0.5,
+    "se": 65.28654787422394
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "both_increase",
+    "assumed_rho": 1.0,
+    "se": 27.135462651912412
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": -0.3333333333333333,
+    "se": 126.96237412889081
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0,
+    "se": 112.91442187190556
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0.5,
+    "se": 87.72114910328068
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 1.0,
+    "se": 51.3841739578767
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "interaction",
+    "assumed_rho": -0.3333333333333333,
+    "se": 112.86373298018377
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "interaction",
+    "assumed_rho": 0,
+    "se": 101.13687095548619
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "interaction",
+    "assumed_rho": 0.5,
+    "se": 80.40107793638923
+  },
+  {
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "comparison": "interaction",
+    "assumed_rho": 1.0,
+    "se": 51.96152422706632
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 126.51218650127478
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0,
+    "se": 109.71478174491044
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0.5,
+    "se": 78.0085465403204
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 1.0,
+    "se": 11.547005383792502
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 181.64770543249062
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0,
+    "se": 170.86154238642078
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0.5,
+    "se": 153.26556473433075
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 1.0,
+    "se": 133.36791218280356
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 99.80146959505822
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0,
+    "se": 89.84616482261963
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0.5,
+    "se": 72.3901466591506
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 1.0,
+    "se": 49.074772881118186
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 202.85408001264796
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0,
+    "se": 182.09521318987674
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0.5,
+    "se": 145.50601362143078
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 1.0,
+    "se": 95.84014468547787
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": -0.3333333333333333,
+    "se": 88.94630090366009
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0,
+    "se": 79.28219640415284
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0.5,
+    "se": 62.02418882984283
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 1.0,
+    "se": 37.52776749732568
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "both_increase",
+    "assumed_rho": -0.3333333333333333,
+    "se": 210.29820097502815
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "both_increase",
+    "assumed_rho": 0,
+    "se": 186.93670943218544
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "both_increase",
+    "assumed_rho": 0.5,
+    "se": 145.0011494207316
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "both_increase",
+    "assumed_rho": 1.0,
+    "se": 84.29313930168536
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": -0.3333333333333333,
+    "se": 204.1742175474443
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0,
+    "se": 198.96398334036908
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0.5,
+    "se": 190.8821626030049
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 1.0,
+    "se": 182.44268506392172
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "interaction",
+    "assumed_rho": -0.3333333333333333,
+    "se": 219.03094657046879
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "interaction",
+    "assumed_rho": 0,
+    "se": 203.05417996190081
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "interaction",
+    "assumed_rho": 0.5,
+    "se": 176.3963340510983
+  },
+  {
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "comparison": "interaction",
+    "assumed_rho": 1.0,
+    "se": 144.91491756659607
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 150.28565393202965
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0,
+    "se": 130.47860616463785
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0.5,
+    "se": 93.18261640456336
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 1.0,
+    "se": 18.475208614068066
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 179.04934143041874
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0,
+    "se": 156.6056618814701
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0.5,
+    "se": 115.00144926623025
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 1.0,
+    "se": 43.87862045841155
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 138.14123207789916
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0,
+    "se": 119.65088103868409
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0.5,
+    "se": 84.6541985570316
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 1.0,
+    "se": 4.041451884327343
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 189.7960894105976
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0,
+    "se": 165.02626053651784
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0.5,
+    "se": 118.53410198475936
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 1.0,
+    "se": 29.44486372867088
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": -0.3333333333333333,
+    "se": 153.43293866268306
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0,
+    "se": 133.07266185559428
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0.5,
+    "se": 94.64847243000456
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 1.0,
+    "se": 14.433756729740665
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "both_increase",
+    "assumed_rho": -0.3333333333333333,
+    "se": 176.13473378196716
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "both_increase",
+    "assumed_rho": 0,
+    "se": 154.40746959479216
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "both_increase",
+    "assumed_rho": 0.5,
+    "se": 114.31972708154967
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "both_increase",
+    "assumed_rho": 1.0,
+    "se": 47.92007234273893
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": -0.3333333333333333,
+    "se": 266.94547924414996
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0,
+    "se": 232.0380715888379
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0.5,
+    "se": 166.4762245287096
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 1.0,
+    "se": 39.837168574084146
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "interaction",
+    "assumed_rho": -0.3333333333333333,
+    "se": 234.91464170819341
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "interaction",
+    "assumed_rho": 0,
+    "se": 203.8381711063951
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "interaction",
+    "assumed_rho": 0.5,
+    "se": 145.2503585767232
+  },
+  {
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "comparison": "interaction",
+    "assumed_rho": 1.0,
+    "se": 25.40341184434351
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.009428090415820633
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0,
+    "se": 0.008164965809277261
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0.5,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 1.0,
+    "se": 0.0
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.009428090415820633
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0,
+    "se": 0.008164965809277261
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0.5,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 1.0,
+    "se": 0.0
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.009428090415820633
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0,
+    "se": 0.008164965809277261
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0.5,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 1.0,
+    "se": 0.0
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.009428090415820633
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0,
+    "se": 0.008164965809277261
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0.5,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 1.0,
+    "se": 0.0
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.009428090415820633
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0,
+    "se": 0.008164965809277261
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0.5,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 1.0,
+    "se": 0.0
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "both_increase",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.009428090415820633
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 0,
+    "se": 0.008164965809277261
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 0.5,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 1.0,
+    "se": 0.0
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.016329931618554522
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0,
+    "se": 0.014142135623730952
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0.5,
+    "se": 0.01
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 1.0,
+    "se": 0.0
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "interaction",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.013333333333333334
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "interaction",
+    "assumed_rho": 0,
+    "se": 0.011547005383792516
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "interaction",
+    "assumed_rho": 0.5,
+    "se": 0.008164965809277261
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "comparison": "interaction",
+    "assumed_rho": 1.0,
+    "se": 0.0
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.023804761428476165
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0,
+    "se": 0.020816659994661327
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0.5,
+    "se": 0.015275252316519466
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 1.0,
+    "se": 0.005773502691896259
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.04760952285695233
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0,
+    "se": 0.041633319989322654
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0.5,
+    "se": 0.030550504633038933
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 1.0,
+    "se": 0.011547005383792518
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.04358898943540673
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0,
+    "se": 0.03872983346207417
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0.5,
+    "se": 0.03
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 1.0,
+    "se": 0.017320508075688773
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.029059326290271158
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0,
+    "se": 0.025819888974716113
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0.5,
+    "se": 0.02
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 1.0,
+    "se": 0.011547005383792516
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.04
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0,
+    "se": 0.03651483716701107
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0.5,
+    "se": 0.030550504633038933
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 1.0,
+    "se": 0.023094010767585032
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "both_increase",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.033166247903554
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 0,
+    "se": 0.028867513459481287
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 0.5,
+    "se": 0.020816659994661327
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 1.0,
+    "se": 0.005773502691896264
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.08504900548115382
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0,
+    "se": 0.07505553499465135
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0.5,
+    "se": 0.05686240703077327
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 1.0,
+    "se": 0.02886751345948129
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "interaction",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.053644923131436935
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "interaction",
+    "assumed_rho": 0,
+    "se": 0.04654746681256314
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "interaction",
+    "assumed_rho": 0.5,
+    "se": 0.033166247903554
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "comparison": "interaction",
+    "assumed_rho": 1.0,
+    "se": 0.005773502691896264
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.009428090415820633
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0,
+    "se": 0.008164965809277261
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0.5,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 1.0,
+    "se": 0.0
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.025603819159562027
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0,
+    "se": 0.02380476142847617
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0.5,
+    "se": 0.020816659994661327
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 1.0,
+    "se": 0.017320508075688773
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.025603819159562027
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0,
+    "se": 0.02380476142847617
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0.5,
+    "se": 0.020816659994661327
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 1.0,
+    "se": 0.017320508075688773
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.009428090415820633
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0,
+    "se": 0.008164965809277261
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0.5,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 1.0,
+    "se": 0.0
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.025603819159562027
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0,
+    "se": 0.02380476142847617
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0.5,
+    "se": 0.020816659994661327
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 1.0,
+    "se": 0.017320508075688773
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "both_increase",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.009428090415820633
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 0,
+    "se": 0.008164965809277261
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 0.5,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 1.0,
+    "se": 0.0
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.050332229568471665
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0,
+    "se": 0.04690415759823429
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0.5,
+    "se": 0.04123105625617661
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 1.0,
+    "se": 0.03464101615137754
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "interaction",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.02728450923957483
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "interaction",
+    "assumed_rho": 0,
+    "se": 0.025166114784235832
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "interaction",
+    "assumed_rho": 0.5,
+    "se": 0.021602468994692866
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "interaction",
+    "assumed_rho": 1.0,
+    "se": 0.017320508075688773
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.018856180831641266
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0,
+    "se": 0.016329931618554522
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0.5,
+    "se": 0.011547005383792516
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 1.0,
+    "se": 0.0
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.025603819159562027
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0,
+    "se": 0.02380476142847617
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0.5,
+    "se": 0.020816659994661327
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 1.0,
+    "se": 0.017320508075688773
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.029059326290271158
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0,
+    "se": 0.025819888974716113
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0.5,
+    "se": 0.02
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 1.0,
+    "se": 0.011547005383792516
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.014529663145135579
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0,
+    "se": 0.012909944487358056
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0.5,
+    "se": 0.01
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 1.0,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.029059326290271158
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0,
+    "se": 0.025819888974716113
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0.5,
+    "se": 0.02
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 1.0,
+    "se": 0.011547005383792516
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "both_increase",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.014529663145135579
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 0,
+    "se": 0.012909944487358056
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 0.5,
+    "se": 0.01
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 1.0,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.05280993172584953
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0,
+    "se": 0.04795831523312719
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0.5,
+    "se": 0.03958114029012639
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 1.0,
+    "se": 0.028867513459481287
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "interaction",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.03179797338056486
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "interaction",
+    "assumed_rho": 0,
+    "se": 0.02886751345948129
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "interaction",
+    "assumed_rho": 0.5,
+    "se": 0.02380476142847617
+  },
+  {
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "interaction",
+    "assumed_rho": 1.0,
+    "se": 0.017320508075688773
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.014529663145135579
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0,
+    "se": 0.012909944487358056
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0.5,
+    "se": 0.01
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 1.0,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.014529663145135579
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0,
+    "se": 0.012909944487358056
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0.5,
+    "se": 0.01
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 1.0,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.014529663145135579
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0,
+    "se": 0.012909944487358056
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0.5,
+    "se": 0.01
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 1.0,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.014529663145135579
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0,
+    "se": 0.012909944487358056
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0.5,
+    "se": 0.01
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 1.0,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.009428090415820633
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0,
+    "se": 0.008164965809277261
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0.5,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 1.0,
+    "se": 0.0
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "both_increase",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.018856180831641266
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 0,
+    "se": 0.016329931618554522
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 0.5,
+    "se": 0.011547005383792516
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 1.0,
+    "se": 0.0
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.02211083193570267
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0,
+    "se": 0.02
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0.5,
+    "se": 0.016329931618554522
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 1.0,
+    "se": 0.011547005383792516
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "interaction",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.02
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "interaction",
+    "assumed_rho": 0,
+    "se": 0.01825741858350554
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "interaction",
+    "assumed_rho": 0.5,
+    "se": 0.015275252316519466
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "comparison": "interaction",
+    "assumed_rho": 1.0,
+    "se": 0.011547005383792516
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.009428090415820633
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0,
+    "se": 0.008164965809277261
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0.5,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 1.0,
+    "se": 0.0
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.029059326290271158
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0,
+    "se": 0.025819888974716113
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0.5,
+    "se": 0.02
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 1.0,
+    "se": 0.011547005383792516
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.014529663145135579
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0,
+    "se": 0.012909944487358056
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0.5,
+    "se": 0.01
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 1.0,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.025603819159562027
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0,
+    "se": 0.02380476142847617
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0.5,
+    "se": 0.020816659994661327
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 1.0,
+    "se": 0.017320508075688773
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.014529663145135579
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0,
+    "se": 0.012909944487358056
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0.5,
+    "se": 0.01
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 1.0,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "both_increase",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.025603819159562027
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 0,
+    "se": 0.02380476142847617
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 0.5,
+    "se": 0.020816659994661327
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 1.0,
+    "se": 0.017320508075688773
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.038151743807531995
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0,
+    "se": 0.033166247903554
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0.5,
+    "se": 0.02380476142847617
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 1.0,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "interaction",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.030550504633038936
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "interaction",
+    "assumed_rho": 0,
+    "se": 0.027080128015453203
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "interaction",
+    "assumed_rho": 0.5,
+    "se": 0.020816659994661327
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "comparison": "interaction",
+    "assumed_rho": 1.0,
+    "se": 0.011547005383792516
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.02
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0,
+    "se": 0.018257418583505537
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0.5,
+    "se": 0.015275252316519466
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 1.0,
+    "se": 0.011547005383792516
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.029059326290271158
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0,
+    "se": 0.025819888974716113
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0.5,
+    "se": 0.02
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 1.0,
+    "se": 0.011547005383792516
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.023804761428476165
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0,
+    "se": 0.020816659994661327
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0.5,
+    "se": 0.015275252316519466
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 1.0,
+    "se": 0.005773502691896259
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.025603819159562027
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0,
+    "se": 0.02380476142847617
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0.5,
+    "se": 0.020816659994661327
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 1.0,
+    "se": 0.017320508075688773
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.014529663145135579
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0,
+    "se": 0.012909944487358056
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0.5,
+    "se": 0.01
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 1.0,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "both_increase",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.033166247903554
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 0,
+    "se": 0.028867513459481287
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 0.5,
+    "se": 0.020816659994661327
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 1.0,
+    "se": 0.005773502691896264
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.04149966532662911
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0,
+    "se": 0.03696845502136473
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0.5,
+    "se": 0.028867513459481287
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 1.0,
+    "se": 0.017320508075688773
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "interaction",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.033993463423951896
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "interaction",
+    "assumed_rho": 0,
+    "se": 0.03162277660168379
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "interaction",
+    "assumed_rho": 0.5,
+    "se": 0.027688746209726917
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "comparison": "interaction",
+    "assumed_rho": 1.0,
+    "se": 0.023094010767585032
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.018856180831641266
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0,
+    "se": 0.016329931618554522
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 0.5,
+    "se": 0.011547005383792516
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "assumed_rho": 1.0,
+    "se": 0.0
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.02
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0,
+    "se": 0.018257418583505537
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 0.5,
+    "se": 0.015275252316519466
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_increase_evodiamine_high",
+    "assumed_rho": 1.0,
+    "se": 0.011547005383792516
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.014529663145135579
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0,
+    "se": 0.012909944487358056
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 0.5,
+    "se": 0.01
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "assumed_rho": 1.0,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.023804761428476165
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0,
+    "se": 0.020816659994661327
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 0.5,
+    "se": 0.015275252316519466
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "evodiamine_increase_berberine_high",
+    "assumed_rho": 1.0,
+    "se": 0.005773502691896259
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.014529663145135579
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0,
+    "se": 0.012909944487358056
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 0.5,
+    "se": 0.01
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "berberine_up_evodiamine_down",
+    "assumed_rho": 1.0,
+    "se": 0.005773502691896258
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "both_increase",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.023804761428476165
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 0,
+    "se": 0.020816659994661327
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 0.5,
+    "se": 0.015275252316519466
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "both_increase",
+    "assumed_rho": 1.0,
+    "se": 0.005773502691896259
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.025603819159562027
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0,
+    "se": 0.02380476142847617
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 0.5,
+    "se": 0.020816659994661327
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "assumed_rho": 1.0,
+    "se": 0.017320508075688773
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "interaction",
+    "assumed_rho": -0.3333333333333333,
+    "se": 0.02748737083745107
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "interaction",
+    "assumed_rho": 0,
+    "se": 0.024494897427831782
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "interaction",
+    "assumed_rho": 0.5,
+    "se": 0.019148542155126763
+  },
+  {
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "comparison": "interaction",
+    "assumed_rho": 1.0,
+    "se": 0.011547005383792516
+  }
+]

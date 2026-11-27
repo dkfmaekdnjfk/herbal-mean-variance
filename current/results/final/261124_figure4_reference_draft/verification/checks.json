@@ -1,0 +1,26 @@
+{
+  "source_rows_loaded": [
+    12312,
+    2052,
+    8771
+  ],
+  "mean_variance_curve_points": 604,
+  "original_alpha_marker_points": 16,
+  "distribution_settings": 10,
+  "points_per_distribution": 32768,
+  "maximum_mean_variance_error": 0.0,
+  "all_distribution_values_in_axes": true,
+  "variance_change_bars": 8,
+  "variance_change_bar_widths_verified": true,
+  "score_points": 1803,
+  "choice_intervals": 21,
+  "text_outside_canvas": [],
+  "svg_text_elements": 164,
+  "svg_raster_images": 0,
+  "preserved_hashes": 29,
+  "size_mm": [
+    183,
+    285
+  ],
+  "original_sources_unchanged": true
+}

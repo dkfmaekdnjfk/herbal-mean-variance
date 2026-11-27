@@ -1,0 +1,281 @@
+key,table,group,endpoint,unit,mean,disp,n,sig,layer,src_line
+cnki:Yan2017_TaorenDahuang_RSM,表2,对照,WBV 200 s-1,mPa·s,6.08,0.55,8,,효능,315
+cnki:Yan2017_TaorenDahuang_RSM,表2,模型,WBV 200 s-1,mPa·s,7.20,0.22,8,##,효능,319
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (0.5),WBV 200 s-1,mPa·s,7.03,0.47,8,,효능,323
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (1),WBV 200 s-1,mPa·s,6.91,0.36,8,,효능,327
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (2),WBV 200 s-1,mPa·s,6.79,0.53,8,,효능,331
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (4),WBV 200 s-1,mPa·s,6.65,0.24,8,,효능,335
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (6),WBV 200 s-1,mPa·s,6.58,0.51,8,*,효능,339
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (10),WBV 200 s-1,mPa·s,6.42,0.44,8,*,효능,343
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (0.5),WBV 200 s-1,mPa·s,7.05,0.24,8,,효능,347
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (1),WBV 200 s-1,mPa·s,6.97,0.36,8,,효능,351
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (2),WBV 200 s-1,mPa·s,6.89,0.31,8,,효능,355
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (4),WBV 200 s-1,mPa·s,6.76,0.23,8,,효능,359
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (6),WBV 200 s-1,mPa·s,6.68,0.28,8,,효능,363
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (10),WBV 200 s-1,mPa·s,6.55,0.16,8,*,효능,367
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:5, 1)",WBV 200 s-1,mPa·s,6.62,0.53,8,,효능,371
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:5, 6)",WBV 200 s-1,mPa·s,6.55,0.51,8,*,효능,375
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:5, 2)",WBV 200 s-1,mPa·s,6.60,0.56,8,,효능,379
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:5, 7)",WBV 200 s-1,mPa·s,6.38,0.54,8,*,효능,383
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:3, 3)",WBV 200 s-1,mPa·s,6.32,0.34,8,*,효능,387
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:3, 8)",WBV 200 s-1,mPa·s,6.26,0.23,8,*,효능,391
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:1, 4)",WBV 200 s-1,mPa·s,6.17,0.36,8,**,효능,395
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:1, 9)",WBV 200 s-1,mPa·s,6.10,0.24,8,**,효능,399
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (3:2, 4)",WBV 200 s-1,mPa·s,6.28,0.47,8,*,효능,403
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (3:2, 8)",WBV 200 s-1,mPa·s,6.20,0.25,8,**,효능,407
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:2, 4)",WBV 200 s-1,mPa·s,6.62,0.62,8,,효능,411
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:2, 10)",WBV 200 s-1,mPa·s,6.48,0.33,8,*,효능,415
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:1, 5)",WBV 200 s-1,mPa·s,6.57,0.64,8,*,효능,419
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:1, 12)",WBV 200 s-1,mPa·s,6.32,0.28,8,*,효능,423
+cnki:Yan2017_TaorenDahuang_RSM,表2,对照,WBV 30 s-1,mPa·s,8.80,0.01,8,,효능,316
+cnki:Yan2017_TaorenDahuang_RSM,表2,模型,WBV 30 s-1,mPa·s,10.34,1.01,8,##,효능,320
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (0.5),WBV 30 s-1,mPa·s,10.12,0.76,8,,효능,324
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (1),WBV 30 s-1,mPa·s,9.95,0.83,8,,효능,328
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (2),WBV 30 s-1,mPa·s,9.81,0.92,8,,효능,332
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (4),WBV 30 s-1,mPa·s,9.68,0.35,8,,효능,336
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (6),WBV 30 s-1,mPa·s,9.50,0.90,8,,효능,340
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (10),WBV 30 s-1,mPa·s,9.03,0.60,8,*,효능,344
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (0.5),WBV 30 s-1,mPa·s,10.12,0.75,8,,효능,348
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (1),WBV 30 s-1,mPa·s,9.89,0.47,8,,효능,352
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (2),WBV 30 s-1,mPa·s,9.72,0.65,8,,효능,356
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (4),WBV 30 s-1,mPa·s,9.58,0.53,8,,효능,360
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (6),WBV 30 s-1,mPa·s,9.46,0.78,8,,효능,364
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (10),WBV 30 s-1,mPa·s,9.35,0.76,8,*,효능,368
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:5, 1)",WBV 30 s-1,mPa·s,9.41,1.14,8,,효능,372
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:5, 6)",WBV 30 s-1,mPa·s,9.39,1.06,8,,효능,376
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:5, 2)",WBV 30 s-1,mPa·s,9.40,0.92,8,,효능,380
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:5, 7)",WBV 30 s-1,mPa·s,9.38,0.51,8,,효능,384
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:3, 3)",WBV 30 s-1,mPa·s,9.27,0.53,8,*,효능,388
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:3, 8)",WBV 30 s-1,mPa·s,9.06,0.32,8,*,효능,392
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:1, 4)",WBV 30 s-1,mPa·s,8.85,0.53,8,**,효능,396
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:1, 9)",WBV 30 s-1,mPa·s,8.72,0.28,8,**,효능,400
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (3:2, 4)",WBV 30 s-1,mPa·s,8.95,0.64,8,*,효능,404
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (3:2, 8)",WBV 30 s-1,mPa·s,8.76,0.31,8,**,효능,408
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:2, 4)",WBV 30 s-1,mPa·s,9.38,0.64,8,,효능,412
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:2, 10)",WBV 30 s-1,mPa·s,9.28,0.26,8,*,효능,416
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:1, 5)",WBV 30 s-1,mPa·s,9.20,0.54,8,,효능,420
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:1, 12)",WBV 30 s-1,mPa·s,8.92,0.26,8,*,효능,424
+cnki:Yan2017_TaorenDahuang_RSM,表2,对照,WBV 5 s-1,mPa·s,16.28,1.53,8,,효능,317
+cnki:Yan2017_TaorenDahuang_RSM,表2,模型,WBV 5 s-1,mPa·s,19.96,2.37,8,##,효능,321
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (0.5),WBV 5 s-1,mPa·s,19.24,1.39,8,,효능,325
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (1),WBV 5 s-1,mPa·s,18.85,1.49,8,,효능,329
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (2),WBV 5 s-1,mPa·s,18.43,1.56,8,,효능,333
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (4),WBV 5 s-1,mPa·s,17.95,1.45,8,,효능,337
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (6),WBV 5 s-1,mPa·s,17.73,1.58,8,*,효능,341
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (10),WBV 5 s-1,mPa·s,17.53,1.69,8,*,효능,345
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (0.5),WBV 5 s-1,mPa·s,19.39,1.80,8,,효능,349
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (1),WBV 5 s-1,mPa·s,18.97,1.82,8,,효능,353
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (2),WBV 5 s-1,mPa·s,18.78,1.72,8,,효능,357
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (4),WBV 5 s-1,mPa·s,18.39,1.65,8,,효능,361
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (6),WBV 5 s-1,mPa·s,17.95,1.58,8,,효능,365
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (10),WBV 5 s-1,mPa·s,17.85,1.52,8,*,효능,369
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:5, 1)",WBV 5 s-1,mPa·s,17.91,2.48,8,,효능,373
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:5, 6)",WBV 5 s-1,mPa·s,17.81,2.46,8,*,효능,377
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:5, 2)",WBV 5 s-1,mPa·s,17.88,2.03,8,,효능,381
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:5, 7)",WBV 5 s-1,mPa·s,17.75,1.56,8,*,효능,385
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:3, 3)",WBV 5 s-1,mPa·s,17.48,1.42,8,*,효능,389
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:3, 8)",WBV 5 s-1,mPa·s,17.19,1.13,8,*,효능,393
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:1, 4)",WBV 5 s-1,mPa·s,16.82,1.59,8,**,효능,397
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:1, 9)",WBV 5 s-1,mPa·s,16.37,1.23,8,**,효능,401
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (3:2, 4)",WBV 5 s-1,mPa·s,17.12,1.13,8,*,효능,405
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (3:2, 8)",WBV 5 s-1,mPa·s,16.89,1.02,8,**,효능,409
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:2, 4)",WBV 5 s-1,mPa·s,17.96,1.51,8,,효능,413
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:2, 10)",WBV 5 s-1,mPa·s,17.72,1.32,8,*,효능,417
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:1, 5)",WBV 5 s-1,mPa·s,17.61,2.03,8,*,효능,421
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:1, 12)",WBV 5 s-1,mPa·s,17.53,1.12,8,*,효능,425
+cnki:Yan2017_TaorenDahuang_RSM,表2,对照,WBV 1 s-1,mPa·s,39.77,5.15,8,,효능,427
+cnki:Yan2017_TaorenDahuang_RSM,表2,模型,WBV 1 s-1,mPa·s,51.08,6.36,8,##,효능,428
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (0.5),WBV 1 s-1,mPa·s,50.26,4.64,8,,효능,429
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (1),WBV 1 s-1,mPa·s,48.37,4.91,8,,효능,430
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (2),WBV 1 s-1,mPa·s,46.34,4.56,8,,효능,431
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (4),WBV 1 s-1,mPa·s,44.21,4.33,8,,효능,432
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (6),WBV 1 s-1,mPa·s,43.17,4.72,8,*,효능,433
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (10),WBV 1 s-1,mPa·s,41.36,4.59,8,*,효능,434
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (0.5),WBV 1 s-1,mPa·s,50.85,3.12,8,,효능,435
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (1),WBV 1 s-1,mPa·s,49.76,3.52,8,,효능,436
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (2),WBV 1 s-1,mPa·s,48.54,3.43,8,,효능,437
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (4),WBV 1 s-1,mPa·s,46.87,2.26,8,,효능,438
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (6),WBV 1 s-1,mPa·s,45.85,3.25,8,,효능,439
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (10),WBV 1 s-1,mPa·s,44.15,2.41,8,,효능,440
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:5, 1)",WBV 1 s-1,mPa·s,44.43,7.02,8,,효능,441
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:5, 6)",WBV 1 s-1,mPa·s,43.53,4.82,8,*,효능,442
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:5, 2)",WBV 1 s-1,mPa·s,44.24,4.28,8,,효능,443
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:5, 7)",WBV 1 s-1,mPa·s,43.24,3.25,8,*,효능,444
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:3, 3)",WBV 1 s-1,mPa·s,42.48,3.85,8,*,효능,445
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:3, 8)",WBV 1 s-1,mPa·s,42.14,2.43,8,*,효능,446
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:1, 4)",WBV 1 s-1,mPa·s,41.27,3.27,8,**,효능,447
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:1, 9)",WBV 1 s-1,mPa·s,40.67,2.25,8,**,효능,448
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (3:2, 4)",WBV 1 s-1,mPa·s,42.13,3.12,8,*,효능,449
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (3:2, 8)",WBV 1 s-1,mPa·s,41.31,2.30,8,**,효능,450
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:2, 4)",WBV 1 s-1,mPa·s,44.80,4.94,8,,효능,451
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:2, 10)",WBV 1 s-1,mPa·s,43.80,2.56,8,*,효능,452
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:1, 5)",WBV 1 s-1,mPa·s,44.15,4.65,8,*,효능,453
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:1, 12)",WBV 1 s-1,mPa·s,43.15,3.68,8,*,효능,454
+cnki:Yan2017_TaorenDahuang_RSM,表2,对照,ESR,mm,1.14,0.38,8,,효능,455
+cnki:Yan2017_TaorenDahuang_RSM,表2,模型,ESR,mm,1.86,0.38,8,##,효능,456
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (0.5),ESR,mm,1.79,0.54,8,,효능,457
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (1),ESR,mm,1.64,0.58,8,,효능,458
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (2),ESR,mm,1.55,0.43,8,,효능,459
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (4),ESR,mm,1.46,0.52,8,,효능,460
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (6),ESR,mm,1.37,0.55,8,*,효능,461
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (10),ESR,mm,1.17,0.41,8,**,효능,462
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (0.5),ESR,mm,1.81,0.53,8,,효능,463
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (1),ESR,mm,1.76,0.62,8,,효능,464
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (2),ESR,mm,1.65,0.43,8,,효능,465
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (4),ESR,mm,1.53,0.38,8,,효능,466
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (6),ESR,mm,1.41,0.56,8,,효능,467
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (10),ESR,mm,1.38,0.12,8,*,효능,468
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:5, 1)",ESR,mm,1.52,0.56,8,,효능,469
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:5, 6)",ESR,mm,1.36,0.35,8,*,효능,470
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:5, 2)",ESR,mm,1.50,0.55,8,,효능,471
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:5, 7)",ESR,mm,1.35,0.32,8,*,효능,472
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:3, 3)",ESR,mm,1.31,0.26,8,*,효능,473
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:3, 8)",ESR,mm,1.27,0.12,8,*,효능,474
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:1, 4)",ESR,mm,1.20,0.41,8,**,효능,475
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:1, 9)",ESR,mm,1.13,0.12,8,**,효능,476
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (3:2, 4)",ESR,mm,1.23,0.52,8,*,효능,477
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (3:2, 8)",ESR,mm,1.19,0.31,8,**,효능,478
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:2, 4)",ESR,mm,1.42,0.54,8,,효능,479
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:2, 10)",ESR,mm,1.38,0.22,8,*,효능,480
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:1, 5)",ESR,mm,1.33,0.23,8,*,효능,481
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:1, 12)",ESR,mm,1.27,0.12,8,*,효능,482
+cnki:Yan2017_TaorenDahuang_RSM,表2,对照,EAI,%,40.68,2.26,8,,효능,483
+cnki:Yan2017_TaorenDahuang_RSM,表2,模型,EAI,%,45.48,1.90,8,##,효능,484
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (0.5),EAI,%,44.96,1.27,8,,효능,485
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (1),EAI,%,44.60,1.13,8,,효능,486
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (2),EAI,%,44.03,1.15,8,,효능,487
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (4),EAI,%,43.45,1.12,8,,효능,488
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (6),EAI,%,43.20,1.10,8,*,효능,489
+cnki:Yan2017_TaorenDahuang_RSM,表2,PS (10),EAI,%,43.13,1.33,8,*,효능,490
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (0.5),EAI,%,45.26,2.31,8,,효능,491
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (1),EAI,%,44.98,2.37,8,,효능,492
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (2),EAI,%,44.51,2.26,8,,효능,493
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (4),EAI,%,43.62,2.13,8,,효능,494
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (6),EAI,%,43.36,2.14,8,,효능,495
+cnki:Yan2017_TaorenDahuang_RSM,表2,RRR (10),EAI,%,42.58,2.36,8,*,효능,496
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:5, 1)",EAI,%,43.40,3.05,8,,효능,497
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:5, 6)",EAI,%,42.40,3.01,8,*,효능,498
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:5, 2)",EAI,%,43.31,3.41,8,,효능,499
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:5, 7)",EAI,%,42.21,2.21,8,*,효능,500
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:3, 3)",EAI,%,41.86,2.45,8,*,효능,501
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (2:3, 8)",EAI,%,41.47,1.39,8,*,효능,502
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:1, 4)",EAI,%,41.12,1.69,8,**,효능,503
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (1:1, 9)",EAI,%,40.54,1.27,8,**,효능,504
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (3:2, 4)",EAI,%,41.55,2.05,8,*,효능,505
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (3:2, 8)",EAI,%,41.12,1.78,8,**,효능,506
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:2, 4)",EAI,%,43.45,4.32,8,,효능,507
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:2, 10)",EAI,%,42.93,2.82,8,*,효능,508
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:1, 5)",EAI,%,43.18,1.72,8,*,효능,509
+cnki:Yan2017_TaorenDahuang_RSM,表2,"PS-RRR (5:1, 12)",EAI,%,42.42,1.46,8,*,효능,510
+cnki:Yan2017_TaorenDahuang_RSM,表3,对照,PT,s,8.14,0.26,8,,효능,569
+cnki:Yan2017_TaorenDahuang_RSM,表3,模型,PT,s,8.93,0.48,8,##,효능,572
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (0.5),PT,s,8.83,0.20,8,,효능,575
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (1),PT,s,8.74,0.21,8,,효능,578
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (2),PT,s,8.63,0.32,8,,효능,581
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (4),PT,s,8:58,0.16,8,,효능,584
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (6),PT,s,8.42,0.15,8,*,효능,587
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (10),PT,s,8.28,0.18,8,**,효능,590
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (0.5),PT,s,8.90,0.34,8,,효능,593
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (1),PT,s,8.82,0.42,8,,효능,596
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (2),PT,s,8.75,0.26,8,,효능,599
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (4),PT,s,8.62,0.21,8,,효능,602
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (6),PT,s,8.53,0.35,8,,효능,605
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (10),PT,s,8.38,0.33,8,*,효능,608
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (1:5, 1)",PT,s,8.82,0.21,8,,효능,611
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (1:5, 6)",PT,s,8.53,0.24,8,,효능,614
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (2:5, 2)",PT,s,8.47,0.37,8,,효능,617
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (2:5, 7)",PT,s,8.46,0.24,8,,효능,620
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (2:3, 3)",PT,s,8.40,0.30,8,*,효능,623
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (2:3, 8)",PT,s,8.38,0.29,8,*,효능,626
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (1:1, 4)",PT,s,8.33,0.31,8,**,효능,629
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (1:1, 9)",PT,s,8.23,0.22,8,**,효능,632
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (3:2, 4)",PT,s,8.42,0.37,8,*,효능,635
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (3:2, 8)",PT,s,8.36,0.32,8,*,효능,638
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (5:2, 4)",PT,s,8.45,0.32,8,*,효능,641
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (5:2, 10)",PT,s,8.44,0.29,8,*,효능,644
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (5:1, 5)",PT,s,8.43,0.36,8,*,효능,647
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (5:1, 12)",PT,s,8.41,0.23,8,*,효능,650
+cnki:Yan2017_TaorenDahuang_RSM,表3,对照,APTT,s,16.74,0.98,8,,효능,570
+cnki:Yan2017_TaorenDahuang_RSM,表3,模型,APTT,s,19.70,1.10,8,##,효능,573
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (0.5),APTT,s,19.62,0.70,8,,효능,576
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (1),APTT,s,19.53,0.56,8,,효능,579
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (2),APTT,s,18.92,0.70,8,,효능,582
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (4),APTT,s,18.18,1.40,8,*,효능,585
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (6),APTT,s,17.76,140,8,*,효능,588
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (10),APTT,s,17.38,1.40,8,*,효능,591
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (0.5),APTT,s,19.62,0.48,8,,효능,594
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (1),APTT,s,19.55,0.36,8,,효능,597
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (2),APTT,s,19.34,0.21,8,,효능,600
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (4),APTT,s,19.12,0.45,8,,효능,603
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (6),APTT,s,18.95,0.32,8,,효능,606
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (10),APTT,s,18.18,0.48,8,*,효능,609
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (1:5, 1)",APTT,s,18.92,1.08,8,,효능,612
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (1:5, 6)",APTT,s,18.56,1.08,8,,효능,615
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (2:5, 2)",APTT,s,18.45,1.06,8,,효능,618
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (2:5, 7)",APTT,s,18.36,1.18,8,,효능,621
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (2:3, 3)",APTT,s,18.20,1.11,8,*,효능,624
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (2:3, 8)",APTT,s,18.14,1.13,8,*,효능,627
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (1:1, 4)",APTT,s,17.62,0.41,8,**,효능,630
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (1:1, 9)",APTT,s,16.82,0.32,8,**,효능,633
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (3:2, 4)",APTT,s,18.13,0.56,8,*,효능,636
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (3:2, 8)",APTT,s,17.92,0.42,8,*,효능,639
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (5:2, 4)",APTT,s,18.20,0.55,8,*,효능,642
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (5:2, 10)",APTT,s,18.12,0.34,8,*,효능,645
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (5:1, 5)",APTT,s,17.84,1.14,8,*,효능,648
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (5:1, 12)",APTT,s,17.66,1.12,8,*,효능,651
+cnki:Yan2017_TaorenDahuang_RSM,表3,对照,TT,s,21.60,1.68,8,,효능,571
+cnki:Yan2017_TaorenDahuang_RSM,表3,模型,TT,s,27.28,1.56,8,##,효능,574
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (0.5),TT,s,26.98,1.20,8,,효능,577
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (1),TT,s,26.65,1.32,8,,효능,580
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (2),TT,s,26.34,1.15,8,,효능,583
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (4),TT,s,25.45,1.48,8,*,효능,586
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (6),TT,s,24.75,1.49,8,*,효능,589
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (10),TT,s,23.82,1.52,8,*,효능,592
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (0.5),TT,s,27.23,1.33,8,,효능,595
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (1),TT,s,27.02,1.36,8,,효능,598
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (2),TT,s,26.93,1.24,8,,효능,601
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (4),TT,s,26.62,1.35,8,,효능,604
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (6),TT,s,26.35,1.24,8,,효능,607
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (10),TT,s,25.38,1.41,8,*,효능,610
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (1:5, 1)",TT,s,26.81,1.26,8,,효능,613
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (1:5, 6)",TT,s,25.61,1.26,8,,효능,616
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (2:5, 2)",TT,s,25.58,1.52,8,,효능,619
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (2:5, 7)",TT,s,25:51,1.46,8,,효능,622
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (2:3, 3)",TT,s,25.12,1.88,8,*,효능,625
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (2:3, 8)",TT,s,24.95,1.88,8,*,효능,628
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (1:1, 4)",TT,s,23.65,0.91,8,**,효능,631
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (1:1, 9)",TT,s,22.71,0.36,8,**,효능,634
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (3:2, 4)",TT,s,25.42,1.52,8,*,효능,637
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (3:2, 8)",TT,s,25.35,1.31,8,*,효능,640
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (5:2, 4)",TT,s,25.45,1.40,8,*,효능,643
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (5:2, 10)",TT,s,24.98,1.25,8,*,효능,646
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (5:1, 5)",TT,s,24.49,1.68,8,*,효능,649
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (5:1, 12)",TT,s,23.93,1.46,8,*,효능,652
+cnki:Yan2017_TaorenDahuang_RSM,表3,对照,FIB,mg·L-1,35.5,1.8,8,,효능,654
+cnki:Yan2017_TaorenDahuang_RSM,表3,模型,FIB,mg·L-1,18.7,3.6,8,##,효능,655
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (0.5),FIB,mg·L-1,19.3,2.5,8,,효능,656
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (1),FIB,mg·L-1,20.4,2.7,8,,효능,657
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (2),FIB,mg·L-1,24.5,2.5,8,*,효능,658
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (4),FIB,mg·L-1,28.5,2.6,8,*,효능,659
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (6),FIB,mg·L-1,31.2,2.6,8,**,효능,660
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (10),FIB,mg·L-1,33.5,2.6,8,**,효능,661
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (0.5),FIB,mg·L-1,19.2,2.8,8,,효능,662
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (1),FIB,mg·L-1,20.2,2.8,8,,효능,663
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (2),FIB,mg·L-1,20.7,4.5,8,,효능,664
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (4),FIB,mg·L-1,21.8,3.2,8,,효능,665
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (6),FIB,mg·L-1,23.2,2.1,8,,효능,666
+cnki:Yan2017_TaorenDahuang_RSM,表3,RRR (10),FIB,mg·L-1,24.5,2.8,8,*,효능,667
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (1:5, 1)",FIB,mg·L-1,30.1,3.2,8,**,효능,668
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (1:5, 6)",FIB,mg·L-1,32.2,3.6,8,**,효능,669
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (2:5, 2)",FIB,mg·L-1,30.8,2.7,8,**,효능,670
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (2:5, 7)",FIB,mg·L-1,32.5,2.1,8,**,효능,671
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (2:3, 3)",FIB,mg·L-1,33.0,3.0,8,**,효능,672
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (2:3, 8)",FIB,mg·L-1,33.8,3.0,8,**,효능,673
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (1:1, 4)",FIB,mg·L-1,34.2,4.5,8,**,효능,674
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (1:1, 9)",FIB,mg·L-1,35.1,4.2,8,**,효능,675
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (3:2, 4)",FIB,mg·L-1,33.5,2.3,8,**,효능,676
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (3:2, 8)",FIB,mg·L-1,34.0,23,8,**,효능,677
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (5:2, 4)",FIB,mg·L-1,31.6,4.3,8,**,효능,678
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (5:2, 10)",FIB,mg·L-1,32.3,3.7,8,**,효능,679
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (5:1, 5)",FIB,mg·L-1,32.8,2.1,8,**,효능,680
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (5:1, 12)",FIB,mg·L-1,33.8,2.5,8,**,효능,681

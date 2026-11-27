@@ -1,0 +1,27 @@
+{
+  "size_mm": [
+    175,
+    150
+  ],
+  "fonts_pt": {
+    "axis": 10,
+    "tick": 9,
+    "panel": 12
+  },
+  "strokes_pt": {
+    "axis": 1.2,
+    "data": 2.4
+  },
+  "colors": {
+    "A": "#000000",
+    "low": "#25498A",
+    "high": "#CA402A"
+  },
+  "inputs": {
+    "results/final/261030_figure2_conditions/cases.csv": "762d1a8fc0d52b01e8edd1b4aa8ccd16852237339e6ab8a0fe799466e52769dc",
+    "code/scripts/261030_figure2_conditions/model.py": "c06434fa22827a4efa826c55db25a65e47cbefcd2c06fe8c3bae4fd56f4210bb"
+  },
+  "model": "original affine model; all three cases",
+  "conditional_range_rows": 802,
+  "biological_sample_size": null
+}

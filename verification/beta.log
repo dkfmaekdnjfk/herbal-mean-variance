@@ -1,0 +1,8 @@
+Completed seed=261029 rho=0.0
+Completed seed=261029 rho=0.7
+Completed seed=261029 rho=1.0
+MATCH moments.csv 12312 rows
+MATCH beta_contrasts.csv 2052 rows
+MATCH choice_intervals.csv 8771 rows
+MATCH choice_changes.csv 6046 rows
+MATCH layer_moments.csv 1008 rows

@@ -1,0 +1,19 @@
+{
+  "hashes": {
+    "code/scripts/261030_figure2_conditions/plot.py": "b41a6b6571969bda14809dc9ac2add25dc5cc15169a895923052f2e16e56bce6",
+    "code/scripts/261030_figure2_conditions/visual_check.py": "17e61a77476984eaca03163ebbd3e1d9fa9f58ec4564b6f897ae773db0250c57",
+    "code/scripts/261030_figure2_conditions/model.py": "c06434fa22827a4efa826c55db25a65e47cbefcd2c06fe8c3bae4fd56f4210bb",
+    "code/scripts/261030_figure2_conditions/verify.py": "57e78387ec50cd03ddeec7e9a8f0e36ecd537b7bb611dde6e70e8e2fe409492e",
+    "code/scripts/261030_figure2_conditions/README.md": "58616ec32f24fa081b1a390c9bc4f279d298b5d96b9165924f176b7d176fc754",
+    "code/scripts/261030_figure2_conditions/define.md": "f53eae07bc2b65ab1437f90db470363989d0d31769509b50e683525e76436ba4",
+    "code/scripts/261030_figure2_conditions/DESIGN.md": "f2ca634f15a51a95ae3e9e86e6dd634e4e354ecbfb84000df04a49fc1626cd91",
+    "obsidian/01_Paper/Figure2_General_Conditions.md": "b85b1ea73782f2f97a4120a5ebce9428a8c3401ae62baa0c7f8181bf71f31f9b",
+    "results/final/261030_figure2_conditions/figure2.pdf": "6dd940bd4ae43fd81f84c1e891c8825b413d5547ec6c67ce9a8d6835109f0fc0",
+    "results/final/261030_figure2_conditions/figure2.svg": "88309b12dc480cd4625cbc31ac3d362f78cc0fb3c5d491a33749bec60228aa31",
+    "results/final/261030_figure2_conditions/figure2.png": "52ef544e234db14c5684c0f6d6a7ed57b113527d151cb2d7ee940bd38d9fc84d"
+  },
+  "copied_vault_artifacts_identical": true,
+  "last_inspected_renders_unchanged": true,
+  "document_local_links_checked": 25,
+  "flow_javascript_syntax_checked": true
+}

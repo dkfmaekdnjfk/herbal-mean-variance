@@ -1,0 +1,264 @@
+set,panel,table,endpoint,group_A,group_AB,B_added,x_mean_shift_over_gap,variance_ratio,quadrant,A_dose,A_dose_fill,nA,nAB,colour
+taoren_dahuang_yan2017,b,表2,WBV 200 s-1,PS (1),"PS-RRR (1:5, 6)",Dahuang,0.3214285714285717,2.0069444444444446,up_right,PS 0.16,none,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,WBV 30 s-1,PS (1),"PS-RRR (1:5, 6)",Dahuang,0.363636363636363,1.6310059515169113,up_right,PS 0.16,none,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,WBV 5 s-1,PS (1),"PS-RRR (1:5, 6)",Dahuang,0.28260869565217467,2.7258231611188686,up_right,PS 0.16,none,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,WBV 1 s-1,PS (1),"PS-RRR (1:5, 6)",Dahuang,0.42793987621573815,0.9636761088596779,down_right,PS 0.16,none,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,ESR,PS (1),"PS-RRR (1:5, 6)",Dahuang,0.3888888888888885,0.36414982164090365,down_right,PS 0.16,none,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,EAI,PS (1),"PS-RRR (1:5, 6)",Dahuang,0.4583333333333342,7.095387266034928,up_right,PS 0.16,none,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表3,PT,PS (1),"PS-RRR (1:5, 6)",Dahuang,0.26582278481012794,1.3061224489795917,up_right,PS 0.16,none,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表3,APTT,PS (1),"PS-RRR (1:5, 6)",Dahuang,0.3277027027027034,3.719387755102041,up_right,PS 0.16,none,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表3,TT,PS (1),"PS-RRR (1:5, 6)",Dahuang,0.18309859154929564,0.9111570247933883,down_right,PS 0.16,none,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表3,FIB,PS (1),"PS-RRR (1:5, 6)",Dahuang,0.7023809523809526,1.7777777777777777,up_right,PS 0.16,none,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,WBV 200 s-1,PS (2),"PS-RRR (2:5, 7)",Dahuang,0.36607142857142866,1.0380918476326095,up_right,PS 0.32,bottom,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,WBV 30 s-1,PS (2),"PS-RRR (2:5, 7)",Dahuang,0.2792207792207792,0.3073015122873346,down_right,PS 0.32,bottom,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,WBV 5 s-1,PS (2),"PS-RRR (2:5, 7)",Dahuang,0.1847826086956521,1.0,line,PS 0.32,bottom,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,WBV 1 s-1,PS (2),"PS-RRR (2:5, 7)",Dahuang,0.2740937223695847,0.5079687980917206,down_right,PS 0.32,bottom,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,ESR,PS (2),"PS-RRR (2:5, 7)",Dahuang,0.2777777777777776,0.5538128718226067,down_right,PS 0.32,bottom,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,EAI,PS (2),"PS-RRR (2:5, 7)",Dahuang,0.37916666666666693,3.6930812854442343,up_right,PS 0.32,bottom,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表3,PT,PS (2),"PS-RRR (2:5, 7)",Dahuang,0.21518987341772167,0.5625,down_right,PS 0.32,bottom,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表3,APTT,PS (2),"PS-RRR (2:5, 7)",Dahuang,0.1891891891891899,2.8416326530612244,up_right,PS 0.32,bottom,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表3,TT,PS (2),"PS-RRR (2:5, 7)",Dahuang,0.14612676056337998,1.6117958412098299,up_right,PS 0.32,bottom,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表3,FIB,PS (2),"PS-RRR (2:5, 7)",Dahuang,0.47619047619047616,0.7056000000000001,down_right,PS 0.32,bottom,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,WBV 200 s-1,PS (2),"PS-RRR (1:1, 4)",Dahuang,0.5535714285714286,0.46137415450338193,down_right,PS 0.32,bottom,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,WBV 30 s-1,PS (2),"PS-RRR (1:1, 4)",Dahuang,0.6233766233766243,0.33187618147448017,down_right,PS 0.32,bottom,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,WBV 5 s-1,PS (2),"PS-RRR (1:1, 4)",Dahuang,0.4374999999999999,1.0388313609467454,up_right,PS 0.32,bottom,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,WBV 1 s-1,PS (2),"PS-RRR (1:1, 4)",Dahuang,0.44827586206896575,0.5142399584487536,down_right,PS 0.32,bottom,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,ESR,PS (2),"PS-RRR (1:1, 4)",Dahuang,0.4861111111111111,0.9091400757166034,down_right,PS 0.32,bottom,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,EAI,PS (2),"PS-RRR (1:1, 4)",Dahuang,0.6062500000000012,2.1596219281663522,up_right,PS 0.32,bottom,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表3,PT,PS (2),"PS-RRR (1:1, 4)",Dahuang,0.3797468354430393,0.9384765625,down_right,PS 0.32,bottom,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表3,APTT,PS (2),"PS-RRR (1:1, 4)",Dahuang,0.4391891891891893,0.343061224489796,down_right,PS 0.32,bottom,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表3,TT,PS (2),"PS-RRR (1:1, 4)",Dahuang,0.4735915492957749,0.6261625708884689,down_right,PS 0.32,bottom,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表3,FIB,PS (2),"PS-RRR (1:1, 4)",Dahuang,0.5773809523809526,3.24,up_right,PS 0.32,bottom,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,WBV 200 s-1,RRR (2),"PS-RRR (1:1, 4)",Taoren,0.6428571428571426,1.3485952133194585,up_right,RRR 0.32,full,8.0,8.0,#25498A
+taoren_dahuang_yan2017,b,表2,WBV 30 s-1,RRR (2),"PS-RRR (1:1, 4)",Taoren,0.5649350649350658,0.6648520710059171,down_right,RRR 0.32,full,8.0,8.0,#25498A
+taoren_dahuang_yan2017,b,表2,WBV 5 s-1,RRR (2),"PS-RRR (1:1, 4)",Taoren,0.5326086956521742,0.8545497566252029,down_right,RRR 0.32,full,8.0,8.0,#25498A
+taoren_dahuang_yan2017,b,表2,WBV 1 s-1,RRR (2),"PS-RRR (1:1, 4)",Taoren,0.6427939876215738,0.9088815034551929,down_right,RRR 0.32,full,8.0,8.0,#25498A
+taoren_dahuang_yan2017,b,表2,ESR,RRR (2),"PS-RRR (1:1, 4)",Taoren,0.6249999999999998,0.9091400757166034,down_right,RRR 0.32,full,8.0,8.0,#25498A
+taoren_dahuang_yan2017,b,表2,EAI,RRR (2),"PS-RRR (1:1, 4)",Taoren,0.7062500000000005,0.5591863105959747,down_right,RRR 0.32,full,8.0,8.0,#25498A
+taoren_dahuang_yan2017,b,表3,PT,RRR (2),"PS-RRR (1:1, 4)",Taoren,0.5316455696202537,1.4215976331360947,up_right,RRR 0.32,full,8.0,8.0,#25498A
+taoren_dahuang_yan2017,b,表3,APTT,RRR (2),"PS-RRR (1:1, 4)",Taoren,0.5810810810810805,3.8117913832199544,up_right,RRR 0.32,full,8.0,8.0,#25498A
+taoren_dahuang_yan2017,b,表3,TT,RRR (2),"PS-RRR (1:1, 4)",Taoren,0.5774647887323946,0.538566597294485,down_right,RRR 0.32,full,8.0,8.0,#25498A
+taoren_dahuang_yan2017,b,表3,FIB,RRR (2),"PS-RRR (1:1, 4)",Taoren,0.8035714285714287,1.0,line,RRR 0.32,full,8.0,8.0,#25498A
+taoren_dahuang_yan2017,b,表2,WBV 200 s-1,PS (10),"PS-RRR (5:1, 12)",Dahuang,0.08928571428571395,0.40495867768595056,down_right,PS 1.6,full,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,WBV 30 s-1,PS (10),"PS-RRR (5:1, 12)",Dahuang,0.0714285714285711,0.1877777777777778,down_right,PS 1.6,full,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,WBV 5 s-1,PS (10),"PS-RRR (5:1, 12)",Dahuang,-0.0,0.43920030811246114,line,PS 1.6,full,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,WBV 1 s-1,PS (10),"PS-RRR (5:1, 12)",Dahuang,-0.15826702033598586,0.6427917087919652,down_left,PS 1.6,full,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,ESR,PS (10),"PS-RRR (5:1, 12)",Dahuang,-0.13888888888888898,0.0856632956573468,down_left,PS 1.6,full,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,EAI,PS (10),"PS-RRR (5:1, 12)",Dahuang,0.14791666666666692,1.2050426818927014,up_right,PS 1.6,full,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表3,PT,PS (10),"PS-RRR (5:1, 12)",Dahuang,-0.1645569620253176,1.6327160493827164,up_left,PS 1.6,full,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表3,APTT,PS (10),"PS-RRR (5:1, 12)",Dahuang,-0.09459459459459495,0.6400000000000002,down_left,PS 1.6,full,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表3,TT,PS (10),"PS-RRR (5:1, 12)",Dahuang,-0.019366197183098493,0.9226108033240997,down_left,PS 1.6,full,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表3,FIB,PS (10),"PS-RRR (5:1, 12)",Dahuang,0.017857142857142686,0.9245562130177513,down_right,PS 1.6,full,8.0,8.0,#CA402A
+taoren_dahuang_yan2017,b,表2,WBV 200 s-1,RRR (2),"PS-RRR (5:1, 12)",Taoren,0.5089285714285708,0.8158168574401666,down_right,RRR 0.32,full,8.0,8.0,#25498A
+taoren_dahuang_yan2017,b,表2,WBV 30 s-1,RRR (2),"PS-RRR (5:1, 12)",Taoren,0.5194805194805202,0.16000000000000003,down_right,RRR 0.32,full,8.0,8.0,#25498A
+taoren_dahuang_yan2017,b,表2,WBV 5 s-1,RRR (2),"PS-RRR (5:1, 12)",Taoren,0.33967391304347827,0.4240129799891834,down_right,RRR 0.32,full,8.0,8.0,#25498A
+taoren_dahuang_yan2017,b,表2,WBV 1 s-1,RRR (2),"PS-RRR (5:1, 12)",Taoren,0.4765694076038906,1.151085007097383,up_right,RRR 0.32,full,8.0,8.0,#25498A
+taoren_dahuang_yan2017,b,表2,ESR,RRR (2),"PS-RRR (5:1, 12)",Taoren,0.5277777777777775,0.07787993510005409,down_right,RRR 0.32,full,8.0,8.0,#25498A
+taoren_dahuang_yan2017,b,表2,EAI,RRR (2),"PS-RRR (5:1, 12)",Taoren,0.4354166666666662,0.41733886756989585,down_right,RRR 0.32,full,8.0,8.0,#25498A
+taoren_dahuang_yan2017,b,表3,PT,RRR (2),"PS-RRR (5:1, 12)",Taoren,0.43037974683544333,0.7825443786982248,down_right,RRR 0.32,full,8.0,8.0,#25498A
+taoren_dahuang_yan2017,b,表3,APTT,RRR (2),"PS-RRR (5:1, 12)",Taoren,0.5675675675675673,28.44444444444445,up_right,RRR 0.32,full,8.0,8.0,#25498A
+taoren_dahuang_yan2017,b,表3,TT,RRR (2),"PS-RRR (5:1, 12)",Taoren,0.5281690140845071,1.3863163371488034,up_right,RRR 0.32,full,8.0,8.0,#25498A
+taoren_dahuang_yan2017,b,表3,FIB,RRR (2),"PS-RRR (5:1, 12)",Taoren,0.7797619047619047,0.308641975308642,down_right,RRR 0.32,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表5-1,ALT,栀子组,栀子黄柏组,Huangbai,0.15793310853914153,2.3648113087313765,up_right,ZZ 2.1,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表5-1,AST,栀子组,栀子黄柏组,Huangbai,0.29453756738544473,0.21154540411555967,down_right,ZZ 2.1,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表5-1,总胆红素,栀子组,栀子黄柏组,Huangbai,0.34657039711191334,0.2433777777777778,down_right,ZZ 2.1,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表5-2,胆汁酸,栀子组,栀子黄柏组,Huangbai,-0.10437095764656787,0.8667590823903497,down_left,ZZ 2.1,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表5-2,C3,栀子组,栀子黄柏组,Huangbai,-0.1578947368421048,0.25,down_left,ZZ 2.1,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表5-2,C4,栀子组,栀子黄柏组,Huangbai,0.3888888888888889,1.0,line,ZZ 2.1,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表6-3,MDA,栀子组,栀子黄柏组,Huangbai,0.18811881188118812,0.8851580827001856,down_right,ZZ 2.1,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表6-3,SOD,栀子组,栀子黄柏组,Huangbai,-0.686434901158828,0.442045288531775,down_left,ZZ 2.1,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表6-4,权重评分,栀子组,栀子黄柏组,Huangbai,0.22727272727272727,0.7052738241116033,down_right,ZZ 2.1,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表5-1,ALT,栀子组,栀子甘草组,Gancao,0.25252893465779636,1.566374766026512,up_right,ZZ 2.1,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表5-1,AST,栀子组,栀子甘草组,Gancao,0.31104700134770885,0.31851221640875105,down_right,ZZ 2.1,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表5-1,总胆红素,栀子组,栀子甘草组,Gancao,0.1155234657039709,0.9473777777777777,down_right,ZZ 2.1,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表5-2,胆汁酸,栀子组,栀子甘草组,Gancao,-0.06384310452743581,1.0776620872448268,up_left,ZZ 2.1,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表5-2,C3,栀子组,栀子甘草组,Gancao,0.05263157894736847,0.25,down_right,ZZ 2.1,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表5-2,C4,栀子组,栀子甘草组,Gancao,-0.0,1.0,line,ZZ 2.1,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表6-3,MDA,栀子组,栀子甘草组,Gancao,0.8811881188118815,0.7877875424529953,down_right,ZZ 2.1,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表6-3,SOD,栀子组,栀子甘草组,Gancao,-0.760736196319019,0.5113078218869724,down_left,ZZ 2.1,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表6-4,权重评分,栀子组,栀子甘草组,Gancao,0.18181818181818182,1.1198981996418136,up_right,ZZ 2.1,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表5-1,ALT,黄柏组,栀子黄柏组,Zhizi,0.5191834502870685,0.7959564438329799,down_right,HB 1.3,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表5-1,AST,黄柏组,栀子黄柏组,Zhizi,0.5132033355795148,0.15161053933580712,down_right,HB 1.3,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表5-1,总胆红素,黄柏组,栀子黄柏组,Zhizi,0.3826714801444045,0.2875446334803613,down_right,HB 1.3,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表5-2,胆汁酸,黄柏组,栀子黄柏组,Zhizi,0.31034842478614655,1.0722804144705158,up_right,HB 1.3,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表5-2,C3,黄柏组,栀子黄柏组,Zhizi,0.2631578947368423,1.0,line,HB 1.3,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表5-2,C4,黄柏组,栀子黄柏组,Zhizi,0.8333333333333336,1.0,line,HB 1.3,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表6-3,MDA,黄柏组,栀子黄柏组,Zhizi,0.24752475247524758,1.0659892055995954,up_right,HB 1.3,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表6-3,SOD,黄柏组,栀子黄柏组,Zhizi,-0.8343558282208584,0.9071298163521029,down_left,HB 1.3,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表6-4,权重评分,黄柏组,栀子黄柏组,Zhizi,0.4090909090909091,0.748225,down_right,HB 1.3,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表5-1,ALT,黄柏组,黄柏甘草组,Gancao,0.19365715847990536,2.013909899368488,up_right,HB 1.3,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表5-1,AST,黄柏组,黄柏甘草组,Gancao,0.04750673854447428,0.8512068052930055,down_right,HB 1.3,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表5-1,总胆红素,黄柏组,黄柏甘草组,Gancao,-0.014440433212996403,1.3442554085276208,up_left,HB 1.3,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表5-2,胆汁酸,黄柏组,黄柏甘草组,Gancao,-0.04177967869810135,0.537441824153129,down_left,HB 1.3,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表5-2,C3,黄柏组,黄柏甘草组,Gancao,0.31578947368421023,4.0,up_right,HB 1.3,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表5-2,C4,黄柏组,黄柏甘草组,Gancao,0.4444444444444447,1.0,line,HB 1.3,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表6-3,MDA,黄柏组,黄柏甘草组,Gancao,0.19306930693069338,1.1619160060718503,up_right,HB 1.3,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表6-3,SOD,黄柏组,黄柏甘草组,Gancao,-0.4089979550102249,1.703833503015115,up_left,HB 1.3,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表6-4,权重评分,黄柏组,黄柏甘草组,Gancao,0.13636363636363635,1.0920249999999998,up_right,HB 1.3,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表5-1,ALT,甘草组,栀子甘草组,Zhizi,0.8317688872687506,0.5556024563935674,down_right,GC 0.6,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表5-1,AST,甘草组,栀子甘草组,Zhizi,0.6147447776280323,0.30878072198043854,down_right,GC 0.6,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表5-1,总胆红素,甘草组,栀子甘草组,Zhizi,0.16606498194945846,0.6579012345679013,down_right,GC 0.6,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表5-2,胆汁酸,甘草组,栀子甘草组,Zhizi,0.5137700813686626,3.6446280991735533,up_right,GC 0.6,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表5-2,C3,甘草组,栀子甘草组,Zhizi,0.631578947368421,1.0,line,GC 0.6,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表5-2,C4,甘草组,栀子甘草组,Zhizi,0.5555555555555555,1.0,line,GC 0.6,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表6-3,MDA,甘草组,栀子甘草组,Zhizi,1.133663366336634,0.5978318631097885,down_right,GC 0.6,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表6-3,SOD,甘草组,栀子甘草组,Zhizi,-0.6843899113837768,1.2357538453556691,up_left,GC 0.6,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表6-4,权重评分,甘草组,栀子甘草组,Zhizi,0.34,1.4667901234567904,up_right,GC 0.6,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表5-1,ALT,甘草组,黄柏甘草组,Huangbai,0.4116467693429327,2.122343650004765,up_right,GC 0.6,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表5-1,AST,甘草组,黄柏甘草组,Huangbai,0.13253874663072765,1.1514189509646287,up_right,GC 0.6,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表5-1,总胆红素,甘草组,黄柏甘草组,Huangbai,-0.0,0.7901234567901235,line,GC 0.6,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表5-2,胆汁酸,甘草组,黄柏甘草组,Huangbai,0.1211141247652827,1.4692378328741966,up_right,GC 0.6,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表5-2,C3,甘草组,黄柏甘草组,Huangbai,0.4736842105263156,4.0,up_right,GC 0.6,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表5-2,C4,甘草组,黄柏甘草组,Huangbai,0.5555555555555555,1.0,line,GC 0.6,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表6-3,MDA,甘草组,黄柏甘草组,Huangbai,0.38613861386138637,0.7321713253268147,down_right,GC 0.6,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表6-3,SOD,甘草组,黄柏甘草组,Huangbai,-0.18473074301295211,2.006661007740431,up_left,GC 0.6,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表6-4,权重评分,甘草组,黄柏甘草组,Huangbai,0.11272727272727275,1.3481790123456787,up_right,GC 0.6,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表5-1,ALT,栀子黄柏组,全方组,Gancao,0.01932014945776,0.49940814801299405,down_right,ZZ+HB 3.4,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表5-1,AST,栀子黄柏组,全方组,Gancao,-0.03234501347708898,1.2803231348016428,up_left,ZZ+HB 3.4,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表5-1,总胆红素,栀子黄柏组,全方组,Gancao,0.1588447653429601,3.579254930606282,up_right,ZZ+HB 3.4,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表5-2,胆汁酸,栀子黄柏组,全方组,Gancao,-0.1351971625286877,0.9261933197587908,down_left,ZZ+HB 3.4,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表5-2,C3,栀子黄柏组,全方组,Gancao,0.10526315789473635,4.0,up_right,ZZ+HB 3.4,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表5-2,C4,栀子黄柏组,全方组,Gancao,-0.27777777777777785,1.0,line,ZZ+HB 3.4,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表6-3,MDA,栀子黄柏组,全方组,Gancao,-0.004950495049504846,0.6082037894070645,down_left,ZZ+HB 3.4,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表6-3,SOD,栀子黄柏组,全方组,Gancao,1.0320381731424675,1.0950735241548535,up_right,ZZ+HB 3.4,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表6-4,权重评分,栀子黄柏组,全方组,Gancao,0.11454545454545452,1.1435397106485348,up_right,ZZ+HB 3.4,full,8.0,8.0,#009E73
+zhizibaipi_lilei2014,c,表5-1,ALT,栀子甘草组,全方组,Huangbai,-0.07527567666089485,0.7539741201842957,down_left,ZZ+GC 2.7,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表5-1,AST,栀子甘草组,全方组,Huangbai,-0.04885444743935308,0.8503487809790403,down_left,ZZ+GC 2.7,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表5-1,总胆红素,栀子甘草组,全方组,Huangbai,0.38989169675090257,0.9194970913867516,down_right,ZZ+GC 2.7,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表5-2,胆汁酸,栀子甘草组,全方组,Huangbai,-0.17572501564781973,0.7449333900226757,down_left,ZZ+GC 2.7,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表5-2,C3,栀子甘草组,全方组,Huangbai,-0.10526315789473693,4.0,up_left,ZZ+GC 2.7,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表5-2,C4,栀子甘草组,全方组,Huangbai,0.11111111111111102,1.0,line,ZZ+GC 2.7,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表6-3,MDA,栀子甘草组,全方组,Huangbai,-0.6980198019801982,0.6833777777777778,down_left,ZZ+GC 2.7,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表6-3,SOD,栀子甘草组,全方组,Huangbai,1.1063394683026586,0.946733203028423,down_right,ZZ+GC 2.7,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表6-4,权重评分,栀子甘草组,全方组,Huangbai,0.15999999999999998,0.7201624442387005,down_right,ZZ+GC 2.7,full,8.0,8.0,#CA402A
+zhizibaipi_lilei2014,c,表5-1,ALT,黄柏甘草组,全方组,Zhizi,0.34484644126492303,0.1973807932709828,down_right,HB+GC 1.9,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表5-1,AST,黄柏甘草组,全方组,Zhizi,0.4333515835579515,0.22804150505419296,down_right,HB+GC 1.9,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表5-1,总胆红素,黄柏甘草组,全方组,Zhizi,0.555956678700361,0.7656249999999998,down_right,HB+GC 1.9,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表5-2,胆汁酸,黄柏甘草组,全方组,Zhizi,0.2169309409555602,1.8479003906249993,up_right,HB+GC 1.9,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表5-2,C3,黄柏甘草组,全方组,Zhizi,0.05263157894736847,1.0,line,HB+GC 1.9,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表5-2,C4,黄柏甘草组,全方组,Zhizi,0.11111111111111102,1.0,line,HB+GC 1.9,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表6-3,MDA,黄柏甘草组,全方组,Zhizi,0.04950495049504934,0.557991000145159,down_right,HB+GC 1.9,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表6-3,SOD,黄柏甘草组,全方组,Zhizi,0.606680299931834,0.5830228382648662,down_right,HB+GC 1.9,full,8.0,8.0,#25498A
+zhizibaipi_lilei2014,c,表6-4,权重评分,黄柏甘草组,全方组,Zhizi,0.38727272727272727,0.7835214395274834,down_right,HB+GC 1.9,full,8.0,8.0,#25498A
+huangqi_gegen_liu2014_2017,d,刘倩表6,InsR,黄芪组,黄芪葛根汤组,Gegen,-0.05082776648271856,3.2909681130834976,up_left,AR 2.7,full,11.0,11.0,#CA402A
+huangqi_gegen_liu2014_2017,d,刘倩表6,TNF-α,黄芪组,黄芪葛根汤组,Gegen,-0.1148148148148149,3.28515625,up_left,AR 2.7,full,11.0,11.0,#CA402A
+huangqi_gegen_liu2014_2017,d,刘倩表7,AdipoR1,黄芪组,黄芪葛根汤组,Gegen,0.06682297772567403,0.6399999999999999,down_right,AR 2.7,full,11.0,11.0,#CA402A
+huangqi_gegen_liu2014_2017,d,刘倩表7,AMPK,黄芪组,黄芪葛根汤组,Gegen,-0.03417533432392277,0.390625,down_left,AR 2.7,full,11.0,11.0,#CA402A
+huangqi_gegen_liu2014_2017,d,刘倩表7,GLUT-4,黄芪组,黄芪葛根汤组,Gegen,0.22690217391304357,0.17361111111111113,down_right,AR 2.7,full,11.0,11.0,#CA402A
+huangqi_gegen_liu2014_2017,d,刘倩表8,p38 MAPK,黄芪组,黄芪葛根汤组,Gegen,0.034385303815355706,1.0423234012225542,up_right,AR 2.7,full,11.0,11.0,#CA402A
+huangqi_gegen_liu2014_2017,d,刘倩表8,PPARα,黄芪组,黄芪葛根汤组,Gegen,-0.20797011207970117,3.1371014076414823,up_left,AR 2.7,full,11.0,11.0,#CA402A
+huangqi_gegen_liu2014_2017,d,表1,治疗30d血糖,黄芪组,黄芪葛根汤组,Gegen,0.25539568345323743,0.8425891803385752,down_right,AR 2.7,full,11.0,11.0,#CA402A
+huangqi_gegen_liu2014_2017,d,表2,CHO,黄芪组,黄芪葛根汤组,Gegen,0.18750000000000014,0.6523668639053253,down_right,AR 2.7,full,11.0,11.0,#CA402A
+huangqi_gegen_liu2014_2017,d,表2,TG,黄芪组,黄芪葛根汤组,Gegen,0.04918032786885231,2.4693877551020416,up_right,AR 2.7,full,11.0,11.0,#CA402A
+huangqi_gegen_liu2014_2017,d,表4,ADPN,黄芪组,黄芪葛根汤组,Gegen,-0.04803493449781712,0.9822225765306123,down_left,AR 2.7,full,11.0,11.0,#CA402A
+huangqi_gegen_liu2014_2017,d,表4,GLUT4,黄芪组,黄芪葛根汤组,Gegen,0.0746753246753248,2.3884297520661155,up_right,AR 2.7,full,11.0,11.0,#CA402A
+huangqi_gegen_liu2014_2017,d,表4,INS,黄芪组,黄芪葛根汤组,Gegen,0.12550607287449342,1.1012040847431794,up_right,AR 2.7,full,11.0,11.0,#CA402A
+huangqi_gegen_liu2014_2017,d,表4,LEP,黄芪组,黄芪葛根汤组,Gegen,0.08480565371024743,1.9600000000000004,up_right,AR 2.7,full,11.0,11.0,#CA402A
+huangqi_gegen_liu2014_2017,d,表6,IL-12,黄芪组,黄芪葛根汤组,Gegen,-0.09363295880149809,0.7215863105561336,down_left,AR 2.7,full,11.0,11.0,#CA402A
+huangqi_gegen_liu2014_2017,d,表6,IL-15,黄芪组,黄芪葛根汤组,Gegen,0.05847953216374282,0.36770031688546845,down_right,AR 2.7,full,11.0,11.0,#CA402A
+huangqi_gegen_liu2014_2017,d,刘倩表6,InsR,葛根组,黄芪葛根汤组,Huangqi,0.1925646238745281,3.8092271105826403,up_right,PLR 1.35,full,11.0,11.0,#25498A
+huangqi_gegen_liu2014_2017,d,刘倩表6,TNF-α,葛根组,黄芪葛根汤组,Huangqi,0.06904761904761902,3.248140700309617,up_right,PLR 1.35,full,11.0,11.0,#25498A
+huangqi_gegen_liu2014_2017,d,刘倩表7,AdipoR1,葛根组,黄芪葛根汤组,Huangqi,0.12543962485345836,0.2228309093013387,down_right,PLR 1.35,full,11.0,11.0,#25498A
+huangqi_gegen_liu2014_2017,d,刘倩表7,AMPK,葛根组,黄芪葛根汤组,Huangqi,0.10995542347696892,0.3543083900226757,down_right,PLR 1.35,full,11.0,11.0,#25498A
+huangqi_gegen_liu2014_2017,d,刘倩表7,GLUT-4,葛根组,黄芪葛根汤组,Huangqi,0.10461956521739127,0.032818735559756354,down_right,PLR 1.35,full,11.0,11.0,#25498A
+huangqi_gegen_liu2014_2017,d,刘倩表8,p38 MAPK,葛根组,黄芪葛根汤组,Huangqi,0.4630240226095148,27.775748721694676,up_right,PLR 1.35,full,11.0,11.0,#25498A
+huangqi_gegen_liu2014_2017,d,刘倩表8,PPARα,葛根组,黄芪葛根汤组,Huangqi,0.17434620174346205,4.739691840277777,up_right,PLR 1.35,full,11.0,11.0,#25498A
+huangqi_gegen_liu2014_2017,d,表1,治疗30d血糖,葛根组,黄芪葛根汤组,Huangqi,0.036420863309352465,0.36444545777376025,down_right,PLR 1.35,full,11.0,11.0,#25498A
+huangqi_gegen_liu2014_2017,d,表2,CHO,葛根组,黄芪葛根汤组,Huangqi,0.06250000000000004,1.0,line,PLR 1.35,full,11.0,11.0,#25498A
+huangqi_gegen_liu2014_2017,d,表2,TG,葛根组,黄芪葛根汤组,Huangqi,0.03278688524590148,2.058601134215501,up_right,PLR 1.35,full,11.0,11.0,#25498A
+huangqi_gegen_liu2014_2017,d,表4,ADPN,葛根组,黄芪葛根汤组,Huangqi,0.16157205240174638,1.538154239880154,up_right,PLR 1.35,full,11.0,11.0,#25498A
+huangqi_gegen_liu2014_2017,d,表4,GLUT4,葛根组,黄芪葛根汤组,Huangqi,0.8961038961038961,4.515625,up_right,PLR 1.35,full,11.0,11.0,#25498A
+huangqi_gegen_liu2014_2017,d,表4,INS,葛根组,黄芪葛根汤组,Huangqi,0.680161943319838,1.0239512471655328,up_right,PLR 1.35,full,11.0,11.0,#25498A
+huangqi_gegen_liu2014_2017,d,表4,LEP,葛根组,黄芪葛根汤组,Huangqi,0.568904593639576,0.6049382716049385,down_right,PLR 1.35,full,11.0,11.0,#25498A
+huangqi_gegen_liu2014_2017,d,表6,IL-12,葛根组,黄芪葛根汤组,Huangqi,0.22097378277153545,0.41251900323881296,down_right,PLR 1.35,full,11.0,11.0,#25498A
+huangqi_gegen_liu2014_2017,d,表6,IL-15,葛根组,黄芪葛根汤组,Huangqi,0.304093567251462,0.593316289262235,down_right,PLR 1.35,full,11.0,11.0,#25498A
+huangqi_gegen_liu2014_2017,d,表8,Adipo R2/β-actin,黄芪组,黄芪葛根汤,Gegen,0.6041666666666665,0.33518005540166207,down_right,AR 2.7,full,3.0,3.0,#CA402A
+huangqi_gegen_liu2014_2017,d,表8,PPARα/β-actin,黄芪组,黄芪葛根汤,Gegen,0.0,0.8005540166204986,line,AR 2.7,full,3.0,3.0,#CA402A
+huangqi_gegen_liu2014_2017,d,表9,Adipo R2/β-actin,黄芪组,黄芪葛根汤,Gegen,0.2631578947368417,0.36,down_right,AR 2.7,full,3.0,3.0,#CA402A
+huangqi_gegen_liu2014_2017,d,表9,PPARα/β-actin,黄芪组,黄芪葛根汤,Gegen,0.1176470588235295,3.062500000000001,up_right,AR 2.7,full,3.0,3.0,#CA402A
+huangqi_gegen_liu2014_2017,d,表8,Adipo R2/β-actin,葛根组,黄芪葛根汤,Huangqi,0.22916666666666666,1.2099999999999997,up_right,PLR 1.35,full,3.0,3.0,#25498A
+huangqi_gegen_liu2014_2017,d,表8,PPARα/β-actin,葛根组,黄芪葛根汤,Huangqi,0.02500000000000003,1.284444444444445,up_right,PLR 1.35,full,3.0,3.0,#25498A
+huangqi_gegen_liu2014_2017,d,表9,Adipo R2/β-actin,葛根组,黄芪葛根汤,Huangqi,-0.31578947368421073,0.5625,down_left,PLR 1.35,full,3.0,3.0,#25498A
+huangqi_gegen_liu2014_2017,d,表9,PPARα/β-actin,葛根组,黄芪葛根汤,Huangqi,0.05882352941176475,5.4444444444444455,up_right,PLR 1.35,full,3.0,3.0,#25498A
+jinquegen_shenxiao_nie2022,e,表2,体重 After 4W,A1B0,A1B1,other herbs,0.12739609033972288,2.9381399962284935,up_right,JQG 3.1,full,7.0,7.0,#CA402A
+jinquegen_shenxiao_nie2022,e,表2,体重 After 8W,A1B0,A1B1,other herbs,0.2810450602919398,1.817594214876033,up_right,JQG 3.1,full,7.0,7.0,#CA402A
+jinquegen_shenxiao_nie2022,e,表3,FBG After 4W,A1B0,A1B1,other herbs,-0.011411665257819085,1.4587620172035758,up_left,JQG 3.1,full,7.0,7.0,#CA402A
+jinquegen_shenxiao_nie2022,e,表3,FBG After 8W,A1B0,A1B1,other herbs,0.032693093583980266,2.0408163265306123,up_right,JQG 3.1,full,7.0,7.0,#CA402A
+jinquegen_shenxiao_nie2022,e,表4,U-mAlb After 4W,A1B0,A1B1,other herbs,0.18321392016376653,0.6538238525390623,down_right,JQG 3.1,full,7.0,7.0,#CA402A
+jinquegen_shenxiao_nie2022,e,表4,U-mAlb After 8W,A1B0,A1B1,other herbs,0.4930340557275541,0.33390404819104313,down_right,JQG 3.1,full,7.0,7.0,#CA402A
+jinquegen_shenxiao_nie2022,e,表5,BUN,A1B0,A1B1,other herbs,0.3539870689655172,2.070791195716835,up_right,JQG 3.1,full,7.0,7.0,#CA402A
+jinquegen_shenxiao_nie2022,e,表5,Scr,A1B0,A1B1,other herbs,0.4855119124275596,1.1927919952474695,up_right,JQG 3.1,full,7.0,7.0,#CA402A
+jinquegen_shenxiao_nie2022,e,表7,CD68,A1B0,A1B1,other herbs,0.4,0.8520710059171599,down_right,JQG 3.1,full,10.0,10.0,#CA402A
+jinquegen_shenxiao_nie2022,e,表7,iNOS,A1B0,A1B1,other herbs,0.4347826086956521,0.41868512110726636,down_right,JQG 3.1,full,10.0,10.0,#CA402A
+jinquegen_shenxiao_nie2022,e,表9,p-p38MAPK/p38MAPK,A1B0,A1B1,other herbs,0.5404699738903394,0.06096631611034903,down_right,JQG 3.1,full,4.0,4.0,#CA402A
+jinquegen_shenxiao_nie2022,e,表9,OPN/β-actin,A1B0,A1B1,other herbs,0.41895261845386544,3.7681660899653977,up_right,JQG 3.1,full,4.0,4.0,#CA402A
+jinquegen_shenxiao_nie2022,e,表9,TGF-β1/β-actin,A1B0,A1B1,other herbs,0.5107398568019091,1.4778931180315267,up_right,JQG 3.1,full,4.0,4.0,#CA402A
+jinquegen_shenxiao_nie2022,e,表11,OPN mRNA 相对表达量,A1B0,A1B1,other herbs,0.24800000000000005,0.709141274238227,down_right,JQG 3.1,full,8.0,8.0,#CA402A
+jinquegen_shenxiao_nie2022,e,表11,TGF-β1 mRNA 相对表达量,A1B0,A1B1,other herbs,0.4833333333333331,1.0,line,JQG 3.1,full,8.0,8.0,#CA402A
+jinquegen_shenxiao_nie2022,e,表2,体重 After 4W,A0B1,A1B1,Jinquegen,0.08198899221863733,2.2347486788541677,up_right,SXJ 12.2,full,7.0,7.0,#25498A
+jinquegen_shenxiao_nie2022,e,表2,体重 After 8W,A0B1,A1B1,Jinquegen,0.16017911289753897,0.81422209848627,down_right,SXJ 12.2,full,7.0,7.0,#25498A
+jinquegen_shenxiao_nie2022,e,表3,FBG After 4W,A0B1,A1B1,Jinquegen,-0.034234995773457406,1.579437545653762,up_left,SXJ 12.2,full,7.0,7.0,#25498A
+jinquegen_shenxiao_nie2022,e,表3,FBG After 8W,A0B1,A1B1,Jinquegen,0.03596240294237838,0.5681674705184213,down_right,SXJ 12.2,full,7.0,7.0,#25498A
+jinquegen_shenxiao_nie2022,e,表4,U-mAlb After 4W,A0B1,A1B1,Jinquegen,0.03616513135448648,0.8539740114795915,down_right,SXJ 12.2,full,7.0,7.0,#25498A
+jinquegen_shenxiao_nie2022,e,表4,U-mAlb After 8W,A0B1,A1B1,Jinquegen,0.1653766769865841,2.5653139580930078,up_right,SXJ 12.2,full,7.0,7.0,#25498A
+jinquegen_shenxiao_nie2022,e,表5,BUN,A0B1,A1B1,Jinquegen,0.21282327586206903,1.7382728379264067,up_right,SXJ 12.2,full,7.0,7.0,#25498A
+jinquegen_shenxiao_nie2022,e,表5,Scr,A0B1,A1B1,Jinquegen,0.13715389568576966,0.7686245074122726,down_right,SXJ 12.2,full,7.0,7.0,#25498A
+jinquegen_shenxiao_nie2022,e,表7,CD68,A0B1,A1B1,Jinquegen,0.23529411764705885,0.6400000000000001,down_right,SXJ 12.2,full,10.0,10.0,#25498A
+jinquegen_shenxiao_nie2022,e,表7,iNOS,A0B1,A1B1,Jinquegen,0.3391304347826088,0.6173469387755102,down_right,SXJ 12.2,full,10.0,10.0,#25498A
+jinquegen_shenxiao_nie2022,e,表9,p-p38MAPK/p38MAPK,A0B1,A1B1,Jinquegen,0.4229765013054831,0.27700831024930744,down_right,SXJ 12.2,full,4.0,4.0,#25498A
+jinquegen_shenxiao_nie2022,e,表9,OPN/β-actin,A0B1,A1B1,Jinquegen,0.3216957605985038,1.0634765625,up_right,SXJ 12.2,full,4.0,4.0,#25498A
+jinquegen_shenxiao_nie2022,e,表9,TGF-β1/β-actin,A0B1,A1B1,Jinquegen,0.269689737470167,3.75390625,up_right,SXJ 12.2,full,4.0,4.0,#25498A
+jinquegen_shenxiao_nie2022,e,表11,OPN mRNA 相对表达量,A0B1,A1B1,Jinquegen,0.16799999999999998,1.3061224489795917,up_right,SXJ 12.2,full,8.0,8.0,#25498A
+jinquegen_shenxiao_nie2022,e,表11,TGF-β1 mRNA 相对表达量,A0B1,A1B1,Jinquegen,0.34166666666666673,1.8225000000000002,up_right,SXJ 12.2,full,8.0,8.0,#25498A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBV 200 s-1,DG 2,GH 1:2 (4),Honghua,0.12280701754385963,26.694444444444446,up_right,DG 2×,none,8.0,8.0,#CA402A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBV 1 s-1,DG 2,GH 1:2 (4),Honghua,0.11970260223048323,1.1952267174957714,up_right,DG 2×,none,8.0,8.0,#CA402A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBRVL,DG 2,GH 1:2 (4),Honghua,0.19859710653222273,1.4209051480864723,up_right,DG 2×,none,8.0,8.0,#CA402A
+danggui_honghua_jin2017_rat,f,表2-1-1,HCT,DG 2,GH 1:2 (4),Honghua,-0.12500000000000017,1.0,line,DG 2×,none,8.0,8.0,#CA402A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBV 30 s-1,DG 2,GH 1:2 (4),Honghua,0.10769230769230746,4.775034293552812,up_right,DG 2×,none,8.0,8.0,#CA402A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBRVH,DG 2,GH 1:2 (4),Honghua,0.6982758620689651,1.037379972565158,up_right,DG 2×,none,8.0,8.0,#CA402A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBV 5 s-1,DG 2,GH 1:2 (4),Honghua,0.12098298676748591,1.852623456790123,up_right,DG 2×,none,8.0,8.0,#CA402A
+danggui_honghua_jin2017_rat,f,表2-1-1,ESR,DG 2,GH 1:2 (4),Honghua,-0.24369747899159666,4.982976066597293,up_left,DG 2×,none,8.0,8.0,#CA402A
+danggui_honghua_jin2017_rat,f,表2-1-1,PV (200 s-1),DG 2,GH 1:2 (4),Honghua,-0.10144927536231861,5.0625,up_left,DG 2×,none,8.0,8.0,#CA402A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBV 200 s-1,DG 4,GH 1:2 (8),Honghua,0.20467836257309974,66.48520710059171,up_right,DG 4×,full,8.0,8.0,#CA402A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBV 1 s-1,DG 4,GH 1:2 (8),Honghua,0.124907063197026,15.061791383219955,up_right,DG 4×,full,8.0,8.0,#CA402A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBRVL,DG 4,GH 1:2 (8),Honghua,0.2814555019728188,4.028070089344593,up_right,DG 4×,full,8.0,8.0,#CA402A
+danggui_honghua_jin2017_rat,f,表2-1-1,HCT,DG 4,GH 1:2 (8),Honghua,-0.25000000000000033,6.25,up_left,DG 4×,full,8.0,8.0,#CA402A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBV 30 s-1,DG 4,GH 1:2 (8),Honghua,0.18076923076923104,35.082840236686394,up_right,DG 4×,full,8.0,8.0,#CA402A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBRVH,DG 4,GH 1:2 (8),Honghua,0.22413793103448254,0.1310007796836712,down_right,DG 4×,full,8.0,8.0,#CA402A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBV 5 s-1,DG 4,GH 1:2 (8),Honghua,0.15311909262759932,19.738979591836735,up_right,DG 4×,full,8.0,8.0,#CA402A
+danggui_honghua_jin2017_rat,f,表2-1-1,ESR,DG 4,GH 1:2 (8),Honghua,0.3081232492997199,1.0799692425990006,up_right,DG 4×,full,8.0,8.0,#CA402A
+danggui_honghua_jin2017_rat,f,表2-1-1,PV (200 s-1),DG 4,GH 1:2 (8),Honghua,0.7681159420289853,0.005102040816326532,down_right,DG 4×,full,8.0,8.0,#CA402A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBV 200 s-1,HH10,GH 1:2 (8),Danggui,0.0467836257309942,7.781163434903048,up_right,HH 10×,full,8.0,8.0,#25498A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBV 1 s-1,HH10,GH 1:2 (8),Danggui,-0.028996282527881084,16.942786450362213,up_left,HH 10×,full,8.0,8.0,#25498A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBRVL,HH10,GH 1:2 (8),Danggui,0.23191582639193345,5.629566760541647,up_right,HH 10×,full,8.0,8.0,#25498A
+danggui_honghua_jin2017_rat,f,表2-1-1,HCT,HH10,GH 1:2 (8),Danggui,-0.7500000000000003,11.111111111111112,up_left,HH 10×,full,8.0,8.0,#25498A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBV 30 s-1,HH10,GH 1:2 (8),Danggui,0.026923076923077036,10.293402777777779,up_right,HH 10×,full,8.0,8.0,#25498A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBRVH,HH10,GH 1:2 (8),Danggui,1.0086206896551722,12.906721536351162,up_right,HH 10×,full,8.0,8.0,#25498A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBV 5 s-1,HH10,GH 1:2 (8),Danggui,-0.0018903591682420933,14.039918710988532,up_left,HH 10×,full,8.0,8.0,#25498A
+danggui_honghua_jin2017_rat,f,表2-1-1,ESR,HH10,GH 1:2 (8),Danggui,0.2605042016806723,0.47998633004400015,down_right,HH 10×,full,8.0,8.0,#25498A
+danggui_honghua_jin2017_rat,f,表2-1-1,PV (200 s-1),HH10,GH 1:2 (8),Danggui,0.08695652173913052,0.11111111111111113,down_right,HH 10×,full,8.0,8.0,#25498A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBV 200 s-1,HH6,GH 1:4 (4),Danggui,-0.26900584795321636,1.7100591715976332,up_left,HH 6×,none,8.0,8.0,#25498A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBV 1 s-1,HH6,GH 1:4 (4),Danggui,0.06468401486988855,0.3993343198902661,down_right,HH 6×,none,8.0,8.0,#25498A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBRVL,HH6,GH 1:4 (4),Danggui,0.4449802718106093,0.213742917768484,down_right,HH 6×,none,8.0,8.0,#25498A
+danggui_honghua_jin2017_rat,f,表2-1-1,HCT,HH6,GH 1:4 (4),Danggui,-1.0000000000000007,0.25,down_left,HH 6×,none,8.0,8.0,#25498A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBV 30 s-1,HH6,GH 1:4 (4),Danggui,-0.15769230769230744,1.0832986255726782,up_left,HH 6×,none,8.0,8.0,#25498A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBRVH,HH6,GH 1:4 (4),Danggui,0.23275862068965555,1.157667040538375,up_right,HH 6×,none,8.0,8.0,#25498A
+danggui_honghua_jin2017_rat,f,表2-1-1,WBV 5 s-1,HH6,GH 1:4 (4),Danggui,-0.030245746691871477,0.5951020408163268,down_left,HH 6×,none,8.0,8.0,#25498A
+danggui_honghua_jin2017_rat,f,表2-1-1,ESR,HH6,GH 1:4 (4),Danggui,0.6470588235294117,0.2669444444444445,down_right,HH 6×,none,8.0,8.0,#25498A
+danggui_honghua_jin2017_rat,f,表2-1-1,PV (200 s-1),HH6,GH 1:4 (4),Danggui,-0.04347826086956526,1.5147928994082842,up_left,HH 6×,none,8.0,8.0,#25498A
+danggui_honghua_jin2017_mouse,g,表2-2-1,WBC,DG1,GH 1:2 (2),Honghua,0.09876543209876551,0.6944444444444445,down_right,DG 1×,none,8.0,8.0,#CA402A
+danggui_honghua_jin2017_mouse,g,表2-2-1,RBC,DG1,GH 1:2 (2),Honghua,0.1299999999999999,0.37180249851279,down_right,DG 1×,none,8.0,8.0,#CA402A
+danggui_honghua_jin2017_mouse,g,表2-2-1,HGB,DG1,GH 1:2 (2),Honghua,-0.12231559290382699,0.1111111111111111,down_left,DG 1×,none,8.0,8.0,#CA402A
+danggui_honghua_jin2017_mouse,g,表2-2-1,SI,DG1,GH 1:2 (2),Honghua,-0.037313432835821427,0.42250000000000004,down_left,DG 1×,none,8.0,8.0,#CA402A
+danggui_honghua_jin2017_mouse,g,表2-2-1,TI,DG1,GH 1:2 (2),Honghua,-0.04694835680751179,0.3036234902124116,down_left,DG 1×,none,8.0,8.0,#CA402A
+danggui_honghua_jin2017_mouse,g,表2-2-1,PC,DG1,GH 1:2 (2),Honghua,-0.3181047155942553,0.8081762630422915,down_left,DG 1×,none,8.0,8.0,#CA402A
+danggui_honghua_jin2017_mouse,g,表2-2-1,HCT,DG1,GH 1:2 (2),Honghua,-0.20571428571428538,0.1825619834710743,down_left,DG 1×,none,8.0,8.0,#CA402A
+danggui_honghua_jin2017_mouse,g,表2-2-1,LC,DG1,GH 1:2 (2),Honghua,0.02173913043478263,0.7159763313609467,down_right,DG 1×,none,8.0,8.0,#CA402A
+danggui_honghua_jin2017_mouse,g,表2-2-1,WBC,DG2,GH 2:1 (2),Honghua,0.16049382716049368,2.6776859504132227,up_right,DG 2×,full,8.0,8.0,#CA402A
+danggui_honghua_jin2017_mouse,g,表2-2-1,RBC,DG2,GH 2:1 (2),Honghua,-0.14000000000000057,7.398400000000001,up_left,DG 2×,full,8.0,8.0,#CA402A
+danggui_honghua_jin2017_mouse,g,表2-2-1,HGB,DG2,GH 2:1 (2),Honghua,-0.14005602240896348,2.0233921473304926,up_left,DG 2×,full,8.0,8.0,#CA402A
+danggui_honghua_jin2017_mouse,g,表2-2-1,SI,DG2,GH 2:1 (2),Honghua,-0.253731343283582,6.7215363511659785,up_left,DG 2×,full,8.0,8.0,#CA402A
+danggui_honghua_jin2017_mouse,g,表2-2-1,TI,DG2,GH 2:1 (2),Honghua,-0.19248826291079824,0.6006249999999999,down_left,DG 2×,full,8.0,8.0,#CA402A
+danggui_honghua_jin2017_mouse,g,表2-2-1,PC,DG2,GH 2:1 (2),Honghua,0.5778581929209546,6.276570981075265,up_right,DG 2×,full,8.0,8.0,#CA402A
+danggui_honghua_jin2017_mouse,g,表2-2-1,HCT,DG2,GH 2:1 (2),Honghua,-0.2028571428571431,3.765905303401627,up_left,DG 2×,full,8.0,8.0,#CA402A
+danggui_honghua_jin2017_mouse,g,表2-2-1,LC,DG2,GH 2:1 (2),Honghua,0.17391304347826056,0.5102040816326531,down_right,DG 2×,full,8.0,8.0,#CA402A

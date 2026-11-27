@@ -1,0 +1,176 @@
+{
+  "size_mm": [
+    183,
+    245
+  ],
+  "height_reduction_percent": 14.035087719298245,
+  "source_coordinates_and_limits_unchanged": true,
+  "text_outside_canvas": [],
+  "svg_raster_images": 0,
+  "preserved_source_hashes": 29,
+  "axes_mm": {
+    "a": [
+      7,
+      209,
+      170,
+      30
+    ],
+    "b": [
+      18,
+      159,
+      62,
+      31
+    ],
+    "c": [
+      110,
+      155,
+      66,
+      41
+    ],
+    "d": [
+      18,
+      79,
+      77,
+      50
+    ],
+    "e": [
+      116,
+      108,
+      60,
+      23
+    ],
+    "f": [
+      116,
+      78,
+      60,
+      23
+    ],
+    "g": [
+      18,
+      25,
+      75,
+      26
+    ],
+    "h": [
+      124,
+      25,
+      54,
+      28
+    ]
+  },
+  "c_axes_aspect": "rectangular; ranges unchanged at 33–67%",
+  "typography": {
+    "base_pt_counts": {
+      "10.0": 109,
+      "13.5": 8,
+      "11.0": 17,
+      "9.5": 10
+    },
+    "svg_font_pt_counts": {
+      "6.65": 19,
+      "7.0": 41,
+      "7.7": 5,
+      "9.5": 158,
+      "10.0": 235,
+      "11.0": 55,
+      "13.5": 8
+    },
+    "smallest_math_script_pt": 6.65
+  },
+  "text_intersections_over_0_15_mm2": [],
+  "categorical_h_padding": [
+    7.5,
+    -0.5
+  ],
+  "source_coordinates_and_values_unchanged": true,
+  "removed_linebreaks": [
+    "b xlabel",
+    "c xlabel"
+  ],
+  "displayed_axes_limits": {
+    "a": {
+      "x": [
+        0.0,
+        1.0
+      ],
+      "y": [
+        0.0,
+        1.0
+      ]
+    },
+    "b": {
+      "x": [
+        0.0,
+        0.7
+      ],
+      "y": [
+        -5.0,
+        91.0
+      ]
+    },
+    "c": {
+      "x": [
+        33.0,
+        67.0
+      ],
+      "y": [
+        33.0,
+        67.0
+      ]
+    },
+    "d": {
+      "x": [
+        0.199,
+        0.271
+      ],
+      "y": [
+        0.72,
+        1.3049734457554791
+      ]
+    },
+    "e": {
+      "x": [
+        -20.0,
+        45.0
+      ],
+      "y": [
+        -0.12,
+        2.08
+      ]
+    },
+    "f": {
+      "x": [
+        -20.0,
+        45.0
+      ],
+      "y": [
+        -0.12,
+        2.08
+      ]
+    },
+    "g": {
+      "x": [
+        0.0,
+        120.0
+      ],
+      "y": [
+        -0.025,
+        0.1
+      ]
+    },
+    "h": {
+      "x": [
+        1.0,
+        3000.0
+      ],
+      "y": [
+        7.5,
+        -0.5
+      ]
+    }
+  },
+  "ef_shared_sd_labels": 1,
+  "ef_shared_beta_legends": 1,
+  "ef_graph_height_mm": 23,
+  "ef_bar_display_height_factor": 1.8572192513368981
+}

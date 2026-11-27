@@ -1,0 +1,6 @@
+{
+  "source": "obsidian/99_Assets/source_audits/261029_reviewed_case_tables/all_comparisons.csv",
+  "rows": 8,
+  "intervals": "unadjusted, exploratory; independent normal groups; sample SD=SEM sqrt(6)",
+  "note": "time points are repeated observations on shared rat groups; topical concentrations equal, actual applied mass unreported"
+}

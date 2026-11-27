@@ -1,0 +1,30 @@
+key,pair_id,group_A,group_AB,B,role_B,group_normal,group_model,disp_label,note
+cnki:Jin2017_DangguiHonghua_thesis,cnki:Jin2017_DangguiHonghua_thesis#1,DG 2,GH 1:2 (4),红花,표시 없음,正常,模型,x±s,"쥐 혈어. GH1:2(4) 총 60g → 当归 20g = DG 2배. 1배=当归 10g·红花 8g, 배합 1배 총량 15g(ft:2185-2189 쥐, 2741-2749 생쥐); 쥐 g/kg 열 DG1=0.9·HH1=0.72·GH1:2(8)=10.8(PDF p.51 텍스트층)"
+cnki:Jin2017_DangguiHonghua_thesis,cnki:Jin2017_DangguiHonghua_thesis#2,DG 4,GH 1:2 (8),红花,표시 없음,正常,模型,x±s,"쥐 혈어. GH1:2(8) 총 120g → 当归 40g = DG 4배. 1배=当归 10g·红花 8g, 배합 1배 총량 15g(ft:2185-2189 쥐, 2741-2749 생쥐); 쥐 g/kg 열 DG1=0.9·HH1=0.72·GH1:2(8)=10.8(PDF p.51 텍스트층)"
+cnki:Jin2017_DangguiHonghua_thesis,cnki:Jin2017_DangguiHonghua_thesis#3,HH10,GH 1:2 (8),当归,표시 없음,正常,模型,x±s,"쥐 혈어. GH1:2(8) 총 120g → 红花 80g = HH 10배. 1배=当归 10g·红花 8g, 배합 1배 총량 15g(ft:2185-2189 쥐, 2741-2749 생쥐); 쥐 g/kg 열 DG1=0.9·HH1=0.72·GH1:2(8)=10.8(PDF p.51 텍스트층)"
+cnki:Jin2017_DangguiHonghua_thesis,cnki:Jin2017_DangguiHonghua_thesis#4,HH6,GH 1:4 (4),当归,표시 없음,正常,模型,x±s,"쥐 혈어. GH1:4(4) 총 60g → 红花 48g = HH 6배. 1배=当归 10g·红花 8g, 배합 1배 총량 15g(ft:2185-2189 쥐, 2741-2749 생쥐); 쥐 g/kg 열 DG1=0.9·HH1=0.72·GH1:2(8)=10.8(PDF p.51 텍스트층)"
+cnki:Jin2017_DangguiHonghua_thesis,cnki:Jin2017_DangguiHonghua_thesis#5,DG1,GH 1:2 (2),红花,표시 없음,正常,模型,x±s,"생쥐 혈허. GH1:2(2) 총 30g → 当归 10g = DG 1배. 1배=当归 10g·红花 8g, 배합 1배 총량 15g(ft:2185-2189 쥐, 2741-2749 생쥐); 쥐 g/kg 열 DG1=0.9·HH1=0.72·GH1:2(8)=10.8(PDF p.51 텍스트층)"
+cnki:Jin2017_DangguiHonghua_thesis,cnki:Jin2017_DangguiHonghua_thesis#6,DG2,GH 2:1 (2),红花,표시 없음,正常,模型,x±s,"생쥐 혈허. GH2:1(2) 총 30g → 当归 20g = DG 2배. 1배=当归 10g·红花 8g, 배합 1배 총량 15g(ft:2185-2189 쥐, 2741-2749 생쥐); 쥐 g/kg 열 DG1=0.9·HH1=0.72·GH1:2(8)=10.8(PDF p.51 텍스트층)"
+cnki:Yan2017_TaorenDahuang_RSM,cnki:Yan2017_TaorenDahuang_RSM#1,PS (1),"PS-RRR (1:5, 6)",大黄,표시 없음,对照,模型,x±s,"1:5 총 0.96 g/kg → 桃仁 0.16 = PS(1) 0.16 (表1, ft:197)"
+cnki:Yan2017_TaorenDahuang_RSM,cnki:Yan2017_TaorenDahuang_RSM#2,PS (2),"PS-RRR (2:5, 7)",大黄,표시 없음,对照,模型,x±s,2:5 총 1.12 → 桃仁 0.32 = PS(2) 0.32 (ft:199)
+cnki:Yan2017_TaorenDahuang_RSM,cnki:Yan2017_TaorenDahuang_RSM#3,PS (2),"PS-RRR (1:1, 4)",大黄,표시 없음,对照,模型,x±s,1:1 총 0.64 → 桃仁 0.32 = PS(2) (ft:202)
+cnki:Yan2017_TaorenDahuang_RSM,cnki:Yan2017_TaorenDahuang_RSM#4,RRR (2),"PS-RRR (1:1, 4)",桃仁,표시 없음,对照,模型,x±s,1:1 총 0.64 → 大黄 0.32 = RRR(2) (ft:202)
+cnki:Yan2017_TaorenDahuang_RSM,cnki:Yan2017_TaorenDahuang_RSM#5,PS (10),"PS-RRR (5:1, 12)",大黄,표시 없음,对照,模型,x±s,5:1 총 1.92 → 桃仁 1.60 = PS(10) 1.60 (ft:209)
+cnki:Yan2017_TaorenDahuang_RSM,cnki:Yan2017_TaorenDahuang_RSM#6,RRR (2),"PS-RRR (5:1, 12)",桃仁,표시 없음,对照,模型,x±s,5:1 총 1.92 → 大黄 0.32 = RRR(2) (ft:209)
+cnki:LiuYe2014_HuangqiGegen_thesis,cnki:LiuYe2014_HuangqiGegen_thesis#1,黄芪组,黄芪葛根汤组,葛根,표시 없음,正常组,模型组,x±s,"黄芪 2.7 + 葛根 1.35 = 汤 4.05 g/kg, 2:1 (刘烨 ft:510,516-517)"
+cnki:LiuYe2014_HuangqiGegen_thesis,cnki:LiuYe2014_HuangqiGegen_thesis#2,葛根组,黄芪葛根汤组,黄芪,표시 없음,正常组,模型组,x±s,같은 근거
+cnki:LiuYe2014_HuangqiGegen_thesis,cnki:LiuYe2014_HuangqiGegen_thesis#3,黄芪组,黄芪葛根汤,葛根,표시 없음,正常组,模型组,x±s,刘烨 表8·9 의 군 이름
+cnki:LiuYe2014_HuangqiGegen_thesis,cnki:LiuYe2014_HuangqiGegen_thesis#4,葛根组,黄芪葛根汤,黄芪,표시 없음,正常组,模型组,x±s,刘烨 表8·9 의 군 이름
+cnki:Nie2022_JinquegenShenxiao_thesis,cnki:Nie2022_JinquegenShenxiao_thesis#1,A1B0,A1B1,肾消通络方去金雀根,표시 없음,S,A0B0,x±s,金雀根 3.1 + 去金雀根方 12.2 = 全方 15.3 g/kg (ft:640-641)
+cnki:Nie2022_JinquegenShenxiao_thesis,cnki:Nie2022_JinquegenShenxiao_thesis#2,A0B1,A1B1,金雀根,표시 없음,S,A0B0,x±s,같은 근거
+cnki:LiShengzhi2004_Shenqiwan_thesis,cnki:LiShengzhi2004_Shenqiwan_thesis#1,桂附组,肾气组,六味(熟地·山萸肉·山药·茯苓·泽泻·牡丹皮),표시 없음,正常组,模型组,x±s,"肾气 7.29 g/kg × 桂附 6/81 = 0.54 = 桂附组 0.54 (ft:1347,1353-1354)"
+cnki:LiShengzhi2004_Shenqiwan_thesis,cnki:LiShengzhi2004_Shenqiwan_thesis#2,六味组,肾气组,桂附(附子·桂枝),표시 없음,正常组,模型组,x±s,"肾气 7.29 × 六味 75/81 = 6.75, 六味组은 6.66 g/kg 로 인쇄(1.3% 적음) (ft:1347,1353-1354)"
+cnki:LiLei2014_Zhizibaipi_thesis,cnki:LiLei2014_Zhizibaipi_thesis#1,栀子组,栀子黄柏组,黄柏,표시 없음,正常组,阳黄证模型组,x±s,"10:6:3, 全方 4.0 → 栀子 2.11·黄柏 1.26·甘草 0.63; 단미 인쇄 2.1·1.3·0.6, 두 味 3.4·2.7·1.9 = 단미 합 (ft:3203,3207); 인쇄 반올림 안에서 같음"
+cnki:LiLei2014_Zhizibaipi_thesis,cnki:LiLei2014_Zhizibaipi_thesis#2,栀子组,栀子甘草组,炙甘草,표시 없음,正常组,阳黄证模型组,x±s,"10:6:3, 全方 4.0 → 栀子 2.11·黄柏 1.26·甘草 0.63; 단미 인쇄 2.1·1.3·0.6, 두 味 3.4·2.7·1.9 = 단미 합 (ft:3203,3207); 인쇄 반올림 안에서 같음"
+cnki:LiLei2014_Zhizibaipi_thesis,cnki:LiLei2014_Zhizibaipi_thesis#3,黄柏组,栀子黄柏组,栀子,표시 없음,正常组,阳黄证模型组,x±s,"10:6:3, 全方 4.0 → 栀子 2.11·黄柏 1.26·甘草 0.63; 단미 인쇄 2.1·1.3·0.6, 두 味 3.4·2.7·1.9 = 단미 합 (ft:3203,3207); 인쇄 반올림 안에서 같음"
+cnki:LiLei2014_Zhizibaipi_thesis,cnki:LiLei2014_Zhizibaipi_thesis#4,黄柏组,黄柏甘草组,炙甘草,표시 없음,正常组,阳黄证模型组,x±s,"10:6:3, 全方 4.0 → 栀子 2.11·黄柏 1.26·甘草 0.63; 단미 인쇄 2.1·1.3·0.6, 두 味 3.4·2.7·1.9 = 단미 합 (ft:3203,3207); 인쇄 반올림 안에서 같음"
+cnki:LiLei2014_Zhizibaipi_thesis,cnki:LiLei2014_Zhizibaipi_thesis#5,甘草组,栀子甘草组,栀子,표시 없음,正常组,阳黄证模型组,x±s,"10:6:3, 全方 4.0 → 栀子 2.11·黄柏 1.26·甘草 0.63; 단미 인쇄 2.1·1.3·0.6, 두 味 3.4·2.7·1.9 = 단미 합 (ft:3203,3207); 인쇄 반올림 안에서 같음"
+cnki:LiLei2014_Zhizibaipi_thesis,cnki:LiLei2014_Zhizibaipi_thesis#6,甘草组,黄柏甘草组,黄柏,표시 없음,正常组,阳黄证模型组,x±s,"10:6:3, 全方 4.0 → 栀子 2.11·黄柏 1.26·甘草 0.63; 단미 인쇄 2.1·1.3·0.6, 두 味 3.4·2.7·1.9 = 단미 합 (ft:3203,3207); 인쇄 반올림 안에서 같음"
+cnki:LiLei2014_Zhizibaipi_thesis,cnki:LiLei2014_Zhizibaipi_thesis#7,栀子黄柏组,全方组,炙甘草,표시 없음,正常组,阳黄证模型组,x±s,"10:6:3, 全方 4.0 → 栀子 2.11·黄柏 1.26·甘草 0.63; 단미 인쇄 2.1·1.3·0.6, 두 味 3.4·2.7·1.9 = 단미 합 (ft:3203,3207); 인쇄 반올림 안에서 같음"
+cnki:LiLei2014_Zhizibaipi_thesis,cnki:LiLei2014_Zhizibaipi_thesis#8,栀子甘草组,全方组,黄柏,표시 없음,正常组,阳黄证模型组,x±s,"10:6:3, 全方 4.0 → 栀子 2.11·黄柏 1.26·甘草 0.63; 단미 인쇄 2.1·1.3·0.6, 두 味 3.4·2.7·1.9 = 단미 합 (ft:3203,3207); 인쇄 반올림 안에서 같음"
+cnki:LiLei2014_Zhizibaipi_thesis,cnki:LiLei2014_Zhizibaipi_thesis#9,黄柏甘草组,全方组,栀子,표시 없음,正常组,阳黄证模型组,x±s,"10:6:3, 全方 4.0 → 栀子 2.11·黄柏 1.26·甘草 0.63; 단미 인쇄 2.1·1.3·0.6, 두 味 3.4·2.7·1.9 = 단미 합 (ft:3203,3207); 인쇄 반올림 안에서 같음"

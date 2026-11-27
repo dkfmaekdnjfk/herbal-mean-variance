@@ -1,0 +1,9 @@
+{
+  "summary_groups_checked": 210,
+  "finite_distribution_rows_checked": 1368,
+  "exact_distribution_variance_flag_changes": 0,
+  "exact_distribution_mean_flag_changes": 0,
+  "max_exact_distribution_ratio_difference": 0.0005797554545838857,
+  "max_function_noise_identity_integration_difference": 4.832111864173927e-06,
+  "original_inputs_unchanged": true
+}

@@ -1,0 +1,45 @@
+{
+  "hypothetical": true,
+  "covariance": [
+    [
+      0.01,
+      0.0
+    ],
+    [
+      0.0,
+      0.0025
+    ]
+  ],
+  "style": {
+    "figure_width_mm": 183,
+    "figure_height_mm": 145,
+    "axis_label_pt": 10,
+    "tick_legend_pt": 9,
+    "panel_tag_pt": 12,
+    "axis_stroke_pt": 1.2,
+    "data_stroke_pt": 2.4,
+    "reference_stroke_pt": [
+      1.1,
+      1.2
+    ],
+    "footer_pt": 9,
+    "A": "#000000",
+    "low": "#25498A",
+    "high": "#CA402A"
+  },
+  "width_mm": 183,
+  "height_mm": 145,
+  "contour": "xi.T @ inv(Sigma) @ xi = 1; not support, CI or fitted data ellipse",
+  "arrows": "output sensitivity wrt xi, common display multiplier .07",
+  "intervals": "centered response / SD0; plus/minus one SD, not CI",
+  "original_source_rows": 11,
+  "hashes": {
+    "results/final/261030_theory_conditions/figure_connections.csv": "3584901ded9f195f298a5214f852e3ab1eae0e745b5b3ab877f01bc0482cbd09",
+    "obsidian/01_Paper/Theory_MeanVariance.md": "123fba80dc7acb88c7b9a94a996dbc7940ea609311230618d3e9eb36ce87d810",
+    "code/scripts/_figstyle.py": "e8b8012732bb8c55b6449abeb374c9782b53b75e77e0120f3d68d64be81628ff",
+    "code/scripts/261030_figure2_conditions/plot.py": "050ccfc8c396a35f28d295ac409ac0190b00b10f241f65c2a387cc785059b499",
+    "code/scripts/261030_figure2_conditions/visual_check.py": "17e61a77476984eaca03163ebbd3e1d9fa9f58ec4564b6f897ae773db0250c57",
+    "code/scripts/261030_figure2_conditions/model.py": "c06434fa22827a4efa826c55db25a65e47cbefcd2c06fe8c3bae4fd56f4210bb",
+    "code/scripts/261030_figure2_conditions/verify.py": "57e78387ec50cd03ddeec7e9a8f0e36ecd537b7bb611dde6e70e8e2fe409492e"
+  }
+}

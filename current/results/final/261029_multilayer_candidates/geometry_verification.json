@@ -1,0 +1,49 @@
+{
+  "upstream_draws": 32768,
+  "seed": 261032,
+  "inner_orders": [
+    5,
+    7
+  ],
+  "checks": [
+    {
+      "candidate": "A",
+      "q": 0.05,
+      "mean_difference": 5.551115123125783e-17,
+      "variance_difference": 1.0694570229397016e-15
+    },
+    {
+      "candidate": "effect",
+      "q": 0.05,
+      "mean_difference": 1.4432899320127035e-15,
+      "variance_difference": 9.003648521188623e-15
+    },
+    {
+      "candidate": "regulator",
+      "q": 0.05,
+      "mean_difference": 3.885780586188048e-16,
+      "variance_difference": 3.260412773098409e-15
+    },
+    {
+      "candidate": "A",
+      "q": 0.28,
+      "mean_difference": 5.551115123125783e-17,
+      "variance_difference": 1.0694570229397016e-15
+    },
+    {
+      "candidate": "effect",
+      "q": 0.28,
+      "mean_difference": 2.1649348980190553e-15,
+      "variance_difference": 1.2325210296815214e-14
+    },
+    {
+      "candidate": "regulator",
+      "q": 0.28,
+      "mean_difference": 3.885780586188048e-16,
+      "variance_difference": 3.1580640880157773e-15
+    }
+  ],
+  "coordinates": "post-regulation A exposure and actual added-candidate exposure",
+  "ellipse": "covariance 1 SD contour, not a coverage probability or confidence interval",
+  "variance_law": "Var(F)=Var(E[F|exposures])+E[Var(F|exposures)]"
+}

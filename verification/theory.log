@@ -1,0 +1,5 @@
+MATCH Figure 2 affine cases: 3
+extraction mean 0.4912965626383552 0.6142678992751336 variance ratio 0.09531817344019018
+modulation mean 0.4891743762340094 0.5265461315462123 variance ratio 0.146390798900949
+PASS: all 12,221 extraction cells unique; mean flags; 28 variance failures, 13 with nonnegative B support; 5 grid points vs 96-point quadrature.
+PASS: exact linear boundary vs all 12,221 saved values; nonnegative examples; C dominates H; lambda* at q=.12 = 31.660663913829275

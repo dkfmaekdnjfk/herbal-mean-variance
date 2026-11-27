@@ -1,0 +1,7 @@
+candidate,response,total,joint_success,variance_increase,mean_loss,border
+effect,input,1653,0,1653,0,0
+effect,K3,1653,0,1653,0,0
+effect,K05,1653,1653,0,0,0
+regulator,input,1653,205,1448,0,0
+regulator,K3,1653,594,1059,0,0
+regulator,K05,1653,1653,0,0,0

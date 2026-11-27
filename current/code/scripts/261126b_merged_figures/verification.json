@@ -1,0 +1,88 @@
+{
+  "figure_4": {
+    "svg_size_mm": [
+      183.0,
+      292.77
+    ],
+    "trajectory_marked_points": 16,
+    "bars": 8,
+    "scatter_points": 263,
+    "font_sizes_pt": [
+      8.0,
+      9.0,
+      10.0,
+      12.0
+    ],
+    "size_mm": [
+      183.0,
+      292.774
+    ],
+    "word": {
+      "scale": 0.512,
+      "printed_mm": [
+        93.8,
+        150.0
+      ],
+      "printed_pt": {
+        "8": 4.1,
+        "9": 4.61,
+        "10": 5.12,
+        "12": 6.15
+      }
+    },
+    "png_sha256": "b65a3eca4645f2cfb036bdf78b26d6b80b58c403a0f26863d1df49b916b2d85c"
+  },
+  "figure_5": {
+    "svg_size_mm": [
+      183.0,
+      207.9
+    ],
+    "switch_lambda": 38.78219134042796,
+    "choice_bands": 21,
+    "viscosity_points": 9,
+    "rcei_points": 3,
+    "font_sizes_pt": [
+      8.0,
+      9.0,
+      10.0,
+      12.0
+    ],
+    "size_mm": [
+      183.0,
+      207.9
+    ],
+    "word": {
+      "scale": 0.721,
+      "printed_mm": [
+        132.0,
+        150.0
+      ],
+      "printed_pt": {
+        "8": 5.77,
+        "9": 6.49,
+        "10": 7.21,
+        "12": 8.66
+      }
+    },
+    "png_sha256": "065d4d049f19b773626176b87a9abc1bd73d481920749d705de90872e62f4751"
+  },
+  "copied_unchanged": [
+    "Figure 1",
+    "Figure 2",
+    "Figure 3",
+    "Figure A1"
+  ],
+  "sources_newest_mtime": {
+    "results/final/261124_figure4_reference_draft": "2026-11-25 21:34",
+    "results/final/261029_cxc_figure8_rcei": "2026-10-29 17:02",
+    "results/final/261025_cxc_mean_variance": "2026-10-26 11:08",
+    "results/final/261031_beta_ablation": "2026-10-31 14:00",
+    "results/runs/2611/261111_cnki_fig6": "2026-11-12 12:43",
+    "obsidian/99_Assets/figures/manuscript_261126": "2026-11-26 11:21",
+    "obsidian/99_Assets/figures/manuscript_261110": "2026-11-26 09:46",
+    "code/scripts/261124_figure4_reference_draft": "2026-11-25 21:33",
+    "code/scripts/261126_figure56_revision": "2026-11-26 11:13",
+    "code/scripts/261029_cxc_figure8_rcei": "2026-10-29 17:02",
+    "code/scripts/261111_cnki_fig6": "2026-11-12 12:53"
+  }
+}

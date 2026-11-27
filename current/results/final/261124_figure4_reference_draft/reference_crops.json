@@ -1,0 +1,86 @@
+[
+  {
+    "source": "thattai_page6.png",
+    "output": "thattai_fig4a.png",
+    "pixel_crop": [
+      585,
+      87,
+      880,
+      324
+    ],
+    "original_size": [
+      1009,
+      1310
+    ]
+  },
+  {
+    "source": "bauder_page12.png",
+    "output": "bauder_fig3.png",
+    "pixel_crop": [
+      498,
+      108,
+      844,
+      450
+    ],
+    "original_size": [
+      990,
+      1400
+    ]
+  },
+  {
+    "source": "krzywinski2014_fig4.jpg",
+    "output": "krzywinski_fig4c.png",
+    "pixel_crop": [
+      731,
+      0,
+      1050,
+      365
+    ],
+    "original_size": [
+      1050,
+      366
+    ]
+  },
+  {
+    "source": "yaesoubi2024_fig1.jpg",
+    "output": "yaesoubi_fig1d.png",
+    "pixel_crop": [
+      365,
+      333,
+      729,
+      655
+    ],
+    "original_size": [
+      729,
+      655
+    ]
+  },
+  {
+    "source": "nirs2009_page.png",
+    "output": "greve2009_fig2.png",
+    "pixel_crop": [
+      520,
+      857,
+      1125,
+      1148
+    ],
+    "original_size": [
+      1237,
+      1600
+    ]
+  },
+  {
+    "source": "bosia2012_fig5.jpg",
+    "output": "bosia2012_fig5a.png",
+    "pixel_crop": [
+      0,
+      0,
+      610,
+      545
+    ],
+    "original_size": [
+      1200,
+      1110
+    ]
+  }
+]

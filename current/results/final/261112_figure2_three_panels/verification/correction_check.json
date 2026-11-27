@@ -1,0 +1,11 @@
+{
+  "main_text_certain": 1,
+  "record_text_certain": 2,
+  "suspected": 0,
+  "fixed": [
+    "terminology",
+    "quantity notation",
+    "passive wording"
+  ],
+  "all_certain_findings_addressed": true
+}

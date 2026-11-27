@@ -1,0 +1,10 @@
+set,pairs,outcomes,n_min,n_max,comparisons,on_axes,toward,toward_lower,toward_higher,toward_half,half_reach_below,half_reach_at_or_above,away,away_lower
+taoren_dahuang_yan2017,6,10,8,8,60,3,52,31,21,12,6,6,5,4
+zhizibaipi_lilei2014,9,9,8,8,81,13,49,28,21,10,10,0,19,12
+huangqi_gegen_liu2014_2017,2,20,3,11,40,2,31,14,17,9,9,0,7,4
+jinquegen_shenxiao_nie2022,2,15,4,10,30,1,27,13,14,4,4,0,2,0
+danggui_honghua_jin2017_rat,4,9,8,8,36,1,24,7,17,7,3,4,11,2
+danggui_honghua_jin2017_mouse,2,8,8,8,16,0,6,4,2,1,1,0,10,6
+shenqi_lishengzhi2004,2,20,9,10,40,1,35,13,22,2,0,2,4,2
+six experiments,25,71,3,11,263,20,189,97,92,43,33,10,54,28
+seven experiments,27,91,3,11,303,21,224,110,114,45,33,12,58,30

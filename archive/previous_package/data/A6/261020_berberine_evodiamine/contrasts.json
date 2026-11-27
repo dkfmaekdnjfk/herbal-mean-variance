@@ -1,0 +1,3970 @@
+[
+  {
+    "estimate": -16.5,
+    "se": 1.731290462824383,
+    "df": 3.784244687618618,
+    "ci95": [
+      -21.416868960448856,
+      -11.583131039551144
+    ],
+    "bonferroni_family": 16,
+    "bonferroni_ci95": [
+      -28.11587360121365,
+      -4.884126398786348
+    ],
+    "se_psd_bounds": [
+      0.2944486372867088,
+      2.430644633288325
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "unit": "percentage_points",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "weights": [
+      -1,
+      1,
+      0,
+      0
+    ],
+    "primary": true
+  },
+  {
+    "estimate": -30.18,
+    "se": 6.786027311075801,
+    "df": 3.395938884320398,
+    "ci95": [
+      -50.41929397050987,
+      -9.94070602949013
+    ],
+    "bonferroni_family": 16,
+    "bonferroni_ci95": [
+      -81.2452874822871,
+      20.885287482287104
+    ],
+    "se_psd_bounds": [
+      2.0726874663907555,
+      9.370394868947628
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "unit": "percentage_points",
+    "comparison": "berberine_increase_evodiamine_high",
+    "weights": [
+      0,
+      0,
+      -1,
+      1
+    ],
+    "primary": true
+  },
+  {
+    "estimate": -13.780000000000001,
+    "se": 3.894954000584175,
+    "df": 2.5471250248518986,
+    "ci95": [
+      -27.52053543979701,
+      -0.03946456020299394
+    ],
+    "bonferroni_family": 16,
+    "bonferroni_ci95": [
+      -57.337393718869286,
+      29.777393718869284
+    ],
+    "se_psd_bounds": [
+      2.2863070659909184,
+      5.011400336565952
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "unit": "percentage_points",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "weights": [
+      -1,
+      0,
+      1,
+      0
+    ],
+    "primary": true
+  },
+  {
+    "estimate": -27.46,
+    "se": 5.8203837216000345,
+    "df": 2.1392287791219333,
+    "ci95": [
+      -51.004226448776,
+      -3.9157735512239995
+    ],
+    "bonferroni_family": 16,
+    "bonferroni_ci95": [
+      -117.33131369627225,
+      62.41131369627225
+    ],
+    "se_psd_bounds": [
+      4.653443169668384,
+      6.78963916567
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "unit": "percentage_points",
+    "comparison": "evodiamine_increase_berberine_high",
+    "weights": [
+      0,
+      -1,
+      0,
+      1
+    ],
+    "primary": true
+  },
+  {
+    "estimate": -2.719999999999999,
+    "se": 3.801968788228892,
+    "df": 2.3402454443847898,
+    "ci95": [
+      -16.998045307619115,
+      11.558045307619116
+    ],
+    "bonferroni_family": 16,
+    "bonferroni_ci95": [
+      -52.00137380709857,
+      46.56137380709857
+    ],
+    "se_psd_bounds": [
+      2.580755703277627,
+      4.716951699279243
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "unit": "percentage_points",
+    "comparison": "berberine_up_evodiamine_down",
+    "weights": [
+      0,
+      1,
+      -1,
+      0
+    ],
+    "primary": true
+  },
+  {
+    "estimate": -43.96,
+    "se": 5.881544581712075,
+    "df": 2.2261216358074787,
+    "ci95": [
+      -66.95573695310344,
+      -20.964263046896562
+    ],
+    "bonferroni_family": 16,
+    "bonferroni_ci95": [
+      -127.78956169559925,
+      39.86956169559924
+    ],
+    "se_psd_bounds": [
+      4.358994532381675,
+      7.0840878029567085
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "unit": "percentage_points",
+    "comparison": "both_increase",
+    "weights": [
+      -1,
+      0,
+      0,
+      1
+    ],
+    "primary": true
+  },
+  {
+    "estimate": -16.4,
+    "se": 9.372785071684937,
+    "df": 3.9461866494335807,
+    "ci95": [
+      -42.56357642738608,
+      9.763576427386088
+    ],
+    "bonferroni_family": 16,
+    "bonferroni_ci95": [
+      -76.80445203814978,
+      44.004452038149786
+    ],
+    "se_psd_bounds": [
+      0.21361959960016108,
+      14.38179520551358
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "unit": "percentage_points",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "weights": [
+      1,
+      0,
+      -2,
+      1
+    ],
+    "primary": true
+  },
+  {
+    "estimate": -13.68,
+    "se": 7.003394415091394,
+    "df": 3.837812843667343,
+    "ci95": [
+      -33.45294216577895,
+      6.09294216577895
+    ],
+    "bonferroni_family": 16,
+    "bonferroni_ci95": [
+      -60.02684562976155,
+      32.66684562976155
+    ],
+    "se_psd_bounds": [
+      0.0,
+      11.801039502235952
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 2,
+    "cell_line": "HCT116",
+    "endpoint": "cell_viability",
+    "unit": "percentage_points",
+    "comparison": "interaction",
+    "weights": [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "primary": true
+  },
+  {
+    "estimate": -2.7900000000000063,
+    "se": 4.3149121273401,
+    "df": 3.857628869439221,
+    "ci95": [
+      -14.946519901452298,
+      9.366519901452286
+    ],
+    "bonferroni_family": 16,
+    "bonferroni_ci95": [
+      -31.203399083520438,
+      25.623399083520425
+    ],
+    "se_psd_bounds": [
+      0.5888972745734184,
+      6.073724831874863
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "unit": "percentage_points",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "weights": [
+      -1,
+      1,
+      0,
+      0
+    ],
+    "primary": true
+  },
+  {
+    "estimate": -31.029999999999987,
+    "se": 2.522941405053501,
+    "df": 2.0552252992603806,
+    "ci95": [
+      -41.610552121235855,
+      -20.44944787876412
+    ],
+    "bonferroni_family": 16,
+    "bonferroni_ci95": [
+      -73.43004370921972,
+      11.370043709219736
+    ],
+    "se_psd_bounds": [
+      2.211251530996267,
+      2.8001488055696853
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "unit": "percentage_points",
+    "comparison": "berberine_increase_evodiamine_high",
+    "weights": [
+      0,
+      0,
+      -1,
+      1
+    ],
+    "primary": true
+  },
+  {
+    "estimate": -3.7900000000000063,
+    "se": 2.758175725608021,
+    "df": 2.04610578416267,
+    "ci95": [
+      -15.404858617214805,
+      7.824858617214792
+    ],
+    "bonferroni_family": 16,
+    "bonferroni_ci95": [
+      -50.5937771742992,
+      43.013777174299186
+    ],
+    "se_psd_bounds": [
+      2.4479651413640133,
+      3.036862415937432
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "unit": "percentage_points",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "weights": [
+      -1,
+      0,
+      1,
+      0
+    ],
+    "primary": true
+  },
+  {
+    "estimate": -32.02999999999999,
+    "se": 4.168472941817742,
+    "df": 3.7143057008022757,
+    "ci95": [
+      -43.96321261379967,
+      -20.096787386200308
+    ],
+    "bonferroni_family": 16,
+    "bonferroni_ci95": [
+      -60.52393423047252,
+      -3.536065769527454
+    ],
+    "se_psd_bounds": [
+      0.8256108849411641,
+      5.837011221507117
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "unit": "percentage_points",
+    "comparison": "evodiamine_increase_berberine_high",
+    "weights": [
+      0,
+      -1,
+      0,
+      1
+    ],
+    "primary": true
+  },
+  {
+    "estimate": 1.0,
+    "se": 3.3442986310037166,
+    "df": 2.0312479989211036,
+    "ci95": [
+      -13.17929531535483,
+      15.17929531535483
+    ],
+    "bonferroni_family": 16,
+    "bonferroni_ci95": [
+      -56.663071397394965,
+      58.663071397394965
+    ],
+    "se_psd_bounds": [
+      3.0368624159374313,
+      3.62575969051085
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "unit": "percentage_points",
+    "comparison": "berberine_up_evodiamine_down",
+    "weights": [
+      0,
+      1,
+      -1,
+      0
+    ],
+    "primary": true
+  },
+  {
+    "estimate": -34.81999999999999,
+    "se": 3.7147498794221216,
+    "df": 3.9678419999541936,
+    "ci95": [
+      -45.166849065623445,
+      -24.47315093437654
+    ],
+    "bonferroni_family": 16,
+    "bonferroni_ci95": [
+      -58.638589451035706,
+      -11.00141054896428
+    ],
+    "se_psd_bounds": [
+      0.23671361036774652,
+      5.248113946933699
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "unit": "percentage_points",
+    "comparison": "both_increase",
+    "weights": [
+      -1,
+      0,
+      0,
+      1
+    ],
+    "primary": true
+  },
+  {
+    "estimate": -27.23999999999998,
+    "se": 3.7611390118774746,
+    "df": 4.164566058512218,
+    "ci95": [
+      -37.52185203720083,
+      -16.958147962799128
+    ],
+    "bonferroni_family": 16,
+    "bonferroni_ci95": [
+      -50.32864857540562,
+      -4.151351424594338
+    ],
+    "se_psd_bounds": [
+      0.0,
+      5.837011221507117
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "unit": "percentage_points",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "weights": [
+      1,
+      0,
+      -2,
+      1
+    ],
+    "primary": true
+  },
+  {
+    "estimate": -28.23999999999998,
+    "se": 4.99836973422335,
+    "df": 5.696475058860304,
+    "ci95": [
+      -40.630289783352396,
+      -15.849710216647566
+    ],
+    "bonferroni_family": 16,
+    "bonferroni_ci95": [
+      -52.74379144522752,
+      -3.736208554772439
+    ],
+    "se_psd_bounds": [
+      0.0,
+      8.873873637444547
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 2,
+    "cell_line": "RKO",
+    "endpoint": "cell_viability",
+    "unit": "percentage_points",
+    "comparison": "interaction",
+    "weights": [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "primary": true
+  },
+  {
+    "estimate": -6.189999999999998,
+    "se": 2.4251254263096027,
+    "df": 3.945404396616637,
+    "ci95": [
+      -12.960132802797826,
+      0.5801328027978316
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -32.40984047663336,
+      20.029840476633364
+    ],
+    "se_psd_bounds": [
+      0.20207259421636925,
+      3.423687096294481
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "unit": "percentage_points",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "weights": [
+      -1,
+      1,
+      0,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -27.630000000000003,
+    "se": 1.3102798683233035,
+    "df": 3.3722017034626663,
+    "ci95": [
+      -31.551238602074903,
+      -23.7087613979251
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -45.61460716257031,
+      -9.645392837429693
+    ],
+    "se_psd_bounds": [
+      0.4099186911246342,
+      1.8071063425635288
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "unit": "percentage_points",
+    "comparison": "berberine_increase_evodiamine_high",
+    "weights": [
+      0,
+      0,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -7.689999999999998,
+    "se": 2.124931371440813,
+    "df": 3.3121305799134064,
+    "ci95": [
+      -14.1058663877835,
+      -1.2741336122164943
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -37.75992320765751,
+      22.37992320765751
+    ],
+    "se_psd_bounds": [
+      0.7043673284113434,
+      2.921392362099507
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "unit": "percentage_points",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "weights": [
+      -1,
+      0,
+      1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -29.130000000000003,
+    "se": 1.7557714353905334,
+    "df": 2.7266473379287635,
+    "ci95": [
+      -35.04831480028491,
+      -23.21168519971509
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -65.41570951531742,
+      7.155709515317412
+    ],
+    "se_psd_bounds": [
+      0.9122134253196088,
+      2.3094010767585034
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "unit": "percentage_points",
+    "comparison": "evodiamine_increase_berberine_high",
+    "weights": [
+      0,
+      -1,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 1.5,
+    "se": 1.9553772014626742,
+    "df": 3.547297184786027,
+    "ci95": [
+      -4.213467767022635,
+      7.213467767022635
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -23.21977171216286,
+      26.21977171216286
+    ],
+    "se_psd_bounds": [
+      0.5022947341949746,
+      2.7193197678831376
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "unit": "percentage_points",
+    "comparison": "berberine_up_evodiamine_down",
+    "weights": [
+      0,
+      1,
+      -1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -35.32,
+    "se": 1.9428244044860736,
+    "df": 2.5811643754914995,
+    "ci95": [
+      -42.111148066453765,
+      -28.528851933546235
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -80.79757633268864,
+      10.157576332688642
+    ],
+    "se_psd_bounds": [
+      1.114286019535978,
+      2.511473670974872
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "unit": "percentage_points",
+    "comparison": "both_increase",
+    "weights": [
+      -1,
+      0,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -19.940000000000005,
+    "se": 2.9478410178750596,
+    "df": 4.2906193345445836,
+    "ci95": [
+      -27.910455406023033,
+      -11.969544593976977
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -48.517445941022984,
+      8.637445941022978
+    ],
+    "se_psd_bounds": [
+      0.0,
+      4.728498704663036
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "unit": "percentage_points",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "weights": [
+      1,
+      0,
+      -2,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -21.440000000000005,
+    "se": 2.756459081261078,
+    "df": 5.988064536906187,
+    "ci95": [
+      -28.188072550788338,
+      -14.691927449211672
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -40.5788178955993,
+      -2.301182104400713
+    ],
+    "se_psd_bounds": [
+      0.0,
+      5.23079343885801
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 3,
+    "cell_line": "HCT116",
+    "endpoint": "wound_closure",
+    "unit": "percentage_points",
+    "comparison": "interaction",
+    "weights": [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -1.0,
+    "se": 3.023270855657274,
+    "df": 3.5095371161000215,
+    "ci95": [
+      -9.877450254596809,
+      7.877450254596809
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -39.87332777281095,
+      37.87332777281095
+    ],
+    "se_psd_bounds": [
+      0.8140638795573718,
+      4.19733645700858
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "unit": "percentage_points",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "weights": [
+      -1,
+      1,
+      0,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -36.260000000000005,
+    "se": 2.344497103147425,
+    "df": 2.968761201222947,
+    "ci95": [
+      -43.765848650122685,
+      -28.754151349877326
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -76.84775636590956,
+      4.327756365909558
+    ],
+    "se_psd_bounds": [
+      1.0276834791575338,
+      3.1523324697753567
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "unit": "percentage_points",
+    "comparison": "berberine_increase_evodiamine_high",
+    "weights": [
+      0,
+      0,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.509999999999998,
+    "se": 2.688822542799481,
+    "df": 3.833547413217174,
+    "ci95": [
+      -8.104959210273211,
+      7.084959210273215
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -30.773353138863822,
+      29.753353138863826
+    ],
+    "se_psd_bounds": [
+      0.3983716857408415,
+      3.781644263192049
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "unit": "percentage_points",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "weights": [
+      -1,
+      0,
+      1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -35.769999999999996,
+    "se": 2.721592670967988,
+    "df": 2.696477054898543,
+    "ci95": [
+      -45.009862180337024,
+      -26.530137819662965
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -93.41628567888077,
+      21.87628567888077
+    ],
+    "se_psd_bounds": [
+      1.4433756729740645,
+      3.5680246635918875
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "unit": "percentage_points",
+    "comparison": "evodiamine_increase_berberine_high",
+    "weights": [
+      0,
+      -1,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.490000000000002,
+    "se": 3.2629230249374053,
+    "df": 3.8752276026460497,
+    "ci95": [
+      -9.665529925501188,
+      8.685529925501184
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -36.65774209219041,
+      35.67774209219041
+    ],
+    "se_psd_bounds": [
+      0.4156921938165308,
+      4.595708142749421
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "unit": "percentage_points",
+    "comparison": "berberine_up_evodiamine_down",
+    "weights": [
+      0,
+      1,
+      -1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -36.769999999999996,
+    "se": 1.9975401539560267,
+    "df": 3.36515187476989,
+    "ci95": [
+      -42.75409732568275,
+      -30.785902674317242
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -64.28437174289176,
+      -9.255628257108224
+    ],
+    "se_psd_bounds": [
+      0.6293117934166923,
+      2.7539607840345153
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "unit": "percentage_points",
+    "comparison": "both_increase",
+    "weights": [
+      -1,
+      0,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -35.75,
+    "se": 4.632785339296436,
+    "df": 2.9270508765862924,
+    "ci95": [
+      -50.70365792098184,
+      -20.79634207901816
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -118.24319800444867,
+      46.74319800444867
+    ],
+    "se_psd_bounds": [
+      1.4260551648983748,
+      6.933976732967406
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "unit": "percentage_points",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "weights": [
+      1,
+      0,
+      -2,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -35.26,
+    "se": 3.825811460766635,
+    "df": 6.304505894838464,
+    "ci95": [
+      -44.51290476436026,
+      -26.007095235639742
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -60.78208255707875,
+      -9.73791744292124
+    ],
+    "se_psd_bounds": [
+      0.0,
+      7.349668926783937
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 3,
+    "cell_line": "RKO",
+    "endpoint": "wound_closure",
+    "unit": "percentage_points",
+    "comparison": "interaction",
+    "weights": [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -274.0,
+    "se": 204.82919713751747,
+    "df": 3.9543263698645337,
+    "ci95": [
+      -845.2969443850876,
+      297.2969443850876
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -2481.7184345359306,
+      1933.7184345359306
+    ],
+    "se_psd_bounds": [
+      15.588457268119896,
+      289.2524848640025
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "unit": "cells",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "weights": [
+      -1,
+      1,
+      0,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -1659.0,
+    "se": 116.31709533283002,
+    "df": 3.7988868775085995,
+    "ci95": [
+      -1988.8037431517973,
+      -1329.1962568482027
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -2985.3173496259933,
+      -332.6826503740067
+    ],
+    "se_psd_bounds": [
+      19.05255888325766,
+      163.39012618066408
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "unit": "cells",
+    "comparison": "berberine_increase_evodiamine_high",
+    "weights": [
+      0,
+      0,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -304.0,
+    "se": 177.63257959432255,
+    "df": 3.269823374334375,
+    "ci95": [
+      -843.8107835739103,
+      235.81078357391027
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -2874.2487974136843,
+      2266.2487974136843
+    ],
+    "se_psd_bounds": [
+      61.19912853410034,
+      243.64181359802205
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "unit": "cells",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "weights": [
+      -1,
+      0,
+      1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -1689.0,
+    "se": 154.6975543870469,
+    "df": 3.032792623423389,
+    "ci95": [
+      -2178.318835487986,
+      -1199.681164512014
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -4258.161947285057,
+      880.1619472850571
+    ],
+    "se_psd_bounds": [
+      64.66323014923807,
+      209.00079744664453
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "unit": "cells",
+    "comparison": "evodiamine_increase_berberine_high",
+    "weights": [
+      0,
+      -1,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 30.0,
+    "se": 164.4516139578245,
+    "df": 3.4845360824742273,
+    "ci95": [
+      -454.5028292833557,
+      514.5028292833557
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -2108.8806990429443,
+      2168.8806990429443
+    ],
+    "se_psd_bounds": [
+      45.61067126598044,
+      228.05335632990216
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "unit": "cells",
+    "comparison": "berberine_up_evodiamine_down",
+    "weights": [
+      0,
+      1,
+      -1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -1963.0,
+    "se": 168.64262015674842,
+    "df": 2.853837547995071,
+    "ci95": [
+      -2515.586455104927,
+      -1410.4135448950726
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -5125.209586717013,
+      1199.2095867170128
+    ],
+    "se_psd_bounds": [
+      80.25168741735797,
+      224.58925471476442
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "unit": "cells",
+    "comparison": "both_increase",
+    "weights": [
+      -1,
+      0,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -1355.0,
+    "se": 248.44650665015735,
+    "df": 4.54995859936657,
+    "ci95": [
+      -2013.12802176691,
+      -696.8719782330901
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -3601.5841120231207,
+      891.5841120231207
+    ],
+    "se_psd_bounds": [
+      0.0,
+      407.03193977868614
+    ],
+    "mean_rounding_bound": 2.0,
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "unit": "cells",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "weights": [
+      1,
+      0,
+      -2,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -1385.0,
+    "se": 235.5518343521584,
+    "df": 6.240419312993994,
+    "ci95": [
+      -1956.0344578258723,
+      -813.9655421741278
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -2968.5642520016445,
+      198.5642520016445
+    ],
+    "se_psd_bounds": [
+      0.0,
+      452.64261104466664
+    ],
+    "mean_rounding_bound": 2.0,
+    "table": 4,
+    "cell_line": "HCT116",
+    "endpoint": "migration_count",
+    "unit": "cells",
+    "comparison": "interaction",
+    "weights": [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -138.0,
+    "se": 82.14012417813842,
+    "df": 2.82664557207847,
+    "ci95": [
+      -408.7142566764386,
+      132.7142566764386
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -1709.2690141610888,
+      1433.2690141610888
+    ],
+    "se_psd_bounds": [
+      39.83716857408419,
+      109.11920087683927
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "unit": "cells",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "weights": [
+      -1,
+      1,
+      0,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -934.0,
+    "se": 59.00564944703741,
+    "df": 3.6946050863848003,
+    "ci95": [
+      -1103.3072857105872,
+      -764.6927142894128
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -1634.8513826051526,
+      -233.14861739484752
+    ],
+    "se_psd_bounds": [
+      12.124355652982146,
+      82.56108849411649
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "unit": "cells",
+    "comparison": "berberine_increase_evodiamine_high",
+    "weights": [
+      0,
+      0,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -198.0,
+    "se": 82.38527376499597,
+    "df": 2.851826985709969,
+    "ci95": [
+      -468.0642788580635,
+      72.06427885806352
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -1745.061974963032,
+      1349.061974963032
+    ],
+    "se_psd_bounds": [
+      39.259818304894566,
+      109.6965511460289
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "unit": "cells",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "weights": [
+      -1,
+      0,
+      1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -994.0,
+    "se": 58.66287866558658,
+    "df": 3.664465843601931,
+    "ci95": [
+      -1162.9278429001592,
+      -825.0721570998408
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -1699.3986786100086,
+      -288.6013213899914
+    ],
+    "se_psd_bounds": [
+      12.701705922171769,
+      81.98373822492687
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "unit": "cells",
+    "comparison": "evodiamine_increase_berberine_high",
+    "weights": [
+      0,
+      -1,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 60.0,
+    "se": 49.399730093729595,
+    "df": 3.998907626140138,
+    "ci95": [
+      -77.17041613862708,
+      197.17041613862708
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -464.40069588797496,
+      584.400695887975
+    ],
+    "se_psd_bounds": [
+      0.5773502691896226,
+      69.85938257194472
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "unit": "cells",
+    "comparison": "berberine_up_evodiamine_down",
+    "weights": [
+      0,
+      1,
+      -1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -1132.0,
+    "se": 88.25153445313761,
+    "df": 3.389405860287973,
+    "ci95": [
+      -1395.4552549589687,
+      -868.5447450410313
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -2333.0541185707007,
+      69.0541185707009
+    ],
+    "se_psd_bounds": [
+      27.135462651912405,
+      121.82090679901106
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "unit": "cells",
+    "comparison": "both_increase",
+    "weights": [
+      -1,
+      0,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -736.0,
+    "se": 112.91442187190556,
+    "df": 5.38190447310308,
+    "ci95": [
+      -1020.1687710463009,
+      -451.8312289536991
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -1595.3358020987548,
+      123.3358020987547
+    ],
+    "se_psd_bounds": [
+      0.0,
+      192.25763964014538
+    ],
+    "mean_rounding_bound": 2.0,
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "unit": "cells",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "weights": [
+      1,
+      0,
+      -2,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -796.0,
+    "se": 101.13687095548619,
+    "df": 5.397077851275546,
+    "ci95": [
+      -1050.3314842046848,
+      -541.6685157953151
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -1563.7155648998787,
+      -28.2844351001213
+    ],
+    "se_psd_bounds": [
+      0.0,
+      191.68028937095576
+    ],
+    "mean_rounding_bound": 2.0,
+    "table": 4,
+    "cell_line": "RKO",
+    "endpoint": "migration_count",
+    "unit": "cells",
+    "comparison": "interaction",
+    "weights": [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -141.0,
+    "se": 109.71478174491044,
+    "df": 3.9137771081583486,
+    "ci95": [
+      -448.2820550422586,
+      166.2820550422586
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -1340.4492078183982,
+      1058.4492078183982
+    ],
+    "se_psd_bounds": [
+      11.54700538379251,
+      154.72987214281972
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "unit": "cells",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "weights": [
+      -1,
+      1,
+      0,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -2181.0,
+    "se": 170.86154238642078,
+    "df": 2.1652816380935653,
+    "ci95": [
+      -2864.915707687847,
+      -1497.0842923121531
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -8522.058432656264,
+      4160.058432656264
+    ],
+    "se_psd_bounds": [
+      133.36791218280354,
+      201.4952439471794
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "unit": "cells",
+    "comparison": "berberine_increase_evodiamine_high",
+    "weights": [
+      0,
+      0,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -410.0,
+    "se": 89.84616482261963,
+    "df": 2.6530845506870193,
+    "ci95": [
+      -718.2908258970948,
+      -101.7091741029052
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -2383.73333737708,
+      1563.73333737708
+    ],
+    "se_psd_bounds": [
+      49.07477288111819,
+      117.20210464549403
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "unit": "cells",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "weights": [
+      -1,
+      0,
+      1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -2450.0,
+    "se": 182.09521318987674,
+    "df": 2.7076648875809237,
+    "ci95": [
+      -3066.563095232139,
+      -1833.436904767861
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -6271.685301205262,
+      1371.685301205262
+    ],
+    "se_psd_bounds": [
+      95.84014468547787,
+      239.02301144450507
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "unit": "cells",
+    "comparison": "evodiamine_increase_berberine_high",
+    "weights": [
+      0,
+      -1,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 269.0,
+    "se": 79.28219640415284,
+    "df": 2.8614167215310182,
+    "ci95": [
+      9.632761906831718,
+      528.3672380931682
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -1209.478409883414,
+      1747.478409883414
+    ],
+    "se_psd_bounds": [
+      37.527767497325684,
+      105.65509926170152
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "unit": "cells",
+    "comparison": "berberine_up_evodiamine_down",
+    "weights": [
+      0,
+      1,
+      -1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -2591.0,
+    "se": 186.93670943218544,
+    "df": 2.92973264921095,
+    "ci95": [
+      -3194.070113858991,
+      -1987.9298861410089
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -5913.556250364933,
+      731.556250364933
+    ],
+    "se_psd_bounds": [
+      84.29313930168536,
+      250.57001682829758
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "unit": "cells",
+    "comparison": "both_increase",
+    "weights": [
+      -1,
+      0,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -1771.0,
+    "se": 198.96398334036908,
+    "df": 3.6649456368911877,
+    "ci95": [
+      -2343.9112370365406,
+      -1198.0887629634594
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -4162.993312482244,
+      620.9933124822442
+    ],
+    "se_psd_bounds": [
+      16.165807537309547,
+      318.6973485926734
+    ],
+    "mean_rounding_bound": 2.0,
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "unit": "cells",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "weights": [
+      1,
+      0,
+      -2,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -2040.0,
+    "se": 203.05417996190081,
+    "df": 3.947698625738615,
+    "ci95": [
+      -2606.726713573542,
+      -1473.2732864264578
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -4233.620543018773,
+      153.62054301877333
+    ],
+    "se_psd_bounds": [
+      0.0,
+      356.2251160899991
+    ],
+    "mean_rounding_bound": 2.0,
+    "table": 5,
+    "cell_line": "HCT116",
+    "endpoint": "invasion_count",
+    "unit": "cells",
+    "comparison": "interaction",
+    "weights": [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -371.0,
+    "se": 130.47860616463785,
+    "df": 3.847275829035806,
+    "ci95": [
+      -739.0092804041717,
+      -2.9907195958283523
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -1832.1300929619154,
+      1090.1300929619154
+    ],
+    "se_psd_bounds": [
+      18.47520861406801,
+      183.59738560230102
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "unit": "cells",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "weights": [
+      -1,
+      1,
+      0,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -1498.0,
+    "se": 156.6056618814701,
+    "df": 3.4757073916209706,
+    "ci95": [
+      -1959.936438575527,
+      -1036.063561424473
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -3543.1811161695487,
+      547.1811161695484
+    ],
+    "se_psd_bounds": [
+      43.87862045841155,
+      217.0837012152993
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "unit": "cells",
+    "comparison": "berberine_increase_evodiamine_high",
+    "weights": [
+      0,
+      0,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -459.0,
+    "se": 119.65088103868409,
+    "df": 3.990898857185588,
+    "ci95": [
+      -791.5030920433431,
+      -126.49690795665686
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -1732.5914906202006,
+      814.5914906202006
+    ],
+    "se_psd_bounds": [
+      4.041451884327387,
+      169.16362887256037
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "unit": "cells",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "weights": [
+      -1,
+      0,
+      1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -1586.0,
+    "se": 165.02626053651784,
+    "df": 3.764147243418843,
+    "ci95": [
+      -2055.733721752277,
+      -1116.2662782477232
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -3492.945543065399,
+      320.9455430653986
+    ],
+    "se_psd_bounds": [
+      29.444863728670896,
+      231.51745794503995
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "unit": "cells",
+    "comparison": "evodiamine_increase_berberine_high",
+    "weights": [
+      0,
+      -1,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 88.0,
+    "se": 133.07266185559428,
+    "df": 3.908574519880985,
+    "ci95": [
+      -284.9023572978229,
+      460.9023572978229
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -1369.4951921825077,
+      1545.4951921825077
+    ],
+    "se_psd_bounds": [
+      14.433756729740622,
+      187.6388374866284
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "unit": "cells",
+    "comparison": "berberine_up_evodiamine_down",
+    "weights": [
+      0,
+      1,
+      -1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -1957.0,
+    "se": 154.40746959479216,
+    "df": 3.3802192842482173,
+    "ci95": [
+      -2418.556826388037,
+      -1495.4431736119632
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -4067.946197417309,
+      153.94619741730912
+    ],
+    "se_psd_bounds": [
+      47.92007234273893,
+      213.0422493309719
+    ],
+    "mean_rounding_bound": 1.0,
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "unit": "cells",
+    "comparison": "both_increase",
+    "weights": [
+      -1,
+      0,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -1039.0,
+    "se": 232.0380715888379,
+    "df": 4.689586531727775,
+    "ci95": [
+      -1647.5459829177114,
+      -430.4540170822886
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -3067.3809135572906,
+      989.3809135572906
+    ],
+    "se_psd_bounds": [
+      0.0,
+      386.24733008785967
+    ],
+    "mean_rounding_bound": 2.0,
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "unit": "cells",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "weights": [
+      1,
+      0,
+      -2,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -1127.0,
+    "se": 203.8381711063951,
+    "df": 6.9503082012094195,
+    "ci95": [
+      -1609.7001505961791,
+      -644.2998494038209
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -2396.2115470001713,
+      142.21154700017132
+    ],
+    "se_psd_bounds": [
+      0.0,
+      400.6810868176003
+    ],
+    "mean_rounding_bound": 2.0,
+    "table": 5,
+    "cell_line": "RKO",
+    "endpoint": "invasion_count",
+    "unit": "cells",
+    "comparison": "interaction",
+    "weights": [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.010000000000000009,
+    "se": 0.008164965809277261,
+    "df": 4.0,
+    "ci95": [
+      -0.012669579355275185,
+      0.0326695793552752
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.07664292937568351,
+      0.09664292937568353
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.011547005383792516
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "weights": [
+      -1,
+      1,
+      0,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.38,
+    "se": 0.008164965809277261,
+    "df": 4.0,
+    "ci95": [
+      -0.4026695793552752,
+      -0.3573304206447248
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.4666429293756835,
+      -0.2933570706243165
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.011547005383792516
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_increase_evodiamine_high",
+    "weights": [
+      0,
+      0,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.020000000000000018,
+    "se": 0.008164965809277261,
+    "df": 4.0,
+    "ci95": [
+      -0.0026695793552751756,
+      0.04266957935527521
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.0666429293756835,
+      0.10664292937568354
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.011547005383792516
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "weights": [
+      -1,
+      0,
+      1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.37,
+    "se": 0.008164965809277261,
+    "df": 4.0,
+    "ci95": [
+      -0.3926695793552752,
+      -0.3473304206447248
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.4566429293756835,
+      -0.2833570706243165
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.011547005383792516
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "evodiamine_increase_berberine_high",
+    "weights": [
+      0,
+      -1,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.010000000000000009,
+    "se": 0.008164965809277261,
+    "df": 4.0,
+    "ci95": [
+      -0.0326695793552752,
+      0.012669579355275185
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.09664292937568353,
+      0.07664292937568351
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.011547005383792516
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_up_evodiamine_down",
+    "weights": [
+      0,
+      1,
+      -1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.36,
+    "se": 0.008164965809277261,
+    "df": 4.0,
+    "ci95": [
+      -0.3826695793552752,
+      -0.3373304206447248
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.4466429293756835,
+      -0.27335707062431647
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.011547005383792516
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "both_increase",
+    "weights": [
+      -1,
+      0,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.4,
+    "se": 0.014142135623730952,
+    "df": 4.000000000000001,
+    "ci95": [
+      -0.43926486322955116,
+      -0.3607351367704489
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.5500699557952858,
+      -0.24993004420471424
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.023094010767585032
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "weights": [
+      1,
+      0,
+      -2,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.39,
+    "se": 0.011547005383792516,
+    "df": 8.0,
+    "ci95": [
+      -0.4166274421642503,
+      -0.36337255783574973
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.4559948936777545,
+      -0.32400510632224555
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.023094010767585032
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "PI3K_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "interaction",
+    "weights": [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.010000000000000009,
+    "se": 0.020816659994661327,
+    "df": 3.4845360824742264,
+    "ci95": [
+      -0.07132947206118427,
+      0.05132947206118425
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.2807443922839171,
+      0.2607443922839171
+    ],
+    "se_psd_bounds": [
+      0.005773502691896255,
+      0.02886751345948129
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "weights": [
+      -1,
+      1,
+      0,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.21999999999999997,
+    "se": 0.041633319989322654,
+    "df": 3.4845360824742264,
+    "ci95": [
+      -0.3426589441223685,
+      -0.09734105587763145
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.7614887845678342,
+      0.32148878456783425
+    ],
+    "se_psd_bounds": [
+      0.01154700538379251,
+      0.05773502691896258
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_increase_evodiamine_high",
+    "weights": [
+      0,
+      0,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.13,
+    "se": 0.03872983346207417,
+    "df": 2.9411764705882355,
+    "ci95": [
+      -0.2546619850954751,
+      -0.005338014904524888
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.8130235323511728,
+      0.5530235323511727
+    ],
+    "se_psd_bounds": [
+      0.017320508075688773,
+      0.05196152422706632
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "weights": [
+      -1,
+      0,
+      1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.33999999999999997,
+    "se": 0.025819888974716113,
+    "df": 2.9411764705882355,
+    "ci95": [
+      -0.4231079900636501,
+      -0.25689200993634986
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.7953490215674485,
+      0.11534902156744853
+    ],
+    "se_psd_bounds": [
+      0.011547005383792518,
+      0.034641016151377546
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "evodiamine_increase_berberine_high",
+    "weights": [
+      0,
+      -1,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.12,
+    "se": 0.03651483716701107,
+    "df": 2.439024390243903,
+    "ci95": [
+      -0.01289250660382893,
+      0.2528925066038289
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.8611032366879549,
+      1.1011032366879547
+    ],
+    "se_psd_bounds": [
+      0.02309401076758503,
+      0.046188021535170064
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_up_evodiamine_down",
+    "weights": [
+      0,
+      1,
+      -1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.35,
+    "se": 0.028867513459481287,
+    "df": 3.7091988130563793,
+    "ci95": [
+      -0.4326891024717597,
+      -0.2673108975282403
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.6908726235988368,
+      -0.009127376401163123
+    ],
+    "se_psd_bounds": [
+      0.005773502691896255,
+      0.04041451884327381
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "both_increase",
+    "weights": [
+      -1,
+      0,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.08999999999999997,
+    "se": 0.07505553499465135,
+    "df": 2.7106724244293643,
+    "ci95": [
+      -0.34395154340382367,
+      0.16395154340382373
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -1.6613478817103449,
+      1.4813478817103451
+    ],
+    "se_psd_bounds": [
+      0.028867513459481284,
+      0.1096965511460289
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "weights": [
+      1,
+      0,
+      -2,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.20999999999999996,
+    "se": 0.04654746681256314,
+    "df": 5.124317768344452,
+    "ci95": [
+      -0.3287862105528321,
+      -0.09121378944716786
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.5811352064762623,
+      0.16113520647626228
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.08660254037844388
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "Akt_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "interaction",
+    "weights": [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.0,
+    "se": 0.008164965809277261,
+    "df": 4.0,
+    "ci95": [
+      -0.022669579355275193,
+      0.022669579355275193
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.08664292937568352,
+      0.08664292937568352
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.011547005383792516
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "weights": [
+      -1,
+      1,
+      0,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.24,
+    "se": 0.02380476142847617,
+    "df": 2.249027237354085,
+    "ci95": [
+      0.14771235409787337,
+      0.3322876459021266
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.5529398376577496,
+      1.0329398376577497
+    ],
+    "se_psd_bounds": [
+      0.017320508075688773,
+      0.02886751345948129
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_increase_evodiamine_high",
+    "weights": [
+      0,
+      0,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.010000000000000009,
+    "se": 0.02380476142847617,
+    "df": 2.249027237354085,
+    "ci95": [
+      -0.10228764590212663,
+      0.08228764590212662
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.8029398376577496,
+      0.7829398376577495
+    ],
+    "se_psd_bounds": [
+      0.017320508075688773,
+      0.02886751345948129
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "weights": [
+      -1,
+      0,
+      1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.22999999999999998,
+    "se": 0.008164965809277261,
+    "df": 4.0,
+    "ci95": [
+      0.2073304206447248,
+      0.2526695793552752
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      0.14335707062431646,
+      0.3166429293756835
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.011547005383792516
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "evodiamine_increase_berberine_high",
+    "weights": [
+      0,
+      -1,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.010000000000000009,
+    "se": 0.02380476142847617,
+    "df": 2.249027237354085,
+    "ci95": [
+      -0.08228764590212662,
+      0.10228764590212663
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.7829398376577495,
+      0.8029398376577496
+    ],
+    "se_psd_bounds": [
+      0.017320508075688773,
+      0.02886751345948129
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_up_evodiamine_down",
+    "weights": [
+      0,
+      1,
+      -1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.22999999999999998,
+    "se": 0.008164965809277261,
+    "df": 4.0,
+    "ci95": [
+      0.2073304206447248,
+      0.2526695793552752
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      0.14335707062431646,
+      0.3166429293756835
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.011547005383792516
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "both_increase",
+    "weights": [
+      -1,
+      0,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.25,
+    "se": 0.04690415759823429,
+    "df": 2.1259150805270854,
+    "ci95": [
+      0.05922036954097104,
+      0.44077963045902896
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -1.5874292071212208,
+      2.087429207121221
+    ],
+    "se_psd_bounds": [
+      0.03464101615137755,
+      0.057735026918962574
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "weights": [
+      1,
+      0,
+      -2,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.24,
+    "se": 0.025166114784235832,
+    "df": 2.787644787644788,
+    "ci95": [
+      0.15634560638915662,
+      0.32365439361084336
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.2557727282558415,
+      0.7357727282558415
+    ],
+    "se_psd_bounds": [
+      0.005773502691896262,
+      0.0404145188432738
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "E-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "interaction",
+    "weights": [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.0,
+    "se": 0.016329931618554522,
+    "df": 4.0,
+    "ci95": [
+      -0.04533915871055039,
+      0.04533915871055039
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.17328585875136704,
+      0.17328585875136704
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.023094010767585032
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "weights": [
+      -1,
+      1,
+      0,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.32000000000000006,
+    "se": 0.02380476142847617,
+    "df": 2.249027237354085,
+    "ci95": [
+      -0.4122876459021267,
+      -0.22771235409787344
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -1.1129398376577497,
+      0.4729398376577495
+    ],
+    "se_psd_bounds": [
+      0.017320508075688773,
+      0.02886751345948129
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_increase_evodiamine_high",
+    "weights": [
+      0,
+      0,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.029999999999999916,
+    "se": 0.025819888974716113,
+    "df": 2.9411764705882355,
+    "ci95": [
+      -0.11310799006365,
+      0.05310799006365016
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.4853490215674484,
+      0.4253490215674486
+    ],
+    "se_psd_bounds": [
+      0.011547005383792518,
+      0.034641016151377546
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "weights": [
+      -1,
+      0,
+      1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.35,
+    "se": 0.012909944487358056,
+    "df": 2.9411764705882355,
+    "ci95": [
+      -0.39155399503182503,
+      -0.3084460049681749
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.5776745107837242,
+      -0.12232548921627573
+    ],
+    "se_psd_bounds": [
+      0.005773502691896259,
+      0.017320508075688773
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "evodiamine_increase_berberine_high",
+    "weights": [
+      0,
+      -1,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.029999999999999916,
+    "se": 0.025819888974716113,
+    "df": 2.9411764705882355,
+    "ci95": [
+      -0.05310799006365016,
+      0.11310799006365
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.4253490215674486,
+      0.4853490215674484
+    ],
+    "se_psd_bounds": [
+      0.011547005383792518,
+      0.034641016151377546
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_up_evodiamine_down",
+    "weights": [
+      0,
+      1,
+      -1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.35,
+    "se": 0.012909944487358056,
+    "df": 2.9411764705882355,
+    "ci95": [
+      -0.39155399503182503,
+      -0.3084460049681749
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.5776745107837242,
+      -0.12232548921627573
+    ],
+    "se_psd_bounds": [
+      0.005773502691896259,
+      0.017320508075688773
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "both_increase",
+    "weights": [
+      -1,
+      0,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.29000000000000015,
+    "se": 0.04795831523312719,
+    "df": 2.3150984682713345,
+    "ci95": [
+      -0.47163876835670926,
+      -0.10836123164329106
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -1.765883754698681,
+      1.185883754698681
+    ],
+    "se_psd_bounds": [
+      0.028867513459481284,
+      0.06350852961085884
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "weights": [
+      1,
+      0,
+      -2,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.32000000000000006,
+    "se": 0.02886751345948129,
+    "df": 4.325259515570934,
+    "ci95": [
+      -0.3978271059030854,
+      -0.24217289409691473
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.597108802328109,
+      -0.04289119767189109
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.05196152422706632
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 6,
+    "cell_line": "HCT116",
+    "endpoint": "N-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "interaction",
+    "weights": [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.010000000000000009,
+    "se": 0.012909944487358056,
+    "df": 2.9411764705882355,
+    "ci95": [
+      -0.05155399503182505,
+      0.03155399503182503
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.23767451078372426,
+      0.21767451078372424
+    ],
+    "se_psd_bounds": [
+      0.005773502691896259,
+      0.017320508075688773
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "weights": [
+      -1,
+      1,
+      0,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.52,
+    "se": 0.012909944487358056,
+    "df": 2.9411764705882355,
+    "ci95": [
+      -0.561553995031825,
+      -0.47844600496817496
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.7476745107837243,
+      -0.29232548921627577
+    ],
+    "se_psd_bounds": [
+      0.005773502691896259,
+      0.017320508075688773
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_increase_evodiamine_high",
+    "weights": [
+      0,
+      0,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.0,
+    "se": 0.012909944487358056,
+    "df": 2.9411764705882355,
+    "ci95": [
+      -0.04155399503182504,
+      0.04155399503182504
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.22767451078372425,
+      0.22767451078372425
+    ],
+    "se_psd_bounds": [
+      0.005773502691896259,
+      0.017320508075688773
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "weights": [
+      -1,
+      0,
+      1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.51,
+    "se": 0.012909944487358056,
+    "df": 2.9411764705882355,
+    "ci95": [
+      -0.551553995031825,
+      -0.46844600496817496
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.7376745107837243,
+      -0.28232548921627576
+    ],
+    "se_psd_bounds": [
+      0.005773502691896259,
+      0.017320508075688773
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "evodiamine_increase_berberine_high",
+    "weights": [
+      0,
+      -1,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.010000000000000009,
+    "se": 0.008164965809277261,
+    "df": 4.0,
+    "ci95": [
+      -0.0326695793552752,
+      0.012669579355275185
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.09664292937568353,
+      0.07664292937568351
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.011547005383792516
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_up_evodiamine_down",
+    "weights": [
+      0,
+      1,
+      -1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.52,
+    "se": 0.016329931618554522,
+    "df": 4.0,
+    "ci95": [
+      -0.5653391587105504,
+      -0.47466084128944963
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.6932858587513671,
+      -0.346714141248633
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.023094010767585032
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "both_increase",
+    "weights": [
+      -1,
+      0,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.52,
+    "se": 0.02,
+    "df": 5.999999999999999,
+    "ci95": [
+      -0.5689382370228994,
+      -0.4710617629771006
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.6586438104174831,
+      -0.38135618958251694
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.034641016151377546
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "weights": [
+      1,
+      0,
+      -2,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.51,
+    "se": 0.01825741858350554,
+    "df": 5.882352941176471,
+    "ci95": [
+      -0.5548917736910253,
+      -0.4651082263089748
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.6386119479239456,
+      -0.3813880520760544
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.034641016151377546
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "PI3K_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "interaction",
+    "weights": [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.020000000000000018,
+    "se": 0.008164965809277261,
+    "df": 4.0,
+    "ci95": [
+      -0.04266957935527521,
+      0.0026695793552751756
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.10664292937568354,
+      0.0666429293756835
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.011547005383792516
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "weights": [
+      -1,
+      1,
+      0,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.27,
+    "se": 0.025819888974716113,
+    "df": 2.9411764705882355,
+    "ci95": [
+      -0.3531079900636501,
+      -0.18689200993634994
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.7253490215674485,
+      0.18534902156744848
+    ],
+    "se_psd_bounds": [
+      0.011547005383792518,
+      0.034641016151377546
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_increase_evodiamine_high",
+    "weights": [
+      0,
+      0,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.16999999999999993,
+    "se": 0.012909944487358056,
+    "df": 2.9411764705882355,
+    "ci95": [
+      -0.21155399503182498,
+      -0.12844600496817488
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.3976745107837242,
+      0.05767451078372432
+    ],
+    "se_psd_bounds": [
+      0.005773502691896259,
+      0.017320508075688773
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "weights": [
+      -1,
+      0,
+      1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.41999999999999993,
+    "se": 0.02380476142847617,
+    "df": 2.249027237354085,
+    "ci95": [
+      -0.5122876459021266,
+      -0.3277123540978733
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -1.2129398376577494,
+      0.37293983765774963
+    ],
+    "se_psd_bounds": [
+      0.017320508075688773,
+      0.02886751345948129
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "evodiamine_increase_berberine_high",
+    "weights": [
+      0,
+      -1,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.1499999999999999,
+    "se": 0.012909944487358056,
+    "df": 2.9411764705882355,
+    "ci95": [
+      0.10844600496817487,
+      0.19155399503182496
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.07767451078372434,
+      0.37767451078372416
+    ],
+    "se_psd_bounds": [
+      0.005773502691896259,
+      0.017320508075688773
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_up_evodiamine_down",
+    "weights": [
+      0,
+      1,
+      -1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.43999999999999995,
+    "se": 0.02380476142847617,
+    "df": 2.249027237354085,
+    "ci95": [
+      -0.5322876459021266,
+      -0.3477123540978733
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -1.2329398376577494,
+      0.3529398376577496
+    ],
+    "se_psd_bounds": [
+      0.017320508075688773,
+      0.02886751345948129
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "both_increase",
+    "weights": [
+      -1,
+      0,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.10000000000000009,
+    "se": 0.033166247903554,
+    "df": 4.245614035087719,
+    "ci95": [
+      -0.19002090223210705,
+      -0.00997909776789313
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.42575705911202893,
+      0.22575705911202876
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.05196152422706632
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "weights": [
+      1,
+      0,
+      -2,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.25,
+    "se": 0.0270801280154532,
+    "df": 3.5328467153284664,
+    "ci95": [
+      -0.32927451044372547,
+      -0.1707254895562745
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.5945564095874671,
+      0.09455640958746708
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.046188021535170064
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "Akt_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "interaction",
+    "weights": [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.020000000000000018,
+    "se": 0.018257418583505537,
+    "df": 2.439024390243903,
+    "ci95": [
+      -0.046446253301914445,
+      0.08644625330191448
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.4705516183439774,
+      0.5105516183439774
+    ],
+    "se_psd_bounds": [
+      0.011547005383792514,
+      0.023094010767585032
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "weights": [
+      -1,
+      1,
+      0,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.3500000000000001,
+    "se": 0.025819888974716113,
+    "df": 2.9411764705882355,
+    "ci95": [
+      0.26689200993635,
+      0.4331079900636502
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.10534902156744841,
+      0.8053490215674486
+    ],
+    "se_psd_bounds": [
+      0.011547005383792518,
+      0.034641016151377546
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_increase_evodiamine_high",
+    "weights": [
+      0,
+      0,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.020000000000000018,
+    "se": 0.020816659994661327,
+    "df": 3.4845360824742264,
+    "ci95": [
+      -0.041329472061184244,
+      0.08132947206118428
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.2507443922839171,
+      0.29074439228391713
+    ],
+    "se_psd_bounds": [
+      0.005773502691896255,
+      0.02886751345948129
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "weights": [
+      -1,
+      0,
+      1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.3500000000000001,
+    "se": 0.02380476142847617,
+    "df": 2.249027237354085,
+    "ci95": [
+      0.25771235409787346,
+      0.4422876459021267
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.44293983765774947,
+      1.1429398376577495
+    ],
+    "se_psd_bounds": [
+      0.017320508075688773,
+      0.02886751345948129
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "evodiamine_increase_berberine_high",
+    "weights": [
+      0,
+      -1,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.0,
+    "se": 0.012909944487358056,
+    "df": 2.9411764705882355,
+    "ci95": [
+      -0.04155399503182504,
+      0.04155399503182504
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.22767451078372425,
+      0.22767451078372425
+    ],
+    "se_psd_bounds": [
+      0.005773502691896259,
+      0.017320508075688773
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_up_evodiamine_down",
+    "weights": [
+      0,
+      1,
+      -1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.3700000000000001,
+    "se": 0.028867513459481287,
+    "df": 3.7091988130563793,
+    "ci95": [
+      0.2873108975282404,
+      0.4526891024717598
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      0.029127376401163252,
+      0.710872623598837
+    ],
+    "se_psd_bounds": [
+      0.005773502691896255,
+      0.04041451884327381
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "both_increase",
+    "weights": [
+      -1,
+      0,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.33000000000000007,
+    "se": 0.03696845502136473,
+    "df": 5.669477234401349,
+    "ci95": [
+      0.2382476017406645,
+      0.42175239825933564
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      0.06138605686754384,
+      0.5986139431324563
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.06350852961085884
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "weights": [
+      1,
+      0,
+      -2,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.33000000000000007,
+    "se": 0.03162277660168379,
+    "df": 5.084745762711864,
+    "ci95": [
+      0.24911687728429924,
+      0.41088312271570093
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      0.07593145480282576,
+      0.5840685451971743
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.05773502691896258
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "E-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "interaction",
+    "weights": [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.030000000000000027,
+    "se": 0.016329931618554522,
+    "df": 4.0,
+    "ci95": [
+      -0.07533915871055041,
+      0.01533915871055036
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.20328585875136707,
+      0.143285858751367
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.023094010767585032
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_increase_evodiamine_zero",
+    "weights": [
+      -1,
+      1,
+      0,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.4600000000000001,
+    "se": 0.018257418583505537,
+    "df": 2.439024390243903,
+    "ci95": [
+      -0.5264462533019145,
+      -0.3935537466980856
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.9505516183439775,
+      0.03055161834397735
+    ],
+    "se_psd_bounds": [
+      0.011547005383792514,
+      0.023094010767585032
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_increase_evodiamine_high",
+    "weights": [
+      0,
+      0,
+      -1,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.04999999999999993,
+    "se": 0.012909944487358056,
+    "df": 2.9411764705882355,
+    "ci95": [
+      -0.09155399503182497,
+      -0.008446004968174894
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.2776745107837242,
+      0.17767451078372432
+    ],
+    "se_psd_bounds": [
+      0.005773502691896259,
+      0.017320508075688773
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "evodiamine_increase_berberine_zero",
+    "weights": [
+      -1,
+      0,
+      1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.48,
+    "se": 0.020816659994661327,
+    "df": 3.4845360824742264,
+    "ci95": [
+      -0.5413294720611842,
+      -0.4186705279388157
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.7507443922839171,
+      -0.20925560771608287
+    ],
+    "se_psd_bounds": [
+      0.005773502691896255,
+      0.02886751345948129
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "evodiamine_increase_berberine_high",
+    "weights": [
+      0,
+      -1,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": 0.019999999999999907,
+    "se": 0.012909944487358056,
+    "df": 2.9411764705882355,
+    "ci95": [
+      -0.021553995031825132,
+      0.061553995031824946
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.20767451078372434,
+      0.24767451078372416
+    ],
+    "se_psd_bounds": [
+      0.005773502691896259,
+      0.017320508075688773
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "berberine_up_evodiamine_down",
+    "weights": [
+      0,
+      1,
+      -1,
+      0
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.51,
+    "se": 0.020816659994661327,
+    "df": 3.4845360824742264,
+    "ci95": [
+      -0.5713294720611842,
+      -0.44867052793881573
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.7807443922839171,
+      -0.2392556077160829
+    ],
+    "se_psd_bounds": [
+      0.005773502691896255,
+      0.02886751345948129
+    ],
+    "mean_rounding_bound": 0.01,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "both_increase",
+    "weights": [
+      -1,
+      0,
+      0,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.41000000000000014,
+    "se": 0.02380476142847617,
+    "df": 5.115044247787611,
+    "ci95": [
+      -0.4707804377971177,
+      -0.3492195622028826
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.6001391228748151,
+      -0.21986087712518523
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.04041451884327381
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "sum_of_separate_changes_from_evodiamine_only",
+    "weights": [
+      1,
+      0,
+      -2,
+      1
+    ],
+    "primary": false
+  },
+  {
+    "estimate": -0.43000000000000005,
+    "se": 0.024494897427831782,
+    "df": 5.68421052631579,
+    "ci95": [
+      -0.4907533422734232,
+      -0.3692466577265769
+    ],
+    "bonferroni_family": 112,
+    "bonferroni_ci95": [
+      -0.6075843093291009,
+      -0.2524156906708992
+    ],
+    "se_psd_bounds": [
+      0.0,
+      0.046188021535170064
+    ],
+    "mean_rounding_bound": 0.02,
+    "table": 7,
+    "cell_line": "RKO",
+    "endpoint": "N-cadherin_expression",
+    "unit": "ratio_to_beta_actin",
+    "comparison": "interaction",
+    "weights": [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "primary": false
+  }
+]

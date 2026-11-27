@@ -1,0 +1,6 @@
+MATCH moments.csv 99 rows
+MATCH selection_intervals.csv 55 rows
+MATCH pairwise_choices.csv 792 rows
+MATCH selection_uncertainty.csv 891 rows
+MATCH contrasts.csv 17 rows
+CXC: 143 extracted rows; 99 formulation-outcome rows; 50,000 draws with original seed

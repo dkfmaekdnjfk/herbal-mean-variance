@@ -1,0 +1,24 @@
+{
+  "source": "results/final/261028_three_herbal_models/compensation_noise_grid.csv",
+  "sha256": "c93cc86c26f96840886c165fc4718bf40c651c52b3e629f233f3f576f681f1d3",
+  "all_saved_rows_read": 36663,
+  "comparisons": [
+    {
+      "case": "extraction",
+      "rows": 12221,
+      "max_difference": 1.0658141036401503e-14,
+      "nonnegative_candidate_rows": 6121,
+      "input_variance_reduction_rows": 7591,
+      "nonnegative_and_input_reduction_rows": 4466
+    },
+    {
+      "case": "modulation",
+      "rows": 12221,
+      "max_difference": 9.547918011776346e-15,
+      "nonnegative_candidate_rows": 2525,
+      "input_variance_reduction_rows": 8528,
+      "nonnegative_and_input_reduction_rows": 2499
+    }
+  ],
+  "new_integrations": 0
+}

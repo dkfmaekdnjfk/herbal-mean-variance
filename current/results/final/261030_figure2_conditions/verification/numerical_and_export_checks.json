@@ -1,0 +1,51 @@
+{
+  "exact_moment_max_error": 1.1102230246251565e-16,
+  "quadrature_order": 24,
+  "original_figure_connection_rows_checked": 11,
+  "all_cases_bounded": true,
+  "low_added_contribution_positive_everywhere": true,
+  "mean_loss_point_fails_mean_gate": true,
+  "covariance_contour_mahalanobis_squared": 1,
+  "projection": {
+    "A": {
+      "sd": 0.1,
+      "contour_projection_max": 0.1,
+      "ratio": 1.0
+    },
+    "low": {
+      "sd": 0.07071067811865475,
+      "contour_projection_max": 0.07071067811865475,
+      "ratio": 0.5
+    },
+    "high": {
+      "sd": 0.11180339887498948,
+      "contour_projection_max": 0.11180332681569295,
+      "ratio": 1.25
+    }
+  },
+  "pdf_mm": [
+    182.99994444444442,
+    145.00013333333334
+  ],
+  "all_fonts_embedded": true,
+  "rendered_text_bounds_inside_page": true,
+  "role_font_sizes_pt": [
+    9.0,
+    10.0,
+    12.0
+  ],
+  "svg_stroke_widths_pt": [
+    0.7,
+    0.8,
+    1.1,
+    1.2,
+    2.0,
+    2.4
+  ],
+  "svg_page": {
+    "width": "518.740157pt",
+    "height": "411.023622pt"
+  },
+  "preflight": "PyMuPDF unavailable; Poppler PDF size/fonts/text and SVG strokes/text bounds used",
+  "scientific_scope": "Hypothetical affine examples; boundary is an exact output identity"
+}

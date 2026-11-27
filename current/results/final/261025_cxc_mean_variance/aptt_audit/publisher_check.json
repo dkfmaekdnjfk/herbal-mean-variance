@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-10-26T11:08:03+09:00",
+  "files": [
+    {
+      "name": "publisher.html",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0112675",
+      "sha256": "528924c148d820ddbf0bc487d9cf2b9c235eceefa1b08edd91762d2bf610b65b"
+    },
+    {
+      "name": "publisher_table4.png",
+      "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0112675.t004",
+      "sha256": "2c621f2c8a3ba8c43367123344a603aeabc7de09bc4a91b6016507ec39103447"
+    },
+    {
+      "name": "publisher_s001.docx",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0112675.s001&type=supplementary",
+      "sha256": "26680da38336fb8dab1acb2474098c98db76dcba3aba005c6396031abae38a93"
+    }
+  ],
+  "docx_identical_to_preserved_source": true,
+  "table4_image_APTT_column_visually_checked_against_preserved_XML": true,
+  "article_specific_correction_link_on_current_page": false
+}

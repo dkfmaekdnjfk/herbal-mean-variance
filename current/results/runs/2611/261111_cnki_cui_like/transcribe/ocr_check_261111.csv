@@ -1,0 +1,6 @@
+key,table,group,endpoint,field,text_value,image_value,verdict,src
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (4),PT,mean,8:58,8.58,불일치,ft:584 전사 에이전트가 쪽 이미지와 대조해 보고
+cnki:Yan2017_TaorenDahuang_RSM,表3,PS (6),APTT,disp,140,1.40,불일치,ft:588 전사 에이전트가 쪽 이미지와 대조해 보고
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (2:5, 7)",TT,mean,25:51,25.51,불일치,ft:622 전사 에이전트가 쪽 이미지와 대조해 보고
+cnki:Yan2017_TaorenDahuang_RSM,表3,"PS-RRR (3:2, 8)",FIB,disp,23,2.3,불일치,ft:677 전사 에이전트가 쪽 이미지와 대조해 보고
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,A1B1,FBG After 8W,mean,28:53,28.53,불일치,ft:1437 전사 에이전트가 쪽 이미지와 대조해 보고

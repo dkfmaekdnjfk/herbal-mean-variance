@@ -1,0 +1,37 @@
+{
+ "script": "code/scripts/261127_figure4_seven_experiments/make_supp_table_seven.py",
+ "rows": 303,
+ "rows_per_figure4_panel": {
+  "d": 81,
+  "e": 60,
+  "f": 40,
+  "g": 40,
+  "h": 30,
+  "i": 36,
+  "j": 16
+ },
+ "endpoints": 91,
+ "author_direction_agreement": {
+  "yes": 87,
+  "no": 1,
+  "not_stated": 3
+ },
+ "rows_equal_to_261112_table": 263,
+ "inputs": {
+  "results/runs/2611/261111_cnki_fig6/main_v15/fig6_main_v15_plot_data.csv": "b527f8cce45fb88ecb4352c75b73efbbf07dc4a322d7498c05ec841856ac182a",
+  "results/runs/2611/261111_cnki_fig6/point_audit/point_flags.csv": "726b86641b8ea665b7a625c68066d3adb1339c955cc74bf32b79eb80563bf8da",
+  "results/runs/2611/261111_cnki_cui_like/cnki_run/effects.csv": "9b5047d6036e5865ba31d22fde7ec28dede236d4a95a3c065b548e3177a7ea9c",
+  "results/runs/2611/261111_cnki_fig6/n_check/liu2014_2017/n_from_anova_p.csv": "c357cafb94c0603314c335f450e6f7f7675160e0bb1c215507e1befd8a1158d9",
+  "results/runs/2611/261111_cnki_fig6/nie_n_explained/n_from_anova_p.csv": "f3fd2c4d82d6db04edf93010f87f5c69129554b073846396889bdf72d35f58aa",
+  "results/final/261112_fig6_cnki_supp/endpoint_direction_check.csv": "1cbd136b284e5450b3e9d14632e9fe32af721d729388aa0a39e586a5b7b00c26",
+  "results/final/261112_fig6_cnki_supp/fig6_all_comparisons.csv": "97114b90a570231155d7c2dfd8552cc27ce4d711aed24292708b81148960d20f",
+  "code/scripts/261127_figure4_seven_experiments/tables/shenqi_rows.csv": "1d525436ccfeadcef5e241e105ac1a9b6708aef5374b4cabdb0b45f706f24f76",
+  "code/scripts/261127_figure4_seven_experiments/tables/shenqi_point_flags.csv": "3e5646730ee11bb3adc1ffdfbfd476821173568cd2ed3c9962722a1d17f21192",
+  "code/scripts/261127_figure4_seven_experiments/tables/shenqi_direction_check.csv": "0a3c97af1e2380d6f9525f8af56747b14ad79ef5cd7e86f13a0a781e9ac431f8",
+  "code/scripts/261127_figure4_seven_experiments/tables/shenqi_n_from_anova.csv": "f340444d10e705cbe1cd2e73c9042efa51bc8f536b832398d988647e5e06c40c"
+ },
+ "output_sha256": {
+  "all_comparisons.csv": "7780d95cee2fc8bae82ba6810e577d115c5e9f7df1429ea7779bf9f1be5c5c85",
+  "endpoint_direction_check.csv": "6f36bdd6dfd785bcf5bffe41487cf1f998e528bb7eae8baecac5d550c7035adb"
+ }
+}

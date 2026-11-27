@@ -1,0 +1,27 @@
+{
+  "numerical": {
+    "case_rows": 3,
+    "range_rows": 802,
+    "component_rows": 2,
+    "quadrature_order_per_dimension": 24,
+    "max_moment_error": 2.7755575615628914e-17,
+    "original_inputs_unchanged": true
+  },
+  "manuscript": {
+    "word_sha256": "745701658d32117932205bc93ece9431b2bbd911aab27c8177154be4b2c63273",
+    "markdown_sha256": "d99798185730ce1b347888c2bfe3a2286bfb59a27e6f407383bb0838c55dc5e0",
+    "pdf_sha256": "a09b3812c7055135a173390095b6ebcf122f0e78bb14b755fa6a280456c3c10e",
+    "pdf_pages": 44,
+    "math_labels": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "images": 8,
+    "only_figure2_image_changed": true,
+    "footnotes_unchanged": true,
+    "main_kappa_residual_symbols_removed": true
+  },
+  "color_simulation": "Colorspacious Machado protanomaly/deuteranomaly, severity 100"
+}

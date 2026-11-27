@@ -1,0 +1,65 @@
+{
+  "cascade": {
+    "noise_gradient_max_error": 4.8108989014750136e-11,
+    "dose_gradient_max_error": 7.722024408796102e-12,
+    "noise_dimension": 6,
+    "dose_dimension": 2,
+    "forward_variance": 0.0013962480171669147,
+    "draft_transpose_value": 0.00011365481271033144,
+    "preactivation_covariance_forward_agrees": true,
+    "stacked_total_noise_gradients_count_dose_path_three_times": true
+  },
+  "counterexamples": {
+    "bounded_non_saturating": {
+      "delta_mean": 0.2,
+      "v0": 0.01,
+      "v1": 0.005000000000000001,
+      "var_delta": 0.005000000000000001,
+      "cov_base_delta": -0.005,
+      "margin": 0.004999999999999999,
+      "kappa": 0.5,
+      "residual_ratio": 0.2500000000000001,
+      "budget": 0.75,
+      "mean_maintained": 1,
+      "variance_reduced": 1
+    },
+    "bounded_support_before": [
+      0.2267949192431123,
+      0.5732050807568878
+    ],
+    "bounded_support_after": [
+      0.42679491924311225,
+      0.7732050807568878
+    ],
+    "add_on_interval_upper": 1.9999999999999996,
+    "added_response_support_min": 0.02679491924311228,
+    "existing_block_change": {
+      "old_block_change": -0.84,
+      "new_variance": 0.010000000000000002,
+      "cross": 0.0,
+      "delta_variance": -0.83
+    },
+    "frozen_case_is_possible": {
+      "old_block_change": 0.0,
+      "new_variance": 1.0,
+      "cross": -1.75,
+      "delta_variance": -0.75
+    },
+    "isometric_columns_do_not_suffice": {
+      "true": 2.0,
+      "reduced": 1.0
+    },
+    "zero_dose_gradient_positive_variance": 0.0033333333333333335
+  },
+  "figure_rows": 11,
+  "all_exact_variance_identities_checked": true,
+  "figure6_original_functions_quadrature_order": 96,
+  "source_sha256": {
+    "code/scripts/261030_theory_conditions/verify.py": "31ece0bdb1ddd60aa8d29b5f337675adfa3d7e7986adaea00b111c1dc1f5fe29",
+    "code/scripts/261030_theory_conditions/cascade.py": "72567710525283ce678b04502699934a038e3b9be14d9786d12516e6cd4e69d7",
+    "code/scripts/261028_three_herbal_models/model.py": "92614dbcd62cc24489af02f7b3cf6b944681f9ef8fac170865e818164cac4b11",
+    "code/scripts/261030_figure1_bothmarkers/define.md": "ebdf4a4f481fa233bf6fadb5d5707783aa977a18d9b2e8f8c4e907e5ab6c7cd3",
+    "results/final/261029_multilayer_candidates/q_curves.csv": "148a49422db8a950ec92c623da87f026bd01b4a460c1933d8b6cf0428c469750",
+    "code/scripts/260910c_pullback_audit/run_pullback_audit.py": "b8f56a4aadd5da11aaa0a057d9cad30a3715d0f40145aa263968c4880d241495"
+  }
+}

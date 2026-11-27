@@ -1,0 +1,122 @@
+[
+  {
+    "case": "extraction",
+    "baseline": {
+      "mean": 0.49129656263835514,
+      "variance": 0.004551951723622891,
+      "input_mean": 1.0,
+      "input_variance": 0.06750000000000059
+    },
+    "b1": {
+      "case": "extraction",
+      "b": 1.0,
+      "mean": 0.6146817606950106,
+      "variance": 0.0002721842875510622,
+      "input_mean": 1.6000000000000005,
+      "input_variance": 0.01230000000000011,
+      "neutral_variance": 0.0016679610971009635,
+      "linear_variance": 0.0007687500000000068,
+      "neutral_linear_variance": 0.00451875000000004,
+      "variance_ratio": 0.05979507342719161,
+      "mean_diff": 0.12338519805665543
+    },
+    "min_variance": {
+      "case": "extraction",
+      "b": 1.41,
+      "mean": 0.6482041829061478,
+      "variance": 0.00014999090164626613,
+      "input_mean": 1.846,
+      "input_variance": 0.009785880000000084,
+      "neutral_variance": 0.001234824855756199,
+      "linear_variance": 0.0006116175000000052,
+      "neutral_linear_variance": 0.004815180000000042,
+      "variance_ratio": 0.032950899032577745,
+      "mean_diff": 0.15690762026779265
+    },
+    "competitor": {
+      "mean": 0.6395030195289788,
+      "variance": 0.0012309333474331797
+    },
+    "pair_lambda": 25.889213218128344
+  },
+  {
+    "case": "ph",
+    "baseline": {
+      "mean": 0.48565930738230134,
+      "variance": 0.007609227299071816,
+      "input_mean": 1.0,
+      "input_variance": 0.10981892494168151
+    },
+    "b1": {
+      "case": "ph",
+      "b": 1.0,
+      "mean": 0.6147066394208751,
+      "variance": 0.0002623379358932521,
+      "input_mean": 1.6,
+      "input_variance": 0.011869776393457883,
+      "neutral_variance": 0.00268833071491779,
+      "linear_variance": 0.0007418610245911177,
+      "neutral_linear_variance": 0.007163682808855098,
+      "variance_ratio": 0.034476291163657635,
+      "mean_diff": 0.12904733203857377
+    },
+    "min_variance": {
+      "case": "ph",
+      "b": 1.29,
+      "mean": 0.6391186685915404,
+      "variance": 0.00014140207652351062,
+      "input_mean": 1.7740000000000005,
+      "input_variance": 0.00833059240655424,
+      "neutral_variance": 0.002124791169320607,
+      "linear_variance": 0.0005206620254096401,
+      "neutral_linear_variance": 0.0073629128088550985,
+      "variance_ratio": 0.018582974455337804,
+      "mean_diff": 0.1534593612092391
+    },
+    "competitor": {
+      "mean": 0.6375048106444912,
+      "variance": 0.0019792966292877757
+    },
+    "pair_lambda": 13.278229296560877
+  },
+  {
+    "case": "modulation",
+    "baseline": {
+      "mean": 0.4891743762340093,
+      "variance": 0.005723848770753255,
+      "input_mean": 1.0,
+      "input_variance": 0.08333333333333404
+    },
+    "b1": {
+      "case": "modulation",
+      "b": 1.0,
+      "mean": 0.5265461315462123,
+      "variance": 0.000837918794338783,
+      "input_mean": 1.12,
+      "input_variance": 0.01660092592592607,
+      "neutral_variance": 0.004627897856750386,
+      "linear_variance": 0.0010375578703703794,
+      "neutral_linear_variance": 0.005341666666666712,
+      "variance_ratio": 0.14639079890094886,
+      "mean_diff": 0.03737175531220305
+    },
+    "min_variance": {
+      "case": "modulation",
+      "b": 1.86,
+      "mean": 0.5489339104563914,
+      "variance": 0.0005746480378419731,
+      "input_mean": 1.2232000000000003,
+      "input_variance": 0.013796255951659866,
+      "neutral_variance": 0.00407840170646921,
+      "linear_variance": 0.0008622659969787416,
+      "neutral_linear_variance": 0.005669613333333382,
+      "variance_ratio": 0.10039539143280857,
+      "mean_diff": 0.059759534222382116
+    },
+    "competitor": {
+      "mean": 0.6387530704409157,
+      "variance": 0.0015144437390050883
+    },
+    "pair_lambda": 165.85779989243295
+  }
+]

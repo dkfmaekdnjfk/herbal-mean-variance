@@ -1,0 +1,12 @@
+outcome,label,meaning,direction,unit,table4_direction_correlation,control_mean,model_mean,source
+WBV5,전혈 점도 · 5 s⁻¹,저전단률에서 혈액 흐름에 대한 저항; 적혈구 응집의 영향을 받음,-1,mPa*s,-0.995602573327,7.96,10,Methods 7–8; Results 3; Table 4; Table S1
+WBV30,전혈 점도 · 30 s⁻¹,해당 전단률에서 전혈의 흐름 저항,-1,mPa*s,-0.998942815807,6.18,7.52,Methods 7–8; Results 3; Table 4; Table S1
+WBV50,전혈 점도 · 50 s⁻¹,해당 전단률에서 전혈의 흐름 저항,-1,mPa*s,-0.999670572842,5.58,6.75,Methods 7–8; Results 3; Table 4; Table S1
+WBV150,전혈 점도 · 150 s⁻¹,고전단률에서 혈액 흐름 저항; 적혈구 변형능의 영향을 받음,-1,mPa*s,-0.9996088147,4.78,5.32,Methods 7–8; Results 3; Table 4; Table S1
+WBV200,전혈 점도 · 200 s⁻¹,고전단률에서 혈액 흐름 저항; 적혈구 변형능의 영향을 받음,-1,mPa*s,-0.999303911512,4.49,4.92,Methods 7–8; Results 3; Table 4; Table S1
+PT,Prothrombin time · PT,외인성 응고 경로를 평가하는 응고 시간,1,s,0.999324653994,8.74,7.98,Methods 7–8; Results 3; Table 4; Table S1
+APTT,Activated partial thromboplastin time · APTT,내인성 응고 경로를 평가하는 응고 시간,1,s,0.908766128627,14.04,12.29,Methods 7–8; Results 3; Table 4; Table S1
+PV120,혈장 점도 · 120 s⁻¹,혈장 단백질 종류·농도 등에 따른 혈장 흐름 저항,-1,mPa*s,-0.966427850506,0.99,1.17,Methods 7–8; Results 3; Table 4; Table S1
+MPAR,최대 혈소판 응집률 · MPAR,ADP로 유도한 최대 혈소판 응집 반응,-1,not stated,-0.996902426364,33.33,40.33,Methods 7–8; Results 3; Table 4; Table S1
+EAI,적혈구 응집지수 · EAI,적혈구 응집 정도를 나타내는 지수,-1,index,-0.997977843433,1.72,2.12,Methods 7–8; Results 3; Table 4; Table S1
+RCEI,적혈구 전기영동지수 · RCEI,적혈구 전기영동 관련 지수; 저자는 적혈구 응집 관련 지표로 설명,1,index,0.999964455005,4.87,3.69,Methods 7–8; Results 3; Table 4; Table S1

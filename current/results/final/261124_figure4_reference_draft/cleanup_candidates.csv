@@ -1,0 +1,66 @@
+group,path,bytes,reason
+figure4_verification_images,results/final/261124_figure4_mechanism_preview/verification/figure4_revised_svg_render.png,165374,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_mechanism_preview/verification/panel_d_reading.png,64090,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_mechanism_preview/verification/deuteranomaly.png,730988,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_mechanism_preview/verification/grayscale.png,353084,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_mechanism_preview/verification/mechanism_reading.png,145777,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_mechanism_preview/verification/previous_reading.png,377165,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_mechanism_preview/verification/reference_comparison.png,311299,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_mechanism_preview/verification/protanomaly.png,729940,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_mechanism_preview/verification/figure4_mechanism_svg_render.png,68684,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_mechanism_preview/verification/color_contact.png,710237,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_mechanism_preview/verification/preview_120dpi.png,229827,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_reference_draft/verification/deutan.png,256696,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_reference_draft/verification/grayscale.png,109808,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_reference_draft/verification/protan.png,256837,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_reference_draft/verification/preview_120dpi.png,229618,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_notation_preview/verification/deuteranomaly.png,586808,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_notation_preview/verification/grayscale.png,283742,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_notation_preview/verification/protanomaly.png,585157,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_notation_preview/verification/color_contact.png,642810,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_notation_preview/verification/preview_120dpi.png,186728,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_revision/verification/deuteranomaly.png,520243,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_revision/verification/svg_rerender.png,124364,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_revision/verification/protanomaly.png,517150,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_revision/verification/preview_120dpi.png,230684,재생성 가능한 색각·배치 검수 이미지
+figure4_verification_images,results/final/261124_figure4_revision/verification/greyscale.png,351608,재생성 가능한 색각·배치 검수 이미지
+figure4_browser_screenshots,output/playwright/figure4-reference-mobile.png,70161,재생성 가능한 HTML 검수 스크린샷
+figure4_browser_screenshots,output/playwright/figure4-reference-e-desktop.png,142314,재생성 가능한 HTML 검수 스크린샷
+figure4_browser_screenshots,output/playwright/figure4-centered-desktop.png,251072,재생성 가능한 HTML 검수 스크린샷
+figure4_browser_screenshots,output/playwright/figure4-reference-d-desktop.png,196056,재생성 가능한 HTML 검수 스크린샷
+other_report_review_exports,output/playwright/261008_integrated_report/final-downloaded-evidence.zip,38875122,별도 원고의 인쇄 검수본 또는 다운로드 묶음; 보존본 대조 후 정리
+other_report_review_exports,output/playwright/261008_integrated_report/print-final.pdf,54869606,별도 원고의 인쇄 검수본 또는 다운로드 묶음; 보존본 대조 후 정리
+other_report_review_exports,output/playwright/261008_integrated_report/downloaded-evidence.zip,38866822,별도 원고의 인쇄 검수본 또는 다운로드 묶음; 보존본 대조 후 정리
+other_report_review_exports,output/playwright/261008_integrated_report/print-final-layout.pdf,54711884,별도 원고의 인쇄 검수본 또는 다운로드 묶음; 보존본 대조 후 정리
+other_report_review_exports,output/playwright/261008_integrated_report/print-review.pdf,54785346,별도 원고의 인쇄 검수본 또는 다운로드 묶음; 보존본 대조 후 정리
+figure4_python_cache,code/scripts/261124_figure4_mechanism_preview/__pycache__/mechanism.cpython-312.pyc,14752,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_mechanism_preview/__pycache__/layout.cpython-312.pyc,4174,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_mechanism_preview/__pycache__/data.cpython-312.pyc,7190,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_mechanism_preview/__pycache__/panels.cpython-312.pyc,6551,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_reference_draft/__pycache__/alpha_continuum.cpython-312.pyc,7634,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_reference_draft/__pycache__/mechanism.cpython-314.pyc,15156,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_reference_draft/__pycache__/selection.cpython-312.pyc,11848,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_reference_draft/__pycache__/reference_assets.cpython-312.pyc,2430,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_reference_draft/__pycache__/data.cpython-314.pyc,7723,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_reference_draft/__pycache__/alpha_continuum.cpython-314.pyc,7833,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_reference_draft/__pycache__/mechanism.cpython-312.pyc,14915,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_reference_draft/__pycache__/selection.cpython-314.pyc,12106,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_reference_draft/__pycache__/reference_assets.cpython-314.pyc,2517,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_reference_draft/__pycache__/data.cpython-312.pyc,7186,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_reference_draft/__pycache__/build_html.cpython-314.pyc,13253,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_reference_draft/__pycache__/distribution.cpython-314.pyc,7475,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_reference_draft/__pycache__/panels.cpython-314.pyc,7526,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_reference_draft/__pycache__/distribution.cpython-312.pyc,9574,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_reference_draft/__pycache__/compact_layout.cpython-312.pyc,4087,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_reference_draft/__pycache__/panels.cpython-312.pyc,7507,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_reference_draft/__pycache__/reference_content.cpython-314.pyc,10193,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_reference_draft/__pycache__/run_figure.cpython-314.pyc,12983,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_reference_draft/__pycache__/reference_content.cpython-312.pyc,10553,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_notation_preview/__pycache__/layout.cpython-312.pyc,6744,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_notation_preview/__pycache__/data.cpython-312.pyc,7188,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_notation_preview/__pycache__/panels.cpython-312.pyc,6550,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_revision/__pycache__/selection.cpython-312.pyc,11404,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_revision/__pycache__/mechanism.cpython-312.pyc,14751,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_revision/__pycache__/data.cpython-312.pyc,7172,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_revision/__pycache__/distribution.cpython-312.pyc,5967,Python 자동 생성 cache
+figure4_python_cache,code/scripts/261124_figure4_revision/__pycache__/panels.cpython-312.pyc,7500,Python 자동 생성 cache

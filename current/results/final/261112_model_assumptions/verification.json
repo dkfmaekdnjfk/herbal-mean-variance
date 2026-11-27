@@ -1,0 +1,61 @@
+{
+  "implementation_checks": [
+    {
+      "alpha": 0.25,
+      "q": 0.05,
+      "beta_max": 0.0,
+      "passed": true
+    },
+    {
+      "alpha": 0.25,
+      "q": 0.05,
+      "beta_max": 0.8,
+      "passed": true
+    },
+    {
+      "alpha": 0.25,
+      "q": 0.28,
+      "beta_max": 0.0,
+      "passed": true
+    },
+    {
+      "alpha": 0.25,
+      "q": 0.28,
+      "beta_max": 0.8,
+      "passed": true
+    },
+    {
+      "alpha": 0.5,
+      "q": 0.05,
+      "beta_max": 0.0,
+      "passed": true
+    },
+    {
+      "alpha": 0.5,
+      "q": 0.05,
+      "beta_max": 0.8,
+      "passed": true
+    },
+    {
+      "alpha": 0.5,
+      "q": 0.28,
+      "beta_max": 0.0,
+      "passed": true
+    },
+    {
+      "alpha": 0.5,
+      "q": 0.28,
+      "beta_max": 0.8,
+      "passed": true
+    }
+  ],
+  "moment_rows": 11286,
+  "identity_max_error": 4.85722573273506e-17,
+  "quadrature_check_rows": 429,
+  "variance_flag_changes": 0,
+  "mean_flag_changes": 0,
+  "max_ratio_difference": 0.0005580771546935814,
+  "source_files_unchanged": true,
+  "old_grid_rerun": false,
+  "completed_at": "2026-11-12T00:13:46.663716+09:00"
+}

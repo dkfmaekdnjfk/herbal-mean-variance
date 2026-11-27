@@ -1,0 +1,9 @@
+key,group,role,component,dose,dose_unit,dose_text,src_line
+cnki:LiuQian2017_HuangqiGegen_thesis,正常组,정상,,,,蒸馏水 10mL•kg,437
+cnki:LiuQian2017_HuangqiGegen_thesis,模型组,모델,,,,蒸馏水 10mL•kg,437
+cnki:LiuQian2017_HuangqiGegen_thesis,阳性对照组,양성,金芪降糖片,1.47,g·kg-1,阳性对照组给予金芪降糖片混悬液1.47g,436
+cnki:LiuQian2017_HuangqiGegen_thesis,黄芪组,투여,黄芪,2.7,g·kg-1,黄芪组2.7gkg,435
+cnki:LiuQian2017_HuangqiGegen_thesis,葛根组,투여,葛根,1.35,g·kg-1,葛根组 1.35g: kg,435
+cnki:LiuQian2017_HuangqiGegen_thesis,黄芪葛根汤组,투여,黄芪葛根汤,4.05,g·kg-1,黄芪葛根汤组 4.05g kg,435
+cnki:LiuQian2017_HuangqiGegen_thesis,黄芪葛根汤组,투여,黄芪,,,黄芪与葛根（2:1）组方；성분별 용량 미인쇄,366
+cnki:LiuQian2017_HuangqiGegen_thesis,黄芪葛根汤组,투여,葛根,,,黄芪与葛根（2:1）组方；성분별 용량 미인쇄,366

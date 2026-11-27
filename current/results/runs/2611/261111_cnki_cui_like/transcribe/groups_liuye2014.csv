@@ -1,0 +1,12 @@
+key,group,role,component,dose,dose_unit,dose_text,src_line
+cnki:LiuYe2014_HuangqiGegen_thesis,正常组,정상,,,,蒸馏水10mL·kg-1,516
+cnki:LiuYe2014_HuangqiGegen_thesis,模型组,모델,,,,蒸馏水10mL·kg-1,516
+cnki:LiuYe2014_HuangqiGegen_thesis,中药对照组,양성,金芪降糖片,1.47,g·kg-1,中药对照药组按1.47g•kg,516
+cnki:LiuYe2014_HuangqiGegen_thesis,黄芪组,투여,黄芪,2.7,g·kg-1,黄芪组、葛根组、黄芪葛根汤组大鼠分别按2.7、1.35、4.05g•kg,517
+cnki:LiuYe2014_HuangqiGegen_thesis,葛根组,투여,葛根,1.35,g·kg-1,黄芪组、葛根组、黄芪葛根汤组大鼠分别按2.7、1.35、4.05g•kg,517
+cnki:LiuYe2014_HuangqiGegen_thesis,黄芪葛根汤组,투여,黄芪葛根汤,4.05,g·kg-1,黄芪组、葛根组、黄芪葛根汤组大鼠分别按2.7、1.35、4.05g•kg,517
+cnki:LiuYe2014_HuangqiGegen_thesis,黄芪葛根汤组,투여,黄芪,,,黄芪与葛根（2:1）组方；성분별 용량 미인쇄,510
+cnki:LiuYe2014_HuangqiGegen_thesis,黄芪葛根汤组,투여,葛根,,,黄芪与葛根（2:1）组方；성분별 용량 미인쇄,510
+cnki:LiuYe2014_HuangqiGegen_thesis,黄芪葛根汤,투여,黄芪葛根汤,4.05,g·kg-1,黄芪组、葛根组、黄芪葛根汤组大鼠分别按2.7、1.35、4.05g•kg,517
+cnki:LiuYe2014_HuangqiGegen_thesis,黄芪葛根汤,투여,黄芪,,,黄芪与葛根（2:1）组方；성분별 용량 미인쇄,510
+cnki:LiuYe2014_HuangqiGegen_thesis,黄芪葛根汤,투여,葛根,,,黄芪与葛根（2:1）组方；성분별 용량 미인쇄,510

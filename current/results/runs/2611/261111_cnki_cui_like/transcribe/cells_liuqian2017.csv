@@ -1,0 +1,73 @@
+key,table,group,endpoint,unit,mean,disp,n,sig,layer,src_line
+cnki:LiuQian2017_HuangqiGegen_thesis,表4,正常组,造模前血糖,mmol/L,8.81,1.17,11,,효능,608
+cnki:LiuQian2017_HuangqiGegen_thesis,表4,正常组,治疗 30d 血糖,mmol/L,6.14,0.60,11,,효능,619
+cnki:LiuQian2017_HuangqiGegen_thesis,表4,模型组,造模前血糖,mmol/L,8.35,1.08,15,,효능,609
+cnki:LiuQian2017_HuangqiGegen_thesis,表4,模型组,治疗 30d 血糖,mmol/L,28.38,2.46,11,#,효능,620
+cnki:LiuQian2017_HuangqiGegen_thesis,表4,阳性对照组,造模前血糖,mmol/L,8.40,1.13,15,,효능,614
+cnki:LiuQian2017_HuangqiGegen_thesis,表4,阳性对照组,治疗 30d 血糖,mmol/L,26.49,4.29,11,,효능,621
+cnki:LiuQian2017_HuangqiGegen_thesis,表4,黄芪组,造模前血糖,mmol/L,8.46,1.01,15,,효능,615
+cnki:LiuQian2017_HuangqiGegen_thesis,表4,黄芪组,治疗 30d 血糖,mmol/L,21.84,4.63,11,*,효능,622
+cnki:LiuQian2017_HuangqiGegen_thesis,表4,葛根组,造模前血糖,mmol/L,8.28,1.16,15,,효능,616
+cnki:LiuQian2017_HuangqiGegen_thesis,表4,葛根组,治疗 30d 血糖,mmol/L,16.97,7.04,11,*,효능,623
+cnki:LiuQian2017_HuangqiGegen_thesis,表4,黄芪葛根汤组,造模前血糖,mmol/L,8.57,1.05,15,,효능,617
+cnki:LiuQian2017_HuangqiGegen_thesis,表4,黄芪葛根汤组,治疗 30d 血糖,mmol/L,16.16,4.25,11,*,효능,624
+cnki:LiuQian2017_HuangqiGegen_thesis,表5,正常组,CHO,mmol/L,1.23,0.16,11,,효능,659
+cnki:LiuQian2017_HuangqiGegen_thesis,表5,正常组,TG,mmol/L,0.48,0.11,11,,효능,678
+cnki:LiuQian2017_HuangqiGegen_thesis,表5,模型组,CHO,mmol/L,1.55,0.08,11,#,효능,661
+cnki:LiuQian2017_HuangqiGegen_thesis,表5,模型组,TG,mmol/L,1.09,0.14,11,#,효능,679
+cnki:LiuQian2017_HuangqiGegen_thesis,表5,阳性对照组,CHO,mmol/L,1.22,0.19,11,*,효능,664
+cnki:LiuQian2017_HuangqiGegen_thesis,表5,阳性对照组,TG,mmol/L,0.59,0.36,11,*,효능,680
+cnki:LiuQian2017_HuangqiGegen_thesis,表5,黄芪组,CHO,mmol/L,1.25,0.26,11,*,효능,667
+cnki:LiuQian2017_HuangqiGegen_thesis,表5,黄芪组,TG,mmol/L,0.58,0.21,11,*,효능,681
+cnki:LiuQian2017_HuangqiGegen_thesis,表5,葛根组,CHO,mmol/L,1.21,0.21,11,*,효능,670
+cnki:LiuQian2017_HuangqiGegen_thesis,表5,葛根组,TG,mmol/L,0.57,0.23,11,*,효능,682
+cnki:LiuQian2017_HuangqiGegen_thesis,表5,黄芪葛根汤组,CHO,mmol/L,1.19,0.21,11,*,효능,673
+cnki:LiuQian2017_HuangqiGegen_thesis,表5,黄芪葛根汤组,TG,mmol/L,0.55,0.33,11,*,효능,683
+cnki:LiuQian2017_HuangqiGegen_thesis,表6,正常组,Ins,mU/L,9.84,0.74,11,,효능,736
+cnki:LiuQian2017_HuangqiGegen_thesis,表6,正常组,InsR,ng/mL,55.08,2.18,11,,효능,737
+cnki:LiuQian2017_HuangqiGegen_thesis,表6,正常组,TNF-α,ng/mL,35.90,1.29,11,,효능,764
+cnki:LiuQian2017_HuangqiGegen_thesis,表6,模型组,Ins,mU/L,7.37,1.02,11,#,효능,739
+cnki:LiuQian2017_HuangqiGegen_thesis,表6,模型组,InsR,ng/mL,20.65,1.04,11,#,효능,740
+cnki:LiuQian2017_HuangqiGegen_thesis,表6,模型组,TNF-α,ng/mL,73.70,2.14,11,#,효능,765
+cnki:LiuQian2017_HuangqiGegen_thesis,表6,阳性对照组,Ins,mU/L,7.73,0.87,11,,효능,749
+cnki:LiuQian2017_HuangqiGegen_thesis,表6,阳性对照组,InsR,ng/mL,33.47,2.58,11,*,효능,750
+cnki:LiuQian2017_HuangqiGegen_thesis,表6,阳性对照组,TNF-α,ng/mL,49.31,5.01,11,*,효능,766
+cnki:LiuQian2017_HuangqiGegen_thesis,表6,黄芪组,Ins,mU/L,9.30,0.81,11,*,효능,751
+cnki:LiuQian2017_HuangqiGegen_thesis,表6,黄芪组,InsR,ng/mL,33.85,1.56,11,*,효능,752
+cnki:LiuQian2017_HuangqiGegen_thesis,表6,黄芪组,TNF-α,ng/mL,43.97,1.76,11,*,효능,767
+cnki:LiuQian2017_HuangqiGegen_thesis,表6,葛根组,Ins,mU/L,7.93,0.84,11,,효능,753
+cnki:LiuQian2017_HuangqiGegen_thesis,表6,葛根组,InsR,ng/mL,25.47,1.45,11,*,효능,754
+cnki:LiuQian2017_HuangqiGegen_thesis,表6,葛根组,TNF-α,ng/mL,50.92,1.77,11,,효능,768
+cnki:LiuQian2017_HuangqiGegen_thesis,表6,黄芪葛根汤组,Ins,mU/L,9.61,0.85,11,*,효능,755
+cnki:LiuQian2017_HuangqiGegen_thesis,表6,黄芪葛根汤组,InsR,ng/mL,32.10,2.83,11,*,효능,756
+cnki:LiuQian2017_HuangqiGegen_thesis,表6,黄芪葛根汤组,TNF-α,ng/mL,48.31,3.19,11,*,효능,769
+cnki:LiuQian2017_HuangqiGegen_thesis,表7,正常组,AdipoR1,,1.000,0.119,11,,효능,820
+cnki:LiuQian2017_HuangqiGegen_thesis,表7,正常组,AMPK,,1.013,0.211,11,,효능,823
+cnki:LiuQian2017_HuangqiGegen_thesis,表7,正常组,GLUT-4,,1.003,0.098,11,,효능,844
+cnki:LiuQian2017_HuangqiGegen_thesis,表7,模型组,AdipoR1,,0.147,0.098,11,#,효능,822
+cnki:LiuQian2017_HuangqiGegen_thesis,表7,模型组,AMPK,,0.340,0.120,11,#,효능,824
+cnki:LiuQian2017_HuangqiGegen_thesis,表7,模型组,GLUT-4,,0.267,0.134,11,#,효능,845
+cnki:LiuQian2017_HuangqiGegen_thesis,表7,阳性对照组,AdipoR1,,0.527,0.081,11,*,효능,833
+cnki:LiuQian2017_HuangqiGegen_thesis,表7,阳性对照组,AMPK,,0.450,0.070,11,,효능,839
+cnki:LiuQian2017_HuangqiGegen_thesis,表7,阳性对照组,GLUT-4,,0.613,0.230,11,*,효능,846
+cnki:LiuQian2017_HuangqiGegen_thesis,表7,黄芪组,AdipoR1,,0.540,0.095,11,*,효능,834
+cnki:LiuQian2017_HuangqiGegen_thesis,表7,黄芪组,AMPK,,0.670,0.160,11,*,효능,840
+cnki:LiuQian2017_HuangqiGegen_thesis,表7,黄芪组,GLUT-4,,0.570,0.060,11,*,효능,847
+cnki:LiuQian2017_HuangqiGegen_thesis,表7,葛根组,AdipoR1,,0.490,0.161,11,*,효능,835
+cnki:LiuQian2017_HuangqiGegen_thesis,表7,葛根组,AMPK,,0.573,0.168,11,,효능,841
+cnki:LiuQian2017_HuangqiGegen_thesis,表7,葛根组,GLUT-4,,0.660,0.138,11,*,효능,848
+cnki:LiuQian2017_HuangqiGegen_thesis,表7,黄芪葛根汤组,AdipoR1,,0.597,0.076,11,*,효능,836
+cnki:LiuQian2017_HuangqiGegen_thesis,表7,黄芪葛根汤组,AMPK,,0.647,0.100,11,*,효능,842
+cnki:LiuQian2017_HuangqiGegen_thesis,表7,黄芪葛根汤组,GLUT-4,,0.737,0.025,11,*,효능,849
+cnki:LiuQian2017_HuangqiGegen_thesis,表8,正常组,p38 MAPK,,1.010,0.199,11,,효능,902
+cnki:LiuQian2017_HuangqiGegen_thesis,表8,正常组,PPARα,,1.013,0.191,11,,효능,920
+cnki:LiuQian2017_HuangqiGegen_thesis,表8,模型组,p38 MAPK,,3.133,0.205,11,#,효능,904
+cnki:LiuQian2017_HuangqiGegen_thesis,表8,模型组,PPARα,,0.210,0.105,11,#,효능,921
+cnki:LiuQian2017_HuangqiGegen_thesis,表8,阳性对照组,p38 MAPK,,2.813,0.244,11,*,효능,913
+cnki:LiuQian2017_HuangqiGegen_thesis,表8,阳性对照组,PPARα,,0.563,0.180,11,*,효능,922
+cnki:LiuQian2017_HuangqiGegen_thesis,表8,黄芪组,p38 MAPK,,1.856,0.191,11,*,효능,914
+cnki:LiuQian2017_HuangqiGegen_thesis,表8,黄芪组,PPARα,,0.927,0.118,11,*,효능,923
+cnki:LiuQian2017_HuangqiGegen_thesis,表8,葛根组,p38 MAPK,,2.766,0.037,11,*,효능,915
+cnki:LiuQian2017_HuangqiGegen_thesis,表8,葛根组,PPARα,,0.620,0.096,11,*,효능,924
+cnki:LiuQian2017_HuangqiGegen_thesis,表8,黄芪葛根汤组,p38 MAPK,,1.783,0.195,11,*,효능,916
+cnki:LiuQian2017_HuangqiGegen_thesis,表8,黄芪葛根汤组,PPARα,,0.760,0.209,11,*,효능,925

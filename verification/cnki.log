@@ -1,0 +1,5 @@
+current/reproduced/cnki/all_comparisons.csv 303 {'d': 81, 'e': 60, 'f': 40, 'g': 40, 'h': 30, 'i': 36, 'j': 16}
+current/reproduced/cnki/endpoint_direction_check.csv 91 {'yes': 87, 'no': 1, 'not_stated': 3}
+BYTE MATCH all_comparisons.csv
+BYTE MATCH endpoint_direction_check.csv
+{'comparisons': 303, 'experiments': 7, 'outcomes': 91, 'on_reference_lines': 21, 'improved': 224, 'lower': 110, 'higher': 114, 'half_or_less': 45}

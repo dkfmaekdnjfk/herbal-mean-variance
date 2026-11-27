@@ -1,0 +1,414 @@
+key,table,group,endpoint,unit,mean,disp,n,sig,layer,src_line
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,正常,WBV 200 s-1,mPa·s,3.74,0.13,8,,효능,2257
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,正常,WBV 5 s-1,mPa·s,6.42,1.04,8,,효능,2258
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,正常,WBV 1 s-1,mPa·s,11.77,3.42,8,,효능,2259
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,正常,PV (200 s-1),mPa·s,1.44,0.11,8,,효능,2260
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,正常,HCT,L·L-1,0.39,0.02,8,,효능,2261
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,正常,WBRVL,,26.71,8.31,8,,효능,2270
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,模型,WBV 200 s-1,mPa·s,5.45,0.33,8,ΔΔ,효능,2263
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,模型,WBV 1 s-1,mPa·s,25.22,3.76,8,ΔΔ,효능,2264
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,DG0.5,WBV 200 s-1,mPa·s,4.94,0.33,8,*,효능,2265
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,DG0.5,WBV 1 s-1,mPa·s,21.63,3.73,8,,효능,2266
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,DG0.5,WBRVL,,49.99,7.95,8,,효능,2272
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,DG1,WBV 200 s-1,mPa·s,4.67,0.34,8,**,효능,2267
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,DG1,WBRVL,,45.71,3.26,8,,효능,2273
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,DG 2,WBV 200 s-1,mPa·s,4.61,0.06,8,**,효능,2268
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,DG 2,HCT,L·L-1,0.39,0.02,8,**,효능,2338
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,DG 2,WBRVH,,7.80,0.54,8,,효능,2300
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,DG 2,WBRVL,,44.18,9.27,8,,효능,2274
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,DG 4,HCT,L·L-1,0.41,0.04,8,*,효능,2369
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,DG 6,HCT,L·L-1,0.39,0.02,8,**,효능,2342
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH0.5,WBV 200 s-1,mPa·s,5.01,0.53,8,,효능,2283
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH0.5,HCT,L·L-1,0.37,0.02,8,**,효능,2337
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH0.5,WBRVL,,51.03,8.86,8,,효능,2301
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH1,WBV 200 s-1,mPa·s,4.57,0.44,8,**,효능,2284
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH1,WBV 30 s-1,mPa·s,5.83,0.67,8,**,효능,2292
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH2,WBV 200 s-1,mPa·s,4.58,0.21,8,**,효능,2285
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH2,WBV 30 s-1,mPa·s,5.71,0.30,8,**,효능,2293
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH2,WBV 1 s-1,mPa·s,17.74,1.40,8,**,효능,2327
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH2,HCT,L·L-1,0.39,0.01,8,**,효능,2372
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH2,WBRVL,,41.27,2.28,8,,효능,2303
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH4,WBV 200 s-1,mPa·s,4.49,0.31,8,**,효능,2286
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH4,WBV 30 s-1,mPa·s,5.67,0.50,8,**,효능,2294
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH4,WBV 1 s-1,mPa·s,18.43,2.97,8,**,효능,2328
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH4,HCT,L·L-1,0.41,0.03,8,**,효능,2339
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH4,WBRVH,,6.61,1.09,8,,효능,2343
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH4,WBRVL,,40.29,5.60,8,,효능,2304
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH6,WBV 200 s-1,mPa·s,4.17,0.26,8,**,효능,2287
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH6,WBV 30 s-1,mPa·s,5.36,0.49,8,**,효능,2295
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH6,WBV 5 s-1,mPa·s,8.80,1.40,8,**,효능,2320
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH6,WBV 1 s-1,mPa·s,18.78,4.51,8,*,효능,2329
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH6,WBRVH,,6.94,0.79,8,,효능,2344
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH10,WBV 200 s-1,mPa·s,4.21,0.38,8,**,효능,2288
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH10,WBV 30 s-1,mPa·s,5.17,0.48,8,**,효능,2296
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH10,WBV 5 s-1,mPa·s,7.81,0.83,8,**,효능,2321
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH10,WBV 1 s-1,mPa·s,15.09,1.98,8,**,효능,2330
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,HH10,WBRVH,,7.12,0.27,8,,효능,2345
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 4:1 (6),WBV 200 s-1,mPa·s,4.38,0.42,8,**,효능,2289
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 4:1 (6),WBV 30 s-1,mPa·s,5.50,0.34,8,**,효능,2297
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 4:1 (6),WBV 5 s-1,mPa·s,8.68,0.85,8,**,효능,2322
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 4:1 (6),WBV 1 s-1,mPa·s,17.76,3.71,8,*,효능,2331
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 4:1 (6),WBRVH,,7.03,1.55,8,,효능,2346
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 4:1 (6),WBRVL,,41.86,9.93,8,,효능,2373
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 4:1 (3),WBV 200 s-1,mPa·s,4.61,0.39,8,**,효능,2290
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 4:1 (3),WBV 30 s-1,mPa·s,5.89,0.60,8,**,효능,2298
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 4:1 (3),WBV 5 s-1,mPa·s,9.55,1.47,8,*,효능,2323
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 4:1 (3),WBRVH,,7.23,0.49,8,,효능,2347
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 4:1 (3),WBRVL,,44.80,10.60,8,,효능,2374
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 1:1 (6),WBV 200 s-1,mPa·s,4.01,0.43,8,**,효능,2291
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 1:1 (6),WBV 30 s-1,mPa·s,4.84,0.54,8,**,효능,2299
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 1:1 (6),WBV 5 s-1,mPa·s,7.12,0.84,8,**,효능,2324
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 1:1 (6),WBV 1 s-1,mPa·s,13.29,1.72,8,**,효능,2333
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 1:1 (6),WBRVH,,6.71,1.01,8,,효능,2348
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 1:1 (6),WBRVL,,31.60,4.40,8,*,효능,2375
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 1:1 (2),WBV 5 s-1,mPa·s,8.73,2.07,8,*,효능,2325
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 1:1 (2),WBV 1 s-1,mPa·s,16.95,5.63,8,*,효능,2334
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 1:1 (2),HCT,L·L-1,0.42,0.02,8,**,효능,2341
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 1:1 (2),WBRVH,,7.53,1.24,8,,효능,2349
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 1:1 (2),WBRVL,,36.38,12.24,8,,효능,2376
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 2:3 (7),WBV 5 s-1,mPa·s,8.29,1.27,8,**,효능,2326
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 2:3 (7),WBV 1 s-1,mPa·s,16.01,3.39,8,*,효능,2335
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 2:3 (7),WBRVH,,6.83,1.18,8,,효능,2350
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 2:3 (7),WBRVL,,36.47,6.62,8,*,효능,2377
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 2:3 (3),WBRVH,,8.11,1.45,8,,효능,2351
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 2:3 (3),WBRVL,,44.41,11.73,8,,효능,2378
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 1:4 (8),WBRVL,,32.30,10.03,8,*,효능,2379
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 1:4 (4),WBRVL,,35.75,5.89,8,*,효능,2380
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 1:2 (4),WBRVL,,39.65,11.05,8,,효능,2382
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 2:1 (7),WBRVL,,40.04,11.35,8,,효능,2383
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 2:1 (3),WBV 30 s-1,mPa·s,5.76,0.39,8,**,효능,2354
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 2:1 (3),WBV 1 s-1,mPa·s,17.03,2.20,8,**,효능,2355
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 2:1 (3),WBRVL,,34.73,5.61,8,*,효능,2384
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 3:2 (7),WBV 200 s-1,mPa·s,4.50,0.31,8,**,효능,2356
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 3:2 (7),WBV 5 s-1,mPa·s,8.32,1.73,8,*,효능,2360
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 3:2 (7),WBV 1 s-1,mPa·s,16.17,5.62,8,*,효능,2362
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 3:2 (7),ESR,mm·h-1,4.88,3.07,8,,효능,2364
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 3:2 (7),HCT,L·L-1,0.40,0.05,8,*,효능,2368
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 3:2 (7),WBRVH,,6.73,1.37,8,,효능,2371
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 3:2 (7),WBRVL,,35.44,10.27,8,,효능,2385
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 3:2 (3),WBV 200 s-1,mPa·s,4.57,0.29,8,**,효능,2357
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 3:2 (3),WBV 30 s-1,mPa·s,5.66,0.51,8,**,효능,2359
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 3:2 (3),WBV 5 s-1,mPa·s,8.74,1.19,8,**,효능,2361
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 3:2 (3),WBV 1 s-1,mPa·s,17.32,3.36,8,*,효능,2365
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 3:2 (3),PV (200 s-1),mPa·s,1.64,0.08,8,,효능,2366
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 3:2 (3),ESR,mm·h-1,4.58,2.06,8,,효능,2367
+cnki:Jin2017_DangguiHonghua_thesis,表2-1-1,GH 3:2 (3),WBRVL,,37.86,5.28,8,*,효능,2386
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,正常,WBC,,4.70,0.43,8,,효능,2843
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,正常,RBC,,8.33,0.50,8,,효능,2868
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,正常,HGB,g/L,130.71,3.73,8,,효능,2869
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,正常,SI,,4.11,0.52,8,,효능,2870
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,正常,TI,,4.31,0.39,8,,효능,2871
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,正常,PC,,502.60,52.59,8,,효능,2872
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,正常,HCT,%,44.46,0.98,8,,효능,2999
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,正常,LC,,3.94,0.53,8,,효능,3027
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,模型,WBC,,3.89,0.23,8,ΔΔ,효능,2844
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,模型,RBC,,7.33,0.30,8,ΔΔ,효능,2873
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,模型,HGB,g/L,120.00,2.76,8,ΔΔ,효능,2874
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,模型,SI,,5.45,0.45,8,ΔΔ,효능,2875
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,模型,TI,,2.18,0.10,8,ΔΔ,효능,2876
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,模型,PC,,414.17,20.45,8,Δ,효능,2877
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,模型,HCT,%,40.96,1.95,8,ΔΔ,효능,3000
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,模型,LC,,3.02,0.46,8,ΔΔ,효능,3028
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG0.5,WBC,,4.15,0.06,8,*,효능,2845
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG0.5,RBC,,7.45,0.21,8,,효능,2878
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG0.5,HGB,g/L,123.33,1.97,8,*,효능,2879
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG0.5,SI,,4.63,0.44,8,**,효능,2880
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG0.5,TI,,2.45,0.15,8,**,효능,2881
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG0.5,PC,,461.43,41.87,8,*,효능,2882
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG0.5,HCT,%,42.10,1.29,8,,효능,3001
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG0.5,LC,,3.53,0.17,8,*,효능,3029
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG1,WBC,,4.16,0.18,8,*,효능,2846
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG1,RBC,,7.55,0.41,8,,효능,2883
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG1,HGB,g/L,124.60,5.94,8,,효능,2884
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG1,SI,,4.89,0.20,8,*,효능,2885
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG1,TI,,2.62,0.49,8,*,효능,2886
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG1,PC,,447.33,27.62,8,*,효능,2887
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG1,HCT,%,42.47,2.20,8,,효능,3002
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG1,LC,,3.52,0.26,8,*,효능,3030
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG2,WBC,,4.38,0.22,8,**,효능,2856
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG2,RBC,,7.66,0.25,8,*,효능,2888
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG2,HGB,g/L,125.00,1.87,8,**,효능,2889
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG2,SI,,4.30,0.27,8,**,효능,2890
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG2,TI,,2.92,0.40,8,**,효능,2891
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG2,PC,,432.50,30.14,8,,효능,2892
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG2,HCT,%,42.84,1.01,8,*,효능,3003
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG2,LC,,3.22,0.49,8,,효능,3031
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG4,RBC,,7.67,0.24,8,*,효능,2893
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG4,HGB,g/L,123.50,2.43,8,*,효능,2894
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG4,SI,,4.80,0.44,8,*,효능,2895
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG4,TI,,2.80,0.14,8,**,효능,2896
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG4,PC,,456.38,26.35,8,**,효능,2897
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG4,HCT,%,42.69,2.04,8,,효능,3004
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG4,LC,,3.21,0.62,8,,효능,3032
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG 6,RBC,,7.85,0.34,8,*,효능,2898
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG 6,HGB,g/L,125.29,3.82,8,*,효능,2899
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG 6,SI,,4.78,0.55,8,*,효능,2900
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG 6,TI,,2.39,0.19,8,,효능,2901
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG 6,PC,,486.20,44.95,8,*,효능,2902
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG 6,HCT,%,44.10,1.10,8,**,효능,3005
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,DG 6,LC,,3.41,0.36,8,,효능,3033
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH0.5,WBC,,4.24,0.30,8,*,효능,2852
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH0.5,RBC,,7.69,0.26,8,*,효능,2903
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH0.5,HGB,g/L,122.67,3.50,8,,효능,2904
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH0.5,SI,,4.61,0.69,8,*,효능,2905
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH0.5,TI,,2.66,0.28,8,**,효능,2906
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH0.5,PC,,448.57,51.66,8,,효능,2907
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH0.5,HCT,%,43.19,1.83,8,*,효능,3006
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH0.5,LC,,3.59,0.40,8,*,효능,3034
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH1,RBC,,7.50,0.34,8,,효능,2908
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH1,HGB,g/L,121.67,4.63,8,,효능,2909
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH1,SI,,4.85,0.47,8,*,효능,2910
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH1,TI,,2.41,0.15,8,*,효능,2911
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH1,PC,,441.57,74.50,8,,효능,2912
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH1,HCT,%,42.93,1.13,8,*,효능,3007
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH1,LC,,3.68,0.21,8,*,효능,3035
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH2,RBC,,7.69,0.31,8,*,효능,2913
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH2,HGB,g/L,120.20,4.92,8,,효능,2914
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH2,SI,,5.15,0.50,8,,효능,2915
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH2,TI,,2.37,0.16,8,*,효능,2916
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH2,PC,,482.43,32.40,8,**,효능,2917
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH2,HCT,%,41.70,1.95,8,,효능,3008
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH2,LC,,3.93,0.51,8,*,효능,3036
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH4,RBC,,7.68,0.21,8,*,효능,2918
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH4,HGB,g/L,122.14,3.53,8,,효능,2919
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH4,SI,,4.93,0.17,8,*,효능,2920
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH4,TI,,2.67,0.43,8,*,효능,2921
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH4,PC,,472.50,4.04,8,**,효능,2922
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH4,HCT,%,43.60,1.21,8,*,효능,3009
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH4,LC,,3.33,0.50,8,,효능,3037
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH6,WBC,,4.18,0.18,8,*,효능,2848
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH6,RBC,,7.43,0.13,8,,효능,2923
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH6,HGB,g/L,123.40,1.67,8,*,효능,2924
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH6,SI,,5.26,0.79,8,,효능,2925
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH6,TI,,2.34,0.09,8,*,효능,2926
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH6,PC,,464.75,13.65,8,**,효능,2927
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH6,HCT,%,41.58,2.01,8,,효능,3010
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,HH6,LC,,3.24,0.33,8,,효능,3038
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:4 (6),WBC,,4.56,0.12,8,**,효능,2849
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:4 (6),RBC,,7.46,0.32,8,,효능,2928
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:4 (6),HGB,g/L,124.83,4.36,8,*,효능,2929
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:4 (6),SI,,4.50,0.76,8,*,효능,2930
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:4 (6),TI,,2.54,0.26,8,*,효능,2931
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:4 (6),PC,,485.00,46.43,8,*,효능,2932
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:4 (6),HCT,%,42.34,0.58,8,,효능,3011
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:4 (6),LC,,3.31,0.61,8,,효능,3039
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:4 (2),WBC,,4.12,0.30,8,,효능,2850
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:4 (2),RBC,,7.65,0.22,8,*,효능,2933
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:4 (2),HGB,g/L,121.60,4.10,8,,효능,2934
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:4 (2),SI,,4.59,0.67,8,*,효능,2935
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:4 (2),TI,,2.53,0.37,8,,효능,2936
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:4 (2),PC,,418.75,55.05,8,,효능,2937
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:4 (2),HCT,%,43.00,1.08,8,*,효능,3012
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:4 (2),LC,,3.35,0.46,8,,효능,3040
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:2 (5),WBC,,4.29,0.29,8,*,효능,2851
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:2 (5),RBC,,7.67,0.24,8,*,효능,2938
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:2 (5),HGB,g/L,122.17,1.72,8,,효능,2939
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:2 (5),SI,,5.16,0.80,8,,효능,2940
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:2 (5),TI,,2.48,0.27,8,*,효능,2941
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:2 (5),PC,,447.57,31.90,8,*,효능,2942
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:2 (5),HCT,%,43.46,1.61,8,*,효능,3013
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:2 (5),LC,,3.51,0.11,8,*,효능,3041
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:2 (2),RBC,,7.68,0.25,8,*,효능,2943
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:2 (2),HGB,g/L,123.29,1.98,8,*,효능,2944
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:2 (2),SI,,4.94,0.13,8,*,효능,2945
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:2 (2),TI,,2.52,0.27,8,*,효능,2946
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:2 (2),PC,,419.20,24.83,8,,효능,2947
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:2 (2),HCT,%,41.75,0.94,8,,효능,3014
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:2 (2),LC,,3.54,0.22,8,*,효능,3042
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:3 (5),WBC,,3.96,0.50,8,,효능,2853
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:3 (5),RBC,,7.37,0.10,8,,효능,2948
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:3 (5),HGB,g/L,125.50,1.87,8,**,효능,2949
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:3 (5),SI,,4.44,0.59,8,**,효능,2950
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:3 (5),TI,,2.50,0.14,8,**,효능,2951
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:3 (5),PC,,421.17,50.17,8,,효능,2952
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:3 (5),HCT,%,42.18,1.11,8,,효능,3015
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:3 (5),LC,,3.58,0.25,8,*,효능,3043
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:3 (2),WBC,,4.33,0.22,8,*,효능,2854
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:3 (2),RBC,,7.42,0.37,8,,효능,2953
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:3 (2),HGB,g/L,125.60,2.41,8,**,효능,2954
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:3 (2),SI,,4.34,0.70,8,**,효능,2955
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:3 (2),TI,,2.60,0.30,8,*,효능,2956
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:3 (2),PC,,483.00,58.83,8,*,효능,2957
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:3 (2),HCT,%,41.25,1.11,8,,효능,3016
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:3 (2),LC,,3.55,0.28,8,*,효능,3044
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:1 (4),WBC,,4.46,0.28,8,**,효능,2855
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:1 (4),RBC,,7.43,0.42,8,,효능,2958
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:1 (4),HGB,g/L,122.20,2.28,8,,효능,2959
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:1 (4),SI,,4.56,0.86,8,*,효능,2960
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:1 (4),TI,,2.57,0.29,8,*,효능,2961
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:1 (4),PC,,415.50,25.61,8,,효능,2962
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:1 (4),HCT,%,42.92,1.09,8,*,효능,3017
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:1 (4),LC,,3.51,0.21,8,*,효능,3045
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:1 (2),RBC,,7.65,0.22,8,*,효능,2963
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:1 (2),HGB,g/L,122.20,2.77,8,,효능,2964
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:1 (2),SI,,4.60,0.83,8,*,효능,2965
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:1 (2),TI,,2.68,0.34,8,*,효능,2966
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:1 (2),PC,,429.25,33.01,8,,효능,2967
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:1 (2),HCT,%,42.82,0.56,8,*,효능,3018
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 1:1 (2),LC,,3.32,0.48,8,,효능,3046
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 3:2 (5),WBC,,4.34,0.17,8,**,효능,2857
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 3:2 (5),RBC,,7.64,0.22,8,*,효능,2968
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 3:2 (5),HGB,g/L,119.83,2.48,8,,효능,2969
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 3:2 (5),SI,,4.36,0.62,8,*,효능,2970
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 3:2 (5),TI,,2.46,0.20,8,*,효능,2971
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 3:2 (5),PC,,480.71,56.49,8,*,효능,2972
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 3:2 (5),HCT,%,42.27,1.07,8,,효능,3019
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 3:2 (5),LC,,3.33,0.17,8,,효능,3047
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 3:2 (2),WBC,,3.94,0.35,8,,효능,2858
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 3:2 (2),RBC,,7.46,0.30,8,,효능,2973
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 3:2 (2),HGB,g/L,123.14,1.77,8,*,효능,2974
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 3:2 (2),SI,,4.65,0.64,8,*,효능,2975
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 3:2 (2),TI,,2.63,0.48,8,*,효능,2976
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 3:2 (2),PC,,433.00,49.68,8,,효능,2977
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 3:2 (2),HCT,%,42.34,1.02,8,,효능,3020
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 3:2 (2),LC,,3.53,0.20,8,*,효능,3048
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:1 (5),WBC,,4.16,0.57,8,,효능,2859
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:1 (5),RBC,,7.40,0.11,8,,효능,2978
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:1 (5),HGB,g/L,123.33,2.07,8,*,효능,2979
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:1 (5),SI,,4.31,0.83,8,*,효능,2980
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:1 (5),TI,,2.45,0.24,8,*,효능,2981
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:1 (5),PC,,421.33,38.01,8,,효능,2982
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:1 (5),LC,,3.54,0.30,8,*,효능,3049
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:1 (2),WBC,,4.51,0.36,8,*,효능,2860
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:1 (2),RBC,,7.52,0.68,8,,효능,2983
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:1 (2),HGB,g/L,123.50,2.66,8,*,효능,2984
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:1 (2),SI,,4.64,0.70,8,*,효능,2985
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:1 (2),TI,,2.51,0.31,8,*,효능,2986
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:1 (2),PC,,483.60,75.51,8,,효능,2987
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:1 (2),HCT,%,42.13,1.96,8,,효능,3022
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 2:1 (2),LC,,3.38,0.35,8,,효능,3050
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 4:1 (4),WBC,,4.23,0.29,8,*,효능,2861
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 4:1 (4),RBC,,7.67,0.16,8,*,효능,2988
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 4:1 (4),HGB,g/L,121.80,6.42,8,,효능,2989
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 4:1 (4),SI,,4.66,0.54,8,*,효능,2990
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 4:1 (4),TI,,2.45,0.15,8,*,효능,2991
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 4:1 (4),PC,,438.00,48.20,8,,효능,2992
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 4:1 (4),HCT,%,42.78,0.93,8,,효능,3023
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 4:1 (4),LC,,3.33,0.39,8,,효능,3051
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 4:1 (2),WBC,,3.99,0.91,8,,효능,2862
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 4:1 (2),RBC,,7.66,0.25,8,*,효능,2993
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 4:1 (2),HGB,g/L,120.33,3.27,8,,효능,2994
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 4:1 (2),SI,,5.23,0.44,8,,효능,2995
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 4:1 (2),TI,,2.53,0.26,8,*,효능,2996
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 4:1 (2),PC,,440.20,14.31,8,*,효능,2997
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 4:1 (2),HCT,%,41.55,0.93,8,,효능,3024
+cnki:Jin2017_DangguiHonghua_thesis,表2-2-1,GH 4:1 (2),LC,,3.29,0.28,8,,효능,3052
+cnki:Jin2017_DangguiHonghua_thesis,表4-1-1,Control,WBV 200 s-1,mPa·s,3.50,0.15,6,,효능,6087
+cnki:Jin2017_DangguiHonghua_thesis,表4-1-1,Control,WBV 30 s-1,mPa·s,4.69,0.22,6,,효능,6088
+cnki:Jin2017_DangguiHonghua_thesis,表4-1-1,Control,WBV 1 s-1,mPa·s,18.06,0.76,6,,효능,6090
+cnki:Jin2017_DangguiHonghua_thesis,表4-1-1,Control,PV (200 s-1),mPa·s,1.82,0.04,6,,효능,6091
+cnki:Jin2017_DangguiHonghua_thesis,表4-1-1,Control,EAI,,4.98,0.31,6,,효능,6092
+cnki:Jin2017_DangguiHonghua_thesis,表4-1-1,Model,WBV 30 s-1,mPa·s,5.57,0.28,6,ΔΔ,효능,6095
+cnki:Jin2017_DangguiHonghua_thesis,表4-1-1,Model,WBV 5 s-1,mPa·s,9.42,0.18,6,ΔΔ,효능,6096
+cnki:Jin2017_DangguiHonghua_thesis,表4-1-1,Model,WBV 1 s-1,mPa·s,21.59,0.58,6,ΔΔ,효능,6097
+cnki:Jin2017_DangguiHonghua_thesis,表4-1-1,DG,WBV 200 s-1,mPa·s,3.95,0.23,6,,효능,6101
+cnki:Jin2017_DangguiHonghua_thesis,表4-1-1,DG,WBV 5 s-1,mPa·s,8.76,0.39,6,*,효능,6103
+cnki:Jin2017_DangguiHonghua_thesis,表4-1-1,DG,WBV 1 s-1,mPa·s,20.42,0.64,6,*,효능,6104
+cnki:Jin2017_DangguiHonghua_thesis,表4-1-1,DG,PV (200 s-1),mPa·s,1.88,0.04,6,**,효능,6105
+cnki:Jin2017_DangguiHonghua_thesis,表4-1-1,DG,EAI,,5.32,0.27,6,,효능,6106
+cnki:Jin2017_DangguiHonghua_thesis,表4-1-1,HH,WBV 200 s-1,mPa·s,3.59,0.37,6,*,효능,6108
+cnki:Jin2017_DangguiHonghua_thesis,表4-1-1,HH,WBV 5 s-1,mPa·s,8.85,0.12,6,**,효능,6110
+cnki:Jin2017_DangguiHonghua_thesis,表4-1-1,HH,WBV 1 s-1,mPa·s,19.63,0.83,6,*,효능,6111
+cnki:Jin2017_DangguiHonghua_thesis,表4-1-1,HH,PV (200 s-1),mPa·s,1.91,0.10,6,*,효능,6112
+cnki:Jin2017_DangguiHonghua_thesis,表4-1-1,HH,EAI,,5.07,0.35,6,*,효능,6113
+cnki:Jin2017_DangguiHonghua_thesis,表4-1-1,GH,WBV 5 s-1,mPa·s,8.85,0.49,6,**,효능,6117
+cnki:Jin2017_DangguiHonghua_thesis,表4-1-1,GH,WBV 1 s-1,mPa·s,20.12,1.93,6,,효능,6118
+cnki:Jin2017_DangguiHonghua_thesis,表4-1-1,GH,PV (200 s-1),mPa·s,1.86,0.08,6,**,효능,6119
+cnki:Jin2017_DangguiHonghua_thesis,表4-1-1,GH,EAI,,5.03,0.33,6,*,효능,6120
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-4,Control,WBV 200 s-1,mPa·s,3.22,0.16,,,효능,5023
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-4,Control,WBV 30 s-1,mPa·s,3.78,0.36,,,효능,5024
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-4,Control,WBV 5 s-1,mPa·s,5.30,1.01,,,효능,5025
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-4,Control,WBV 1 s-1,mPa·s,9.35,3.02,,,효능,5031
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-4,Control,PV (200 s-1),mPa·s,1.33,0.06,,,효능,5034
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-4,Control,ESR,mm·h-1,1.00,0.00,,,효능,5036
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-4,Control,HCT,L·L-1,0.33,0.03,,,효능,5037
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-4,Model,WBV 200 s-1,mPa·s,4.36,0.35,,ΔΔ,효능,5027
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-4,Model,WBV 30 s-1,mPa·s,5.27,0.50,,ΔΔ,효능,5028
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-4,Model,WBV 5 s-1,mPa·s,7.53,1.51,,Δ,효능,5029
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-4,Model,WBV 1 s-1,mPa·s,14.44,3.74,,,효능,5032
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-4,Model,PV (200 s-1),mPa·s,1.90,0.27,,ΔΔ,효능,5035
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-4,Model,ESR,mm·h-1,5.13,1.93,,ΔΔ,효능,5038
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分1 Cmax,ng/mL,24.937,8.883,6,,PK,5153
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分1 Tmax,h,1.833,0.408,6,,PK,5170
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分1 T1/2z,h,2.591,0.3,6,,PK,5171
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分1 MRT0-t,h,3.653,0.272,6,,PK,5172
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分1 AUC0-t,ng/mL*h,116.415,31.299,6,,PK,5213
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分1 AUC0-∞,ng/mL*h,126.972,31.524,6,,PK,5228
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分1 Cmax,ng/mL,43.62,19.132,6,,PK,5154
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分1 Tmax,h,1.167,0.408,6,*,PK,5173
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分1 T1/2z,h,4.075,0.855,6,**,PK,5174
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分1 MRT0-t,h,3.846,0.27,6,,PK,5175
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分1 AUC0-t,ng/mL*h,187.687,45.794,6,*,PK,5214
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分1 AUC0-∞,ng/mL*h,234.492,69.678,6,**,PK,5229
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分2 Cmax,ng/mL,20.165,5.345,6,,PK,5155
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分2 Tmax,h,0.75,0.000,6,,PK,5176
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分2 T1/2z,h,2.7,1.161,6,,PK,5177
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分2 MRT0-t,h,2.212,0.206,6,,PK,5178
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分2 AUC0-t,ng/mL*h,41.309,3.209,6,,PK,5215
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分2 AUC0-∞,ng/mL*h,53.374,10.783,6,,PK,5230
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分2 Cmax,ng/mL,63.905,16.832,6,**,PK,5156
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分2 Tmax,h,0.75,0.000,6,,PK,5179
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分2 T1/2z,h,2.721,0.703,6,,PK,5180
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分2 MRT0-t,h,2.89,0.267,6,**,PK,5181
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分2 AUC0-t,ng/mL*h,165.157,77.583,6,**,PK,5216
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分2 AUC0-∞,ng/mL*h,177.222,76.372,6,**,PK,5231
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分3 Cmax,ng/mL,749.709,28.526,6,,PK,5157
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分3 Tmax,h,0.167,0.000,6,,PK,5182
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分3 T1/2z,h,1.038,0.374,6,,PK,5183
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分3 MRT0-t,h,0.759,0.109,6,,PK,5184
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分3 AUC0-t,ng/mL*h,430.468,33.622,6,,PK,5217
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分3 AUC0-∞,ng/mL*h,434.338,35.425,6,,PK,5232
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分3 Cmax,ng/mL,811.579,34.445,6,**,PK,5158
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分3 Tmax,h,0.167,0.000,6,,PK,5185
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分3 T1/2z,h,1.104,0.447,6,,PK,5186
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分3 MRT0-t,h,1.079,0.135,6,**,PK,5187
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分3 AUC0-t,ng/mL*h,706.649,45.829,6,**,PK,5218
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分3 AUC0-∞,ng/mL*h,720.461,53.934,6,**,PK,5233
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分4 Cmax,ng/mL,17.277,2.931,6,,PK,5159
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分4 Tmax,h,0.75,0.000,6,,PK,5188
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分4 T1/2z,h,0.995,0.527,6,,PK,5189
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分4 MRT0-t,h,1.727,0.214,6,,PK,5190
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分4 AUC0-t,ng/mL*h,31.132,7.886,6,,PK,5219
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分4 AUC0-∞,ng/mL*h,32.162,7.77,6,,PK,5234
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分4 Cmax,ng/mL,19.686,3.955,6,,PK,5160
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分4 Tmax,h,0.75,0.000,6,,PK,5191
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分4 T1/2z,h,2.253,0.254,6,**,PK,5192
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分4 MRT0-t,h,2.197,0.104,6,**,PK,5193
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分4 AUC0-t,ng/mL*h,41.06,5.99,6,*,PK,5220
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分4 AUC0-∞,ng/mL*h,49.353,5.514,6,**,PK,5235
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分5 Cmax,ng/mL,340.535,34.027,6,,PK,5161
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分5 Tmax,h,0.167,0.000,6,,PK,5194
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分5 T1/2z,h,2.379,1.096,6,,PK,5195
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分5 MRT0-t,h,1.431,0.191,6,,PK,5196
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分5 AUC0-t,ng/mL*h,272.75,65.418,6,,PK,5221
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分5 AUC0-∞,ng/mL*h,311.633,77.29,6,,PK,5236
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分5 Cmax,ng/mL,392.586,38.43,6,*,PK,5162
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分5 Tmax,h,0.167,0.000,6,,PK,5197
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分5 T1/2z,h,1.85,0.275,6,,PK,5198
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分5 MRT0-t,h,1.417,0.236,6,,PK,5199
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分5 AUC0-t,ng/mL*h,297.676,27.747,6,,PK,5222
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分5 AUC0-∞,ng/mL*h,319.448,31.097,6,,PK,5237
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分6 Cmax,ng/mL,21.227,10.74,6,,PK,5163
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分6 Tmax,h,0.167,0.000,6,,PK,5200
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分6 T1/2z,h,7.604,1.731,6,,PK,5201
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分6 MRT0-t,h,2.547,0.079,6,,PK,5202
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分6 AUC0-t,ng/mL*h,48.091,8.745,6,,PK,5223
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分6 AUC0-∞,ng/mL*h,108.678,24.651,6,,PK,5238
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分6 Cmax,ng/mL,25.127,9.177,6,,PK,5164
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分6 Tmax,h,0.167,0.000,6,,PK,5203
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分6 T1/2z,h,5.338,1.724,6,*,PK,5204
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分6 MRT0-t,h,2.47,0.166,6,,PK,5205
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分6 AUC0-t,ng/mL*h,62.826,11.975,6,*,PK,5224
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分6 AUC0-∞,ng/mL*h,112.425,27.906,6,,PK,5239
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分7 Cmax,ng/mL,136.395,25.05,6,,PK,5165
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分7 Tmax,h,0.083,0.000,6,,PK,5206
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分7 T1/2z,h,6.325,1.453,6,,PK,5207
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分7 MRT0-t,h,5.693,0.758,6,,PK,5208
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分7 AUC0-t,ng/mL*h,432.488,71.117,6,,PK,5225
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,N,成分7 AUC0-∞,ng/mL*h,463.314,79.027,6,,PK,5240
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分7 Cmax,ng/mL,162.474,23.267,6,,PK,5166
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分7 Tmax,h,0.083,0.000,6,,PK,5209
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分7 T1/2z,h,5.772,1.862,6,,PK,5210
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分7 MRT0-t,h,5.57,0.262,6,,PK,5211
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分7 AUC0-t,ng/mL*h,461.85,72.942,6,,PK,5226
+cnki:Jin2017_DangguiHonghua_thesis,表3-2-5,M,成分7 AUC0-∞,ng/mL*h,489.422,92.129,6,,PK,5241

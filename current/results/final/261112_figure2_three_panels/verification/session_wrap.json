@@ -1,0 +1,17 @@
+{
+  "session": "261112m",
+  "note": "obsidian/03_Experiments/EXP 261112m Figure 2 패널 3개와 원고의 기호 정리.md",
+  "shared_memory_lines": 25,
+  "shared_memory_characters": 1305,
+  "new_human_correction": false,
+  "global_terms_hook": "Warnings in pre-existing files and external review records; unchanged by this session",
+  "exp_terms_hook": "0 candidates",
+  "memory_hook": "no warning",
+  "integration_pending": "CNKI Figure 6 and bibliography Markdown changes from 1f7e02c3 are not in current Word/PDF",
+  "commit_scope": "Own code, figure, manuscript Markdown, note; only own additions in shared status/dashboard/manifest. Word and SM2 have prior uncommitted changes and remain unstaged.",
+  "correction_checker": {
+    "certain": 0,
+    "suspected": 0
+  },
+  "diff_check": "Authored text checked; generated CSV CRLF and Matplotlib SVG path whitespace retained."
+}

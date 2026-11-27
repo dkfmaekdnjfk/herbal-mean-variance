@@ -1,0 +1,121 @@
+key,table,group,endpoint,unit,mean,disp,n,sig,layer,src_line
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,S,体重 Befor,g,241.00,11.20,9,,효능,1365
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,A0B0,体重 Befor,g,237.43,7.87,7,,효능,1366
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,EM,体重 Befor,g,230.57,9.83,7,,효능,1367
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,A1B1,体重 Befor,g,231.57,15.86,7,,효능,1368
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,A0B1,体重 Befor,g,229.43,9.86,7,,효능,1369
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,A1B0,体重 Befor,g,231.57,7.30,7,,효능,1370
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,S,体重 After 0W,g,344.89,11.02,9,,효능,1358
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,A0B0,体重 After 0W,g,241.29,23.11,7,**,효능,1359
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,EM,体重 After 0W,g,245.29,26.88,7,,효능,1360
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,A1B1,体重 After 0W,g,242.86,38.46,7,,효능,1361
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,A0B1,体重 After 0W,g,255.29,18.47,7,,효능,1362
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,A1B0,体重 After 0W,g,241.57,18.65,7,,효능,1363
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,S,体重 After 4W,g,433.33,20.04,9,,효능,1373
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,A0B0,体重 After 4W,g,222.57,18.69,7,**,효능,1374
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,EM,体重 After 4W,g,262.71,27.24,7,ΔΔ,효능,1375
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,A1B1,体重 After 4W,g,255.71,39.63,7,,효능,1376
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,A0B1,体重 After 4W,g,238.43,26.51,7,,효능,1379
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,A1B0,体重 After 4W,g,228.86,23.12,7,,효능,1380
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,S,体重 After 8W,g,490.33,27.06,9,,효능,1382
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,A0B0,体重 After 8W,g,206.71,15.65,7,**,효능,1383
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,EM,体重 After 8W,g,294.14,20.29,7,ΔΔ,효능,1384
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,A1B1,体重 After 8W,g,287.57,29.66,7,ΔΔ,효능,1385
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,A0B1,体重 After 8W,g,242.14,32.87,7,Δ,효능,1386
+cnki:Nie2022_JinquegenShenxiao_thesis,表2,A1B0,体重 After 8W,g,207.86,22,7,,효능,1387
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,S,FBG Befor,mmol/L,5.54,0.46,9,,효능,1413
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,A0B0,FBG Befor,mmol/L,5.60,0.39,7,,효능,1415
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,EM,FBG Befor,mmol/L,5.49,0.47,7,,효능,1417
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,A1B1,FBG Befor,mmol/L,5.31,0.51,7,,효능,1419
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,A0B1,FBG Befor,mmol/L,5.30,0.67,7,,효능,1421
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,A1B0,FBG Befor,mmol/L,5.50,0.61,7,,효능,1423
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,S,FBG After 0W,mmol/L,5.84,0.56,9,,효능,1414
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,A0B0,FBG After 0W,mmol/L,28.74,1.61,7,**,효능,1416
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,EM,FBG After 0W,mmol/L,29.67,2.62,7,,효능,1418
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,A1B1,FBG After 0W,mmol/L,29.87,2.72,7,,효능,1420
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,A0B1,FBG After 0W,mmol/L,30.34,1.69,7,,효능,1422
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,A1B0,FBG After 0W,mmol/L,29.53,0.92,7,,효능,1424
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,S,FBG After 4W,mmol/L,5.81,0.56,9,,효능,1427
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,A0B0,FBG After 4W,mmol/L,29.47,2.04,7,**,효능,1428
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,EM,FBG After 4W,mmol/L,23.39,2.81,7,ΔΔ,효능,1429
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,A1B1,FBG After 4W,mmol/L,29.71,1.86,7,,효능,1430
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,A0B1,FBG After 4W,mmol/L,28.90,1.48,7,,효능,1431
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,A1B0,FBG After 4W,mmol/L,29.44,1.54,7,,효능,1432
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,S,FBG After 8W,mmol/L,5.82,0.67,9,,효능,1434
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,A0B0,FBG After 8W,mmol/L,30.29,1.91,7,**,효능,1435
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,EM,FBG After 8W,mmol/L,21.29,1.76,7,ΔΔ,효능,1436
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,A0B1,FBG After 8W,mmol/L,29.41,1.99,7,,효능,1438
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,A1B0,FBG After 8W,mmol/L,29.33,1.05,7,,효능,1439
+cnki:Nie2022_JinquegenShenxiao_thesis,表4,S,U-mAlb 0W,ug/ml,2.35,0.62,9,,효능,1460
+cnki:Nie2022_JinquegenShenxiao_thesis,表4,A0B0,U-mAlb 0W,ug/ml,24.54,1.08,7,**,효능,1463
+cnki:Nie2022_JinquegenShenxiao_thesis,表4,EM,U-mAlb 0W,ug/ml,23.12,1.29,7,,효능,1466
+cnki:Nie2022_JinquegenShenxiao_thesis,表4,A1B1,U-mAlb 0W,ug/ml,23.23,1.48,7,,효능,1469
+cnki:Nie2022_JinquegenShenxiao_thesis,表4,A0B1,U-mAlb 0W,ug/ml,23.05,1.74,7,,효능,1472
+cnki:Nie2022_JinquegenShenxiao_thesis,表4,A1B0,U-mAlb 0W,ug/ml,23.14,1.41,7,,효능,1475
+cnki:Nie2022_JinquegenShenxiao_thesis,表4,S,U-mAlb After 4W,ug/ml,2.83,0.52,9,,효능,1461
+cnki:Nie2022_JinquegenShenxiao_thesis,表4,A0B0,U-mAlb After 4W,ug/ml,32.14,3.68,7,**,효능,1464
+cnki:Nie2022_JinquegenShenxiao_thesis,表4,EM,U-mAlb After 4W,ug/ml,23.51,2.73,7,ΔΔ,효능,1467
+cnki:Nie2022_JinquegenShenxiao_thesis,表4,A1B1,U-mAlb After 4W,ug/ml,25.12,2.07,7,ΔΔ,효능,1470
+cnki:Nie2022_JinquegenShenxiao_thesis,表4,A0B1,U-mAlb After 4W,ug/ml,26.18,2.24,7,ΔΔ,효능,1473
+cnki:Nie2022_JinquegenShenxiao_thesis,表4,A1B0,U-mAlb After 4W,ug/ml,30.49,2.56,7,#,효능,1476
+cnki:Nie2022_JinquegenShenxiao_thesis,表4,S,U-mAlb After 8W,ug/ml,4.05,0.48,9,,효능,1462
+cnki:Nie2022_JinquegenShenxiao_thesis,表4,A0B0,U-mAlb After 8W,ug/ml,42.81,3.02,7,**,효능,1465
+cnki:Nie2022_JinquegenShenxiao_thesis,表4,EM,U-mAlb After 8W,ug/ml,13.6,1.12,7,ΔΔ,효능,1468
+cnki:Nie2022_JinquegenShenxiao_thesis,表4,A1B1,U-mAlb After 8W,ug/ml,16.08,3.86,7,ΔΔ#,효능,1471
+cnki:Nie2022_JinquegenShenxiao_thesis,表4,A0B1,U-mAlb After 8W,ug/ml,22.49,2.41,7,ΔΔ,효능,1474
+cnki:Nie2022_JinquegenShenxiao_thesis,表4,A1B0,U-mAlb After 8W,ug/ml,35.19,6.68,7,Δ##,효능,1477
+cnki:Nie2022_JinquegenShenxiao_thesis,表5,S,BUN,mmol/L,4.87,0.60,9,,효능,1503
+cnki:Nie2022_JinquegenShenxiao_thesis,表5,A0B0,BUN,mmol/L,23.43,6.23,7,**,효능,1505
+cnki:Nie2022_JinquegenShenxiao_thesis,表5,EM,BUN,mmol/L,11.86,3.74,7,ΔΔ,효능,1507
+cnki:Nie2022_JinquegenShenxiao_thesis,表5,A1B1,BUN,mmol/L,14.24,4.72,7,ΔΔ,효능,1509
+cnki:Nie2022_JinquegenShenxiao_thesis,表5,A0B1,BUN,mmol/L,18.19,3.58,7,Δ,효능,1511
+cnki:Nie2022_JinquegenShenxiao_thesis,表5,A1B0,BUN,mmol/L,20.81,3.28,7,,효능,1513
+cnki:Nie2022_JinquegenShenxiao_thesis,表5,S,Scr,umol/L,23.05,1.81,9,,효능,1504
+cnki:Nie2022_JinquegenShenxiao_thesis,表5,A0B0,Scr,umol/L,38.58,2.41,7,**,효능,1506
+cnki:Nie2022_JinquegenShenxiao_thesis,表5,EM,Scr,umol/L,28.52,2.41,7,ΔΔ,효능,1508
+cnki:Nie2022_JinquegenShenxiao_thesis,表5,A1B1,Scr,umol/L,30.93,3.2,7,ΔΔ,효능,1510
+cnki:Nie2022_JinquegenShenxiao_thesis,表5,A0B1,Scr,umol/L,33.06,3.65,7,ΔΔ,효능,1512
+cnki:Nie2022_JinquegenShenxiao_thesis,表5,A1B0,Scr,umol/L,38.47,2.93,7,##,효능,1514
+cnki:Nie2022_JinquegenShenxiao_thesis,表7,S,CD68,,0.072,0.014,10,,효능,1547
+cnki:Nie2022_JinquegenShenxiao_thesis,表7,A0B0,CD68,,0.157,0.029,10,**,효능,1548
+cnki:Nie2022_JinquegenShenxiao_thesis,表7,EM,CD68,,0.090,0.019,10,ΔΔ,효능,1549
+cnki:Nie2022_JinquegenShenxiao_thesis,表7,A1B1,CD68,,0.091,0.012,10,ΔΔ##,효능,1550
+cnki:Nie2022_JinquegenShenxiao_thesis,表7,A0B1,CD68,,0.111,0.015,10,ΔΔ,효능,1551
+cnki:Nie2022_JinquegenShenxiao_thesis,表7,A1B0,CD68,,0.125,0.013,10,ΔΔ,효능,1552
+cnki:Nie2022_JinquegenShenxiao_thesis,表7,S,iNOS,,0.092,0.014,10,,효능,1553
+cnki:Nie2022_JinquegenShenxiao_thesis,表7,A0B0,iNOS,,0.207,0.029,10,**,효능,1554
+cnki:Nie2022_JinquegenShenxiao_thesis,表7,EM,iNOS,,0.117,0.012,10,ΔΔ,효능,1555
+cnki:Nie2022_JinquegenShenxiao_thesis,表7,A1B1,iNOS,,0.125,0.011,10,ΔΔ##,효능,1556
+cnki:Nie2022_JinquegenShenxiao_thesis,表7,A0B1,iNOS,,0.164,0.014,10,ΔΔ,효능,1558
+cnki:Nie2022_JinquegenShenxiao_thesis,表7,A1B0,iNOS,,0.175,0.017,10,ΔΔ,효능,1560
+cnki:Nie2022_JinquegenShenxiao_thesis,表9,S,p-p38MAPK/p38MAPK,,0.374,0.059,4,,효능,1596
+cnki:Nie2022_JinquegenShenxiao_thesis,表9,A0B0,p-p38MAPK/p38MAPK,,0.757,0.044,4,**,효능,1597
+cnki:Nie2022_JinquegenShenxiao_thesis,表9,EM,p-p38MAPK/p38MAPK,,0.576,0.038,4,ΔΔ,효능,1598
+cnki:Nie2022_JinquegenShenxiao_thesis,表9,A1B1,p-p38MAPK/p38MAPK,,0.499,0.020,4,ΔΔ##,효능,1599
+cnki:Nie2022_JinquegenShenxiao_thesis,表9,A0B1,p-p38MAPK/p38MAPK,,0.661,0.038,4,Δ,효능,1600
+cnki:Nie2022_JinquegenShenxiao_thesis,表9,A1B0,p-p38MAPK/p38MAPK,,0.706,0.081,4,,효능,1612
+cnki:Nie2022_JinquegenShenxiao_thesis,表9,S,OPN/β-actin,,0.321,0.031,4,,효능,1601
+cnki:Nie2022_JinquegenShenxiao_thesis,表9,A0B0,OPN/β-actin,,0.722,0.062,4,**,효능,1602
+cnki:Nie2022_JinquegenShenxiao_thesis,表9,EM,OPN/β-actin,,0.439,0.017,4,ΔΔ,효능,1603
+cnki:Nie2022_JinquegenShenxiao_thesis,表9,A1B1,OPN/β-actin,,0.483,0.033,4,ΔΔ##,효능,1607
+cnki:Nie2022_JinquegenShenxiao_thesis,表9,A0B1,OPN/β-actin,,0.612,0.032,4,ΔΔ,효능,1608
+cnki:Nie2022_JinquegenShenxiao_thesis,表9,A1B0,OPN/β-actin,,0.651,0.017,4,Δ,효능,1613
+cnki:Nie2022_JinquegenShenxiao_thesis,表9,S,TGF-β1/β-actin,,0.501,0.086,4,,효능,1604
+cnki:Nie2022_JinquegenShenxiao_thesis,表9,A0B0,TGF-β1/β-actin,,0.920,0.037,4,**,효능,1605
+cnki:Nie2022_JinquegenShenxiao_thesis,表9,EM,TGF-β1/β-actin,,0.574,0.057,4,ΔΔ,효능,1606
+cnki:Nie2022_JinquegenShenxiao_thesis,表9,A1B1,TGF-β1/β-actin,,0.613,0.062,4,ΔΔ#,효능,1609
+cnki:Nie2022_JinquegenShenxiao_thesis,表9,A0B1,TGF-β1/β-actin,,0.726,0.032,4,ΔΔ,효능,1610
+cnki:Nie2022_JinquegenShenxiao_thesis,表9,A1B0,TGF-β1/β-actin,,0.827,0.051,4,Δ#,효능,1614
+cnki:Nie2022_JinquegenShenxiao_thesis,表11,S,OPN mRNA 相对表达量,,1.00,0.00,8,,효능,1648
+cnki:Nie2022_JinquegenShenxiao_thesis,表11,A0B0,OPN mRNA 相对表达量,,2.25,0.21,8,**,효능,1651
+cnki:Nie2022_JinquegenShenxiao_thesis,表11,EM,OPN mRNA 相对表达量,,1.26,0.18,8,ΔΔ,효능,1654
+cnki:Nie2022_JinquegenShenxiao_thesis,表11,A1B1,OPN mRNA 相对表达量,,1.27,0.16,8,ΔΔ#,효능,1657
+cnki:Nie2022_JinquegenShenxiao_thesis,表11,A0B1,OPN mRNA 相对表达量,,1.48,0.14,8,ΔΔ,효능,1660
+cnki:Nie2022_JinquegenShenxiao_thesis,表11,A1B0,OPN mRNA 相对表达量,,1.58,0.19,8,ΔΔ,효능,1663
+cnki:Nie2022_JinquegenShenxiao_thesis,表11,S,TGF-β1 mRNA 相对表达量,,1.00,0.00,8,,효능,1648
+cnki:Nie2022_JinquegenShenxiao_thesis,表11,A0B0,TGF-β1 mRNA 相对表达量,,2.20,0.23,8,**,효능,1652
+cnki:Nie2022_JinquegenShenxiao_thesis,表11,EM,TGF-β1 mRNA 相对表达量,,1.20,0.17,8,ΔΔ,효능,1655
+cnki:Nie2022_JinquegenShenxiao_thesis,表11,A1B1,TGF-β1 mRNA 相对表达量,,1.45,0.27,8,ΔΔ##,효능,1658
+cnki:Nie2022_JinquegenShenxiao_thesis,表11,A0B1,TGF-β1 mRNA 相对表达量,,1.86,0.20,8,ΔΔ,효능,1661
+cnki:Nie2022_JinquegenShenxiao_thesis,表11,A1B0,TGF-β1 mRNA 相对表达量,,2.03,0.27,8,,효능,1664
+cnki:Nie2022_JinquegenShenxiao_thesis,表3,A1B1,FBG After 8W,mmol/L,28:53,1.50,7,,효능,1437

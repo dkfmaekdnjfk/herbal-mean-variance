@@ -1,0 +1,9 @@
+scenario,rule,changed_endpoints,total
+published_S1,directional,9,11
+published_S1,normal_closeness,9,11
+S7_mean_14.01_assumed,directional,9,11
+S7_mean_14.01_assumed,normal_closeness,9,11
+S7_mean_14.02_assumed,directional,9,11
+S7_mean_14.02_assumed,normal_closeness,9,11
+S7_mean_inverse_assumed,directional,9,11
+S7_mean_inverse_assumed,normal_closeness,9,11

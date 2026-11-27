@@ -1,0 +1,267 @@
+{
+  "palette": "_figstyle C_BLUE, C_VERM, C_GREEN (original Figure 6 blue/red, user-chosen); dataviz validate_palette.js --pairs all on #ffffff: lightness band FAIL (#25498A 0.415), CVD worst dE 9.0, normal/contrast/chroma PASS",
+  "fonts_pt": {
+    "letter": 12,
+    "body": 10,
+    "small": 9
+  },
+  "marker_pt": 4.3,
+  "size_mm": [
+    183,
+    247
+  ],
+  "sets": {
+    "taoren_dahuang_yan2017": {
+      "panel": "b",
+      "points": 60,
+      "quadrants": {
+        "up_right": 21,
+        "down_right": 31,
+        "line": 3,
+        "down_left": 4,
+        "up_left": 1
+      },
+      "contrasts": 6,
+      "lower_dose_open": 30,
+      "n_per_group": "n = 8",
+      "quadrants_by_herb": {
+        "Taoren": {
+          "up_right": 6,
+          "down_right": 13,
+          "line": 1
+        },
+        "Dahuang": {
+          "up_right": 15,
+          "down_right": 18,
+          "line": 2,
+          "down_left": 4,
+          "up_left": 1
+        }
+      },
+      "outcomes": 10,
+      "colours": {
+        "Taoren": "#25498A",
+        "Dahuang": "#CA402A"
+      },
+      "x_limits": [
+        -0.24200723327305734,
+        0.8810216998191684
+      ],
+      "y_limits": [
+        0.045,
+        39.11111111111112
+      ]
+    },
+    "zhizibaipi_lilei2014": {
+      "panel": "c",
+      "points": 81,
+      "quadrants": {
+        "up_right": 21,
+        "down_right": 28,
+        "down_left": 12,
+        "line": 13,
+        "up_left": 7
+      },
+      "contrasts": 9,
+      "lower_dose_open": 0,
+      "n_per_group": "n = 8",
+      "quadrants_by_herb": {
+        "Zhizi": {
+          "down_right": 14,
+          "up_right": 5,
+          "line": 6,
+          "down_left": 1,
+          "up_left": 1
+        },
+        "Huangbai": {
+          "up_right": 6,
+          "down_right": 8,
+          "down_left": 7,
+          "line": 4,
+          "up_left": 2
+        },
+        "Gancao": {
+          "up_right": 10,
+          "down_right": 6,
+          "up_left": 4,
+          "line": 3,
+          "down_left": 4
+        }
+      },
+      "outcomes": 9,
+      "colours": {
+        "Zhizi": "#25498A",
+        "Huangbai": "#CA402A",
+        "Gancao": "#009E73"
+      },
+      "x_limits": [
+        -0.9917973637854578,
+        1.2911049019012335
+      ],
+      "y_limits": [
+        0.045,
+        22
+      ]
+    },
+    "huangqi_gegen_liu2014_2017": {
+      "panel": "d",
+      "points": 40,
+      "quadrants": {
+        "up_left": 3,
+        "down_right": 14,
+        "down_left": 4,
+        "up_right": 17,
+        "line": 2
+      },
+      "contrasts": 2,
+      "lower_dose_open": 0,
+      "n_per_group": "n = 3–11",
+      "quadrants_by_herb": {
+        "Huangqi": {
+          "up_right": 11,
+          "down_right": 7,
+          "line": 1,
+          "down_left": 1
+        },
+        "Gegen": {
+          "up_left": 3,
+          "down_right": 7,
+          "down_left": 3,
+          "up_right": 6,
+          "line": 1
+        }
+      },
+      "outcomes": 20,
+      "colours": {
+        "Huangqi": "#25498A",
+        "Gegen": "#CA402A"
+      },
+      "x_limits": [
+        -0.4127409432672593,
+        0.9930553656869446
+      ],
+      "y_limits": [
+        0.023610601122126876,
+        38.19165449233018
+      ]
+    },
+    "jinquegen_shenxiao_nie2022": {
+      "panel": "e",
+      "points": 30,
+      "quadrants": {
+        "up_right": 14,
+        "up_left": 2,
+        "down_right": 13,
+        "line": 1
+      },
+      "contrasts": 2,
+      "lower_dose_open": 0,
+      "n_per_group": "n = 4–10",
+      "quadrants_by_herb": {
+        "Jinquegen": {
+          "up_right": 7,
+          "down_right": 7,
+          "up_left": 1
+        },
+        "other herbs": {
+          "up_right": 7,
+          "up_left": 1,
+          "down_right": 6,
+          "line": 1
+        }
+      },
+      "outcomes": 15,
+      "colours": {
+        "Jinquegen": "#25498A",
+        "other herbs": "#CA402A"
+      },
+      "x_limits": [
+        -0.08021139334656116,
+        0.5864463714634431
+      ],
+      "y_limits": [
+        0.043860659072193546,
+        22
+      ]
+    },
+    "danggui_honghua_jin2017_rat": {
+      "panel": "f",
+      "points": 36,
+      "quadrants": {
+        "up_right": 17,
+        "line": 1,
+        "up_left": 9,
+        "down_right": 7,
+        "down_left": 2
+      },
+      "contrasts": 4,
+      "lower_dose_open": 18,
+      "n_per_group": "n = 8",
+      "quadrants_by_herb": {
+        "Danggui": {
+          "up_right": 5,
+          "up_left": 6,
+          "down_right": 5,
+          "down_left": 2
+        },
+        "Honghua": {
+          "up_right": 12,
+          "line": 1,
+          "up_left": 3,
+          "down_right": 2
+        }
+      },
+      "outcomes": 9,
+      "colours": {
+        "Danggui": "#25498A",
+        "Honghua": "#CA402A"
+      },
+      "x_limits": [
+        -1.1606896551724144,
+        1.169310344827586
+      ],
+      "y_limits": [
+        0.0036705329613859945,
+        91.4171597633136
+      ]
+    },
+    "danggui_honghua_jin2017_mouse": {
+      "panel": "g",
+      "points": 16,
+      "quadrants": {
+        "down_right": 4,
+        "down_left": 6,
+        "up_right": 2,
+        "up_left": 4
+      },
+      "contrasts": 2,
+      "lower_dose_open": 8,
+      "n_per_group": "n = 8",
+      "quadrants_by_herb": {
+        "Honghua": {
+          "down_right": 4,
+          "down_left": 6,
+          "up_right": 2,
+          "up_left": 4
+        }
+      },
+      "outcomes": 8,
+      "colours": {
+        "Honghua": "#CA402A"
+      },
+      "x_limits": [
+        -0.3897817482754721,
+        0.6495352256021715
+      ],
+      "y_limits": [
+        0.045,
+        22
+      ]
+    }
+  },
+  "outputs": {
+    "fig6_main_v15.pdf": "da42ddeb34cbff961b47a039ab06e07f40c57a091a473a347e3fd4972851cf65",
+    "fig6_main_v15.svg": "1bb20e3273dd81ea7320a3dc20f2494721ea2700cfcf106ebb7468691fb23dd2",
+    "fig6_main_v15.png": "9e4db9042e447aad4b7ad401006ecf64cc0f80f36b4632d8207b61d5a14b8491"
+  }
+}

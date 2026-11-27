@@ -1,0 +1,43 @@
+key,table,group,endpoint,unit,mean,disp,n,sig,layer,src_line
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表6,正常组,InsR,ng/mL,55.08,2.18,11,,효능,737
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表6,正常组,TNF-α,ng/mL,35.90,1.29,11,,효능,764
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表6,模型组,InsR,ng/mL,20.65,1.04,11,#,효능,740
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表6,模型组,TNF-α,ng/mL,73.70,2.14,11,#,효능,765
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表6,阳性对照组,InsR,ng/mL,33.47,2.58,11,*,효능,750
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表6,阳性对照组,TNF-α,ng/mL,49.31,5.01,11,*,효능,766
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表6,黄芪组,InsR,ng/mL,33.85,1.56,11,*,효능,752
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表6,黄芪组,TNF-α,ng/mL,43.97,1.76,11,*,효능,767
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表6,葛根组,InsR,ng/mL,25.47,1.45,11,*,효능,754
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表6,葛根组,TNF-α,ng/mL,50.92,1.77,11,,효능,768
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表6,黄芪葛根汤组,InsR,ng/mL,32.10,2.83,11,*,효능,756
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表6,黄芪葛根汤组,TNF-α,ng/mL,48.31,3.19,11,*,효능,769
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表7,正常组,AdipoR1,,1.000,0.119,11,,효능,820
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表7,正常组,AMPK,,1.013,0.211,11,,효능,823
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表7,正常组,GLUT-4,,1.003,0.098,11,,효능,844
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表7,模型组,AdipoR1,,0.147,0.098,11,#,효능,822
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表7,模型组,AMPK,,0.340,0.120,11,#,효능,824
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表7,模型组,GLUT-4,,0.267,0.134,11,#,효능,845
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表7,阳性对照组,AdipoR1,,0.527,0.081,11,*,효능,833
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表7,阳性对照组,AMPK,,0.450,0.070,11,,효능,839
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表7,阳性对照组,GLUT-4,,0.613,0.230,11,*,효능,846
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表7,黄芪组,AdipoR1,,0.540,0.095,11,*,효능,834
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表7,黄芪组,AMPK,,0.670,0.160,11,*,효능,840
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表7,黄芪组,GLUT-4,,0.570,0.060,11,*,효능,847
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表7,葛根组,AdipoR1,,0.490,0.161,11,*,효능,835
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表7,葛根组,AMPK,,0.573,0.168,11,,효능,841
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表7,葛根组,GLUT-4,,0.660,0.138,11,*,효능,848
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表7,黄芪葛根汤组,AdipoR1,,0.597,0.076,11,*,효능,836
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表7,黄芪葛根汤组,AMPK,,0.647,0.100,11,*,효능,842
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表7,黄芪葛根汤组,GLUT-4,,0.737,0.025,11,*,효능,849
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表8,正常组,p38 MAPK,,1.010,0.199,11,,효능,902
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表8,正常组,PPARα,,1.013,0.191,11,,효능,920
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表8,模型组,p38 MAPK,,3.133,0.205,11,#,효능,904
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表8,模型组,PPARα,,0.210,0.105,11,#,효능,921
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表8,阳性对照组,p38 MAPK,,2.813,0.244,11,*,효능,913
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表8,阳性对照组,PPARα,,0.563,0.180,11,*,효능,922
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表8,黄芪组,p38 MAPK,,1.856,0.191,11,*,효능,914
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表8,黄芪组,PPARα,,0.927,0.118,11,*,효능,923
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表8,葛根组,p38 MAPK,,2.766,0.037,11,*,효능,915
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表8,葛根组,PPARα,,0.620,0.096,11,*,효능,924
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表8,黄芪葛根汤组,p38 MAPK,,1.783,0.195,11,*,효능,916
+cnki:LiuYe2014_HuangqiGegen_thesis,刘倩表8,黄芪葛根汤组,PPARα,,0.760,0.209,11,*,효능,925

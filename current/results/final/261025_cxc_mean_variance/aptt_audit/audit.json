@@ -1,0 +1,26 @@
+{
+  "source_docx_sha256": "26680da38336fb8dab1acb2474098c98db76dcba3aba005c6396031abae38a93",
+  "source_xml_sha256": "6387bd4deaf8f1bb90567e2c338bd88d95ec80fdf6ff37c31fcc5282dd14f648",
+  "script_sha256": "826e5d8de2aeae3d467dc57b2dc6b4d36f354180e2d5abfaee8672dd5d939f55",
+  "published_S7_mean": 13.45,
+  "published_S7_sd": 1.37,
+  "published_Table4_S7": 1.0469,
+  "S1_denominator": 13.323333333333334,
+  "S1_normalized_S7": 1.0095071303477607,
+  "denominator_bounds_from_S1_rounding": [
+    13.318333333333333,
+    13.328333333333335
+  ],
+  "denominator_bounds_from_other_8_rows": [
+    13.384766737430745,
+    13.387495584599082
+  ],
+  "necessary_S7_range": [
+    14.011843059079373,
+    14.01603850229601
+  ],
+  "inverse_S7_with_other_displayed_means_fixed": 14.013777520715193,
+  "rounding_assumption": "nearest .01 s for means, .0001 for normalized values; bounds are not confidence intervals",
+  "conditional_assumption": "only S7 APTT mean varies; S7 SD=1.37 and all other cells fixed; no corrected observation is claimed",
+  "checks_passed": true
+}

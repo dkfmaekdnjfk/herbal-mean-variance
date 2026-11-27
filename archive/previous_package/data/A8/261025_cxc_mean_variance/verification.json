@@ -1,0 +1,9 @@
+{
+  "source_cells": 143,
+  "formulation_endpoint_rows": 99,
+  "choice_checks": 33099,
+  "uncertainty_distributions": 99,
+  "local_links": 49,
+  "source_discrepancy": "APTT S7 Table 4 differs from normalized Table S1; retain S1 input",
+  "checks_passed": true
+}

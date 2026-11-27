@@ -1,0 +1,29 @@
+{
+  "date": "2026-10-18",
+  "question": "연화청온캡슐의 forsythoside A–isochlorogenic acid B가 어떤 조성 변동에서 COX-2 potency prediction 변화를 상쇄하며, 실제 측정 반응과의 대응은 어느 정도인가?",
+  "prior_knowledge": "기존 후보와 음의 쌍항, LOO 결과, bootstrap 요약 및 총농도 고려 뒤 부호 변화는 이미 알려져 있다. 후속 탐색이며 사전등록 분석이 아니다.",
+  "main_response": "published Table 3 PT, S40 included",
+  "main_alpha": 1.0,
+  "alpha_grid": [0.0, 0.01, 0.1, 1.0, 10.0, 100.0],
+  "bootstrap_draws_per_scenario": 10000,
+  "bootstrap_seed": 20261002,
+  "bootstrap_order": ["with_S40", "without_S40"],
+  "new_questions": [
+    "재표집에서 음의 항이 사라질 때 함량 covariance와 coefficients의 부호가 어떻게 결합하는가?",
+    "기존 coefficients를 고정하면 7종 성분의 mg/g 합과 관련된 변동 및 나머지 변동에서 후보 항은 각각 얼마인가?",
+    "나머지 5종 성분이 비슷한 관측 batch에서 후보 성분의 반대 방향 변화와 실제 potency 차이는 어떻게 대응하는가?",
+    "성분쌍을 모형에 넣은 것이 학습에 사용하지 않은 batch의 potency 설명에 더하는 정보는 어느 정도인가?"
+  ],
+  "pair_comparison": {
+    "other_five_distance": "RMS of differences standardized by all-40 sample SD, no potency used for selection",
+    "distance_cutoffs": [0.25, 0.5, 0.75, 1.0],
+    "main_cutoff": 0.5,
+    "minimum_each_candidate_difference_in_SD": 0.5,
+    "cancellation_fraction": "1 - abs(delta_prediction_A + delta_prediction_B)/(abs(delta_prediction_A)+abs(delta_prediction_B)); model quantity, not observed stabilization",
+    "all_pairs_retained": 780,
+    "threshold_status": "선행 함량표의 거리 분포를 확인한 뒤 선택했다. 반응 차이를 기준으로 선택하지 않으며 생물학적 동등성 기준이 아니다."
+  },
+  "fixed_coefficient_split": "각 성분의 중심화 함량을 7종 성분 농도 합의 중심화 값에 단순 선형 투영한다. 기존 coefficients를 유지하고 설명 부분과 residual의 covariance를 n-1 분모로 나눈다.",
+  "cross_validation": "LOO; all scaling fitted on training rows; models other5, other5+A, other5+B, all7; fixed alpha grid, no best-alpha selection",
+  "source_policy": "공식 보충자료 S3와 본문 Table 3의 표 값만 사용. Figure 판독, 저자 문의 및 미관측 농도 조합 생성 없음."
+}

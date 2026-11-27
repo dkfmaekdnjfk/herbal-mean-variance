@@ -1,0 +1,2053 @@
+alpha,rho,q,response,any_lambda_changed,sequence_changed,sequence_off,sequence_on
+0.0,0.0,0.0,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.0,K3,0,0,effect,effect
+0.0,0.0,0.0,K05,0,0,effect,effect
+0.25,0.0,0.0,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.0,K3,0,0,effect,effect
+0.25,0.0,0.0,K05,0,0,effect,effect
+0.5,0.0,0.0,input,0,0,effect > A,effect > A
+0.5,0.0,0.0,K3,0,0,effect,effect
+0.5,0.0,0.0,K05,0,0,effect,effect
+0.75,0.0,0.0,input,0,0,effect > A,effect > A
+0.75,0.0,0.0,K3,0,0,effect,effect
+0.75,0.0,0.0,K05,0,0,effect,effect
+0.0,0.0,0.005,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.005,K3,0,0,effect,effect
+0.0,0.0,0.005,K05,0,0,effect,effect
+0.25,0.0,0.005,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.005,K3,0,0,effect,effect
+0.25,0.0,0.005,K05,0,0,effect,effect
+0.5,0.0,0.005,input,0,0,effect > A,effect > A
+0.5,0.0,0.005,K3,0,0,effect,effect
+0.5,0.0,0.005,K05,0,0,effect,effect
+0.75,0.0,0.005,input,0,0,effect > A,effect > A
+0.75,0.0,0.005,K3,0,0,effect,effect
+0.75,0.0,0.005,K05,0,0,effect,effect
+0.0,0.0,0.01,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.01,K3,0,0,effect,effect
+0.0,0.0,0.01,K05,0,0,effect,effect
+0.25,0.0,0.01,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.01,K3,0,0,effect,effect
+0.25,0.0,0.01,K05,0,0,effect,effect
+0.5,0.0,0.01,input,0,0,effect > A,effect > A
+0.5,0.0,0.01,K3,0,0,effect,effect
+0.5,0.0,0.01,K05,0,0,effect,effect
+0.75,0.0,0.01,input,0,0,effect > A,effect > A
+0.75,0.0,0.01,K3,0,0,effect,effect
+0.75,0.0,0.01,K05,0,0,effect,effect
+0.0,0.0,0.015,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.015,K3,0,0,effect,effect
+0.0,0.0,0.015,K05,0,0,effect,effect
+0.25,0.0,0.015,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.015,K3,0,0,effect,effect
+0.25,0.0,0.015,K05,0,0,effect,effect
+0.5,0.0,0.015,input,0,0,effect > A,effect > A
+0.5,0.0,0.015,K3,0,0,effect,effect
+0.5,0.0,0.015,K05,0,0,effect,effect
+0.75,0.0,0.015,input,0,0,effect > A,effect > A
+0.75,0.0,0.015,K3,0,0,effect,effect
+0.75,0.0,0.015,K05,0,0,effect,effect
+0.0,0.0,0.02,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.02,K3,0,0,effect,effect
+0.0,0.0,0.02,K05,0,0,effect,effect
+0.25,0.0,0.02,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.02,K3,0,0,effect,effect
+0.25,0.0,0.02,K05,0,0,effect,effect
+0.5,0.0,0.02,input,0,0,effect > A,effect > A
+0.5,0.0,0.02,K3,0,0,effect,effect
+0.5,0.0,0.02,K05,0,0,effect,effect
+0.75,0.0,0.02,input,0,0,effect > A,effect > A
+0.75,0.0,0.02,K3,0,0,effect,effect
+0.75,0.0,0.02,K05,0,0,effect,effect
+0.0,0.0,0.025,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.025,K3,0,0,effect,effect
+0.0,0.0,0.025,K05,0,0,effect,effect
+0.25,0.0,0.025,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.025,K3,0,0,effect,effect
+0.25,0.0,0.025,K05,0,0,effect,effect
+0.5,0.0,0.025,input,0,0,effect > A,effect > A
+0.5,0.0,0.025,K3,0,0,effect,effect
+0.5,0.0,0.025,K05,0,0,effect,effect
+0.75,0.0,0.025,input,0,0,effect > A,effect > A
+0.75,0.0,0.025,K3,0,0,effect,effect
+0.75,0.0,0.025,K05,0,0,effect,effect
+0.0,0.0,0.03,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.03,K3,0,0,effect,effect
+0.0,0.0,0.03,K05,0,0,effect,effect
+0.25,0.0,0.03,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.03,K3,0,0,effect,effect
+0.25,0.0,0.03,K05,0,0,effect,effect
+0.5,0.0,0.03,input,0,0,effect > A,effect > A
+0.5,0.0,0.03,K3,0,0,effect,effect
+0.5,0.0,0.03,K05,0,0,effect,effect
+0.75,0.0,0.03,input,0,0,effect > A,effect > A
+0.75,0.0,0.03,K3,0,0,effect,effect
+0.75,0.0,0.03,K05,0,0,effect,effect
+0.0,0.0,0.035,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.035,K3,0,0,effect,effect
+0.0,0.0,0.035,K05,0,0,effect,effect
+0.25,0.0,0.035,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.035,K3,0,0,effect,effect
+0.25,0.0,0.035,K05,0,0,effect,effect
+0.5,0.0,0.035,input,0,0,effect > A,effect > A
+0.5,0.0,0.035,K3,0,0,effect,effect
+0.5,0.0,0.035,K05,0,0,effect,effect
+0.75,0.0,0.035,input,0,0,effect > A,effect > A
+0.75,0.0,0.035,K3,0,0,effect,effect
+0.75,0.0,0.035,K05,0,0,effect,effect
+0.0,0.0,0.04,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.04,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.04,K05,0,0,effect,effect
+0.25,0.0,0.04,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.04,K3,0,0,effect > A,effect > A
+0.25,0.0,0.04,K05,0,0,effect,effect
+0.5,0.0,0.04,input,0,0,effect > A,effect > A
+0.5,0.0,0.04,K3,0,0,effect > A,effect > A
+0.5,0.0,0.04,K05,0,0,effect,effect
+0.75,0.0,0.04,input,0,0,effect > A,effect > A
+0.75,0.0,0.04,K3,0,0,effect > A,effect > A
+0.75,0.0,0.04,K05,0,0,effect,effect
+0.0,0.0,0.045,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.045,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.045,K05,0,0,effect,effect
+0.25,0.0,0.045,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.045,K3,0,0,effect > A,effect > A
+0.25,0.0,0.045,K05,0,0,effect,effect
+0.5,0.0,0.045,input,0,0,effect > A,effect > A
+0.5,0.0,0.045,K3,0,0,effect > A,effect > A
+0.5,0.0,0.045,K05,0,0,effect,effect
+0.75,0.0,0.045,input,0,0,effect > A,effect > A
+0.75,0.0,0.045,K3,0,0,effect > A,effect > A
+0.75,0.0,0.045,K05,0,0,effect,effect
+0.0,0.0,0.05,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.05,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.05,K05,0,0,effect,effect
+0.25,0.0,0.05,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.05,K3,0,0,effect > A,effect > A
+0.25,0.0,0.05,K05,0,0,effect,effect
+0.5,0.0,0.05,input,0,0,effect > A,effect > A
+0.5,0.0,0.05,K3,0,0,effect > A,effect > A
+0.5,0.0,0.05,K05,0,0,effect,effect
+0.75,0.0,0.05,input,0,0,effect > A,effect > A
+0.75,0.0,0.05,K3,0,0,effect > A,effect > A
+0.75,0.0,0.05,K05,0,0,effect,effect
+0.0,0.0,0.055,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.055,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.055,K05,0,0,effect,effect
+0.25,0.0,0.055,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.055,K3,0,0,effect > A,effect > A
+0.25,0.0,0.055,K05,0,0,effect,effect
+0.5,0.0,0.055,input,0,0,effect > A,effect > A
+0.5,0.0,0.055,K3,0,0,effect > A,effect > A
+0.5,0.0,0.055,K05,0,0,effect,effect
+0.75,0.0,0.055,input,0,0,effect > A,effect > A
+0.75,0.0,0.055,K3,0,0,effect > A,effect > A
+0.75,0.0,0.055,K05,0,0,effect,effect
+0.0,0.0,0.06,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.06,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.06,K05,0,0,effect,effect
+0.25,0.0,0.06,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.06,K3,0,0,effect > A,effect > A
+0.25,0.0,0.06,K05,0,0,effect,effect
+0.5,0.0,0.06,input,0,0,effect > A,effect > A
+0.5,0.0,0.06,K3,0,0,effect > A,effect > A
+0.5,0.0,0.06,K05,0,0,effect,effect
+0.75,0.0,0.06,input,0,0,effect > A,effect > A
+0.75,0.0,0.06,K3,0,0,effect > A,effect > A
+0.75,0.0,0.06,K05,0,0,effect,effect
+0.0,0.0,0.065,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.065,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.065,K05,0,0,effect,effect
+0.25,0.0,0.065,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.065,K3,0,0,effect > A,effect > A
+0.25,0.0,0.065,K05,0,0,effect,effect
+0.5,0.0,0.065,input,0,0,effect > A,effect > A
+0.5,0.0,0.065,K3,0,0,effect > A,effect > A
+0.5,0.0,0.065,K05,0,0,effect,effect
+0.75,0.0,0.065,input,0,0,effect > A,effect > A
+0.75,0.0,0.065,K3,0,0,effect > A,effect > A
+0.75,0.0,0.065,K05,0,0,effect,effect
+0.0,0.0,0.07,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.07,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.07,K05,0,0,effect,effect
+0.25,0.0,0.07,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.07,K3,0,0,effect > A,effect > A
+0.25,0.0,0.07,K05,0,0,effect,effect
+0.5,0.0,0.07,input,0,0,effect > A,effect > A
+0.5,0.0,0.07,K3,0,0,effect > A,effect > A
+0.5,0.0,0.07,K05,0,0,effect,effect
+0.75,0.0,0.07,input,0,0,effect > A,effect > A
+0.75,0.0,0.07,K3,0,0,effect > A,effect > A
+0.75,0.0,0.07,K05,0,0,effect,effect
+0.0,0.0,0.075,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.075,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.075,K05,0,0,effect,effect
+0.25,0.0,0.075,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.075,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.075,K05,0,0,effect,effect
+0.5,0.0,0.075,input,0,0,effect > A,effect > A
+0.5,0.0,0.075,K3,0,0,effect > A,effect > A
+0.5,0.0,0.075,K05,0,0,effect,effect
+0.75,0.0,0.075,input,0,0,effect > A,effect > A
+0.75,0.0,0.075,K3,0,0,effect > A,effect > A
+0.75,0.0,0.075,K05,0,0,effect,effect
+0.0,0.0,0.08,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.08,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.08,K05,0,0,effect,effect
+0.25,0.0,0.08,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.08,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.08,K05,0,0,effect,effect
+0.5,0.0,0.08,input,0,0,effect > A,effect > A
+0.5,0.0,0.08,K3,0,0,effect > A,effect > A
+0.5,0.0,0.08,K05,0,0,effect,effect
+0.75,0.0,0.08,input,0,0,effect > A,effect > A
+0.75,0.0,0.08,K3,0,0,effect > A,effect > A
+0.75,0.0,0.08,K05,0,0,effect,effect
+0.0,0.0,0.085,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.085,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.085,K05,0,0,effect,effect
+0.25,0.0,0.085,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.085,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.085,K05,0,0,effect,effect
+0.5,0.0,0.085,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.085,K3,0,0,effect > A,effect > A
+0.5,0.0,0.085,K05,0,0,effect,effect
+0.75,0.0,0.085,input,0,0,effect > A,effect > A
+0.75,0.0,0.085,K3,0,0,effect > A,effect > A
+0.75,0.0,0.085,K05,0,0,effect,effect
+0.0,0.0,0.09,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.09,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.09,K05,0,0,effect,effect
+0.25,0.0,0.09,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.09,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.09,K05,0,0,effect,effect
+0.5,0.0,0.09,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.09,K3,0,0,effect > A,effect > A
+0.5,0.0,0.09,K05,0,0,effect,effect
+0.75,0.0,0.09,input,0,0,effect > A,effect > A
+0.75,0.0,0.09,K3,0,0,effect > A,effect > A
+0.75,0.0,0.09,K05,0,0,effect,effect
+0.0,0.0,0.095,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.095,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.095,K05,0,0,effect,effect
+0.25,0.0,0.095,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.095,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.095,K05,0,0,effect,effect
+0.5,0.0,0.095,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.095,K3,0,0,effect > A,effect > A
+0.5,0.0,0.095,K05,0,0,effect,effect
+0.75,0.0,0.095,input,0,0,effect > A,effect > A
+0.75,0.0,0.095,K3,0,0,effect > A,effect > A
+0.75,0.0,0.095,K05,0,0,effect,effect
+0.0,0.0,0.1,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.1,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.1,K05,0,0,effect,effect
+0.25,0.0,0.1,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.1,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.1,K05,0,0,effect,effect
+0.5,0.0,0.1,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.1,K3,0,0,effect > A,effect > A
+0.5,0.0,0.1,K05,0,0,effect,effect
+0.75,0.0,0.1,input,0,0,effect > A,effect > A
+0.75,0.0,0.1,K3,0,0,effect > A,effect > A
+0.75,0.0,0.1,K05,0,0,effect,effect
+0.0,0.0,0.105,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.105,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.105,K05,0,0,effect,effect
+0.25,0.0,0.105,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.105,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.105,K05,0,0,effect,effect
+0.5,0.0,0.105,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.105,K3,0,0,effect > A,effect > A
+0.5,0.0,0.105,K05,0,0,effect,effect
+0.75,0.0,0.105,input,0,0,effect > A,effect > A
+0.75,0.0,0.105,K3,0,0,effect > A,effect > A
+0.75,0.0,0.105,K05,0,0,effect,effect
+0.0,0.0,0.11,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.11,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.11,K05,0,0,effect,effect
+0.25,0.0,0.11,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.11,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.11,K05,0,0,effect,effect
+0.5,0.0,0.11,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.11,K3,0,0,effect > A,effect > A
+0.5,0.0,0.11,K05,0,0,effect,effect
+0.75,0.0,0.11,input,0,0,effect > A,effect > A
+0.75,0.0,0.11,K3,0,0,effect > A,effect > A
+0.75,0.0,0.11,K05,0,0,effect,effect
+0.0,0.0,0.115,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.115,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.115,K05,0,0,effect,effect
+0.25,0.0,0.115,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.115,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.115,K05,0,0,effect,effect
+0.5,0.0,0.115,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.115,K3,0,0,effect > A,effect > A
+0.5,0.0,0.115,K05,0,0,effect,effect
+0.75,0.0,0.115,input,0,0,effect > A,effect > A
+0.75,0.0,0.115,K3,0,0,effect > A,effect > A
+0.75,0.0,0.115,K05,0,0,effect,effect
+0.0,0.0,0.12,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.12,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.12,K05,0,0,effect,effect
+0.25,0.0,0.12,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.12,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.12,K05,0,0,effect,effect
+0.5,0.0,0.12,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.12,K3,0,0,effect > A,effect > A
+0.5,0.0,0.12,K05,0,0,effect,effect
+0.75,0.0,0.12,input,0,0,effect > A,effect > A
+0.75,0.0,0.12,K3,0,0,effect > A,effect > A
+0.75,0.0,0.12,K05,0,0,effect,effect
+0.0,0.0,0.125,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.125,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.125,K05,0,0,effect,effect
+0.25,0.0,0.125,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.125,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.125,K05,0,0,effect,effect
+0.5,0.0,0.125,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.125,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.125,K05,0,0,effect,effect
+0.75,0.0,0.125,input,0,0,effect > A,effect > A
+0.75,0.0,0.125,K3,0,0,effect > A,effect > A
+0.75,0.0,0.125,K05,0,0,effect,effect
+0.0,0.0,0.13,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.13,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.13,K05,0,0,effect,effect
+0.25,0.0,0.13,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.13,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.13,K05,0,0,effect,effect
+0.5,0.0,0.13,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.13,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.13,K05,0,0,effect,effect
+0.75,0.0,0.13,input,0,0,effect > A,effect > A
+0.75,0.0,0.13,K3,0,0,effect > A,effect > A
+0.75,0.0,0.13,K05,0,0,effect,effect
+0.0,0.0,0.135,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.135,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.135,K05,0,0,effect,effect
+0.25,0.0,0.135,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.135,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.135,K05,0,0,effect,effect
+0.5,0.0,0.135,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.135,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.135,K05,0,0,effect,effect
+0.75,0.0,0.135,input,0,0,effect > A,effect > A
+0.75,0.0,0.135,K3,0,0,effect > A,effect > A
+0.75,0.0,0.135,K05,0,0,effect,effect
+0.0,0.0,0.14,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.14,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.14,K05,0,0,effect,effect
+0.25,0.0,0.14,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.14,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.14,K05,0,0,effect,effect
+0.5,0.0,0.14,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.14,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.14,K05,0,0,effect,effect
+0.75,0.0,0.14,input,0,0,effect > A,effect > A
+0.75,0.0,0.14,K3,0,0,effect > A,effect > A
+0.75,0.0,0.14,K05,0,0,effect,effect
+0.0,0.0,0.145,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.145,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.145,K05,0,0,effect,effect
+0.25,0.0,0.145,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.145,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.145,K05,0,0,effect,effect
+0.5,0.0,0.145,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.145,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.145,K05,0,0,effect,effect
+0.75,0.0,0.145,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.145,K3,0,0,effect > A,effect > A
+0.75,0.0,0.145,K05,0,0,effect,effect
+0.0,0.0,0.15,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.15,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.15,K05,0,0,effect,effect
+0.25,0.0,0.15,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.15,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.15,K05,0,0,effect,effect
+0.5,0.0,0.15,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.15,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.15,K05,0,0,effect,effect
+0.75,0.0,0.15,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.15,K3,0,0,effect > A,effect > A
+0.75,0.0,0.15,K05,0,0,effect,effect
+0.0,0.0,0.155,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.155,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.155,K05,0,0,effect,effect
+0.25,0.0,0.155,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.155,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.155,K05,0,0,effect,effect
+0.5,0.0,0.155,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.155,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.155,K05,0,0,effect,effect
+0.75,0.0,0.155,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.155,K3,0,0,effect > A,effect > A
+0.75,0.0,0.155,K05,0,0,effect,effect
+0.0,0.0,0.16,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.16,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.16,K05,0,0,effect,effect
+0.25,0.0,0.16,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.16,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.16,K05,0,0,effect,effect
+0.5,0.0,0.16,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.16,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.16,K05,0,0,effect,effect
+0.75,0.0,0.16,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.16,K3,0,0,effect > A,effect > A
+0.75,0.0,0.16,K05,0,0,effect,effect
+0.0,0.0,0.165,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.165,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.165,K05,0,0,effect,effect
+0.25,0.0,0.165,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.165,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.165,K05,0,0,effect,effect
+0.5,0.0,0.165,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.165,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.165,K05,0,0,effect,effect
+0.75,0.0,0.165,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.165,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.165,K05,0,0,effect,effect
+0.0,0.0,0.17,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.17,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.17,K05,0,0,effect,effect
+0.25,0.0,0.17,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.17,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.17,K05,0,0,effect,effect
+0.5,0.0,0.17,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.17,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.17,K05,0,0,effect,effect
+0.75,0.0,0.17,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.17,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.17,K05,0,0,effect,effect
+0.0,0.0,0.17500000000000002,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.17500000000000002,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.17500000000000002,K05,0,0,effect,effect
+0.25,0.0,0.17500000000000002,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.17500000000000002,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.17500000000000002,K05,0,0,effect,effect
+0.5,0.0,0.17500000000000002,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.17500000000000002,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.17500000000000002,K05,0,0,effect,effect
+0.75,0.0,0.17500000000000002,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.17500000000000002,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.17500000000000002,K05,0,0,effect,effect
+0.0,0.0,0.18,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.18,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.18,K05,0,0,effect,effect
+0.25,0.0,0.18,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.18,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.18,K05,0,0,effect,effect
+0.5,0.0,0.18,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.18,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.18,K05,0,0,effect,effect
+0.75,0.0,0.18,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.18,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.18,K05,0,0,effect,effect
+0.0,0.0,0.185,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.185,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.185,K05,0,0,effect,effect
+0.25,0.0,0.185,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.185,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.185,K05,0,0,effect,effect
+0.5,0.0,0.185,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.185,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.185,K05,0,0,effect,effect
+0.75,0.0,0.185,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.185,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.185,K05,0,0,effect,effect
+0.0,0.0,0.19,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.19,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.19,K05,0,0,effect,effect
+0.25,0.0,0.19,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.19,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.19,K05,0,0,effect,effect
+0.5,0.0,0.19,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.19,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.19,K05,0,0,effect,effect
+0.75,0.0,0.19,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.19,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.19,K05,0,0,effect > regulator,effect > regulator
+0.0,0.0,0.195,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.195,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.195,K05,0,0,effect,effect
+0.25,0.0,0.195,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.195,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.195,K05,0,0,effect,effect
+0.5,0.0,0.195,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.195,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.195,K05,0,0,effect,effect
+0.75,0.0,0.195,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.195,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.195,K05,0,0,effect > regulator,effect > regulator
+0.0,0.0,0.2,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.2,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.2,K05,0,0,effect,effect
+0.25,0.0,0.2,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.2,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.2,K05,0,0,effect,effect
+0.5,0.0,0.2,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.2,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.2,K05,0,0,effect,effect
+0.75,0.0,0.2,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.2,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.2,K05,0,0,effect > regulator,effect > regulator
+0.0,0.0,0.20500000000000002,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.20500000000000002,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.20500000000000002,K05,0,0,effect,effect
+0.25,0.0,0.20500000000000002,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.20500000000000002,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.20500000000000002,K05,0,0,effect,effect
+0.5,0.0,0.20500000000000002,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.20500000000000002,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.20500000000000002,K05,0,0,effect,effect
+0.75,0.0,0.20500000000000002,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.20500000000000002,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.20500000000000002,K05,0,0,effect > regulator,effect > regulator
+0.0,0.0,0.21,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.21,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.21,K05,0,0,effect,effect
+0.25,0.0,0.21,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.21,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.21,K05,0,0,effect,effect
+0.5,0.0,0.21,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.21,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.21,K05,0,0,effect,effect
+0.75,0.0,0.21,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.21,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.21,K05,0,0,effect > regulator,effect > regulator
+0.0,0.0,0.215,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.215,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.215,K05,0,0,effect,effect
+0.25,0.0,0.215,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.215,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.215,K05,0,0,effect,effect
+0.5,0.0,0.215,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.215,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.215,K05,0,0,effect,effect
+0.75,0.0,0.215,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.215,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.215,K05,0,0,effect > regulator,effect > regulator
+0.0,0.0,0.22,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.22,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.22,K05,0,0,effect,effect
+0.25,0.0,0.22,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.22,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.22,K05,0,0,effect,effect
+0.5,0.0,0.22,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.22,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.22,K05,0,0,effect,effect
+0.75,0.0,0.22,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.22,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.22,K05,0,0,effect > regulator,effect > regulator
+0.0,0.0,0.225,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.225,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.225,K05,0,0,effect,effect
+0.25,0.0,0.225,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.225,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.225,K05,0,0,effect,effect
+0.5,0.0,0.225,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.225,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.225,K05,0,0,effect,effect
+0.75,0.0,0.225,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.225,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.225,K05,0,0,effect > regulator,effect > regulator
+0.0,0.0,0.23,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.23,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.23,K05,0,0,effect,effect
+0.25,0.0,0.23,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.23,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.23,K05,0,0,effect,effect
+0.5,0.0,0.23,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.23,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.23,K05,0,0,effect,effect
+0.75,0.0,0.23,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.23,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.23,K05,0,0,effect > regulator,effect > regulator
+0.0,0.0,0.23500000000000001,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.23500000000000001,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.23500000000000001,K05,0,0,effect,effect
+0.25,0.0,0.23500000000000001,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.23500000000000001,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.23500000000000001,K05,0,0,effect,effect
+0.5,0.0,0.23500000000000001,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.23500000000000001,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.23500000000000001,K05,0,0,effect,effect
+0.75,0.0,0.23500000000000001,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.23500000000000001,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.23500000000000001,K05,0,0,effect > regulator,effect > regulator
+0.0,0.0,0.24,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.24,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.24,K05,0,0,effect,effect
+0.25,0.0,0.24,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.24,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.24,K05,0,0,effect,effect
+0.5,0.0,0.24,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.24,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.24,K05,0,0,effect,effect
+0.75,0.0,0.24,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.24,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.24,K05,0,0,effect > regulator,effect > regulator
+0.0,0.0,0.245,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.245,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.245,K05,0,0,effect,effect
+0.25,0.0,0.245,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.245,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.245,K05,0,0,effect,effect
+0.5,0.0,0.245,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.245,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.245,K05,0,0,effect,effect
+0.75,0.0,0.245,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.245,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.245,K05,0,0,effect > regulator,effect > regulator
+0.0,0.0,0.25,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.25,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.25,K05,0,0,effect,effect
+0.25,0.0,0.25,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.25,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.25,K05,0,0,effect,effect
+0.5,0.0,0.25,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.25,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.25,K05,0,0,effect > regulator,effect > regulator
+0.75,0.0,0.25,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.25,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.25,K05,0,0,effect > regulator,effect > regulator
+0.0,0.0,0.255,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.255,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.255,K05,0,0,effect,effect
+0.25,0.0,0.255,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.255,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.255,K05,0,0,effect,effect
+0.5,0.0,0.255,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.255,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.255,K05,0,0,effect > regulator,effect > regulator
+0.75,0.0,0.255,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.255,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.255,K05,0,0,effect > regulator,effect > regulator
+0.0,0.0,0.26,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.26,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.26,K05,0,0,effect,effect
+0.25,0.0,0.26,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.26,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.26,K05,0,0,effect,effect
+0.5,0.0,0.26,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.26,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.26,K05,0,0,effect > regulator,effect > regulator
+0.75,0.0,0.26,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.26,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.26,K05,0,0,effect > regulator,effect > regulator
+0.0,0.0,0.265,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.265,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.265,K05,0,0,effect,effect
+0.25,0.0,0.265,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.265,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.265,K05,0,0,effect,effect
+0.5,0.0,0.265,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.265,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.265,K05,0,0,effect > regulator,effect > regulator
+0.75,0.0,0.265,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.265,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.265,K05,0,0,effect > regulator,effect > regulator
+0.0,0.0,0.27,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.27,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.27,K05,0,0,effect,effect
+0.25,0.0,0.27,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.27,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.27,K05,0,0,effect,effect
+0.5,0.0,0.27,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.27,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.27,K05,0,0,effect > regulator,effect > regulator
+0.75,0.0,0.27,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.27,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.27,K05,0,0,effect > regulator,effect > regulator
+0.0,0.0,0.275,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.275,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.275,K05,0,0,effect,effect
+0.25,0.0,0.275,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.275,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.275,K05,0,0,effect,effect
+0.5,0.0,0.275,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.275,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.275,K05,0,0,effect > regulator,effect > regulator
+0.75,0.0,0.275,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.275,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.275,K05,0,0,effect > regulator,effect > regulator
+0.0,0.0,0.28,input,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.28,K3,0,0,effect > A|regulator,effect > A|regulator
+0.0,0.0,0.28,K05,0,0,effect,effect
+0.25,0.0,0.28,input,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.28,K3,0,0,effect > regulator > A,effect > regulator > A
+0.25,0.0,0.28,K05,0,0,effect,effect
+0.5,0.0,0.28,input,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.28,K3,0,0,effect > regulator > A,effect > regulator > A
+0.5,0.0,0.28,K05,0,0,effect > regulator,effect > regulator
+0.75,0.0,0.28,input,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.28,K3,0,0,effect > regulator > A,effect > regulator > A
+0.75,0.0,0.28,K05,0,0,effect > regulator,effect > regulator
+0.0,0.7,0.0,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.0,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.0,K05,0,0,effect,effect
+0.25,0.7,0.0,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.0,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.0,K05,0,0,effect,effect
+0.5,0.7,0.0,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.0,K3,1,1,effect > regulator > A,effect > regulator
+0.5,0.7,0.0,K05,0,0,effect,effect
+0.75,0.7,0.0,input,1,1,effect > A,effect > regulator > A
+0.75,0.7,0.0,K3,1,1,effect > A,effect > regulator > A
+0.75,0.7,0.0,K05,0,0,effect,effect
+0.0,0.7,0.005,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.005,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.005,K05,0,0,effect,effect
+0.25,0.7,0.005,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.005,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.005,K05,0,0,effect,effect
+0.5,0.7,0.005,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.005,K3,1,1,effect > regulator > A,effect > regulator
+0.5,0.7,0.005,K05,0,0,effect,effect
+0.75,0.7,0.005,input,1,1,effect > A,effect > regulator > A
+0.75,0.7,0.005,K3,1,1,effect > A,effect > regulator > A
+0.75,0.7,0.005,K05,0,0,effect,effect
+0.0,0.7,0.01,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.01,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.01,K05,0,0,effect,effect
+0.25,0.7,0.01,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.01,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.01,K05,0,0,effect,effect
+0.5,0.7,0.01,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.01,K3,1,1,effect > regulator > A,effect > regulator
+0.5,0.7,0.01,K05,0,0,effect,effect
+0.75,0.7,0.01,input,1,1,effect > A,effect > regulator > A
+0.75,0.7,0.01,K3,1,1,effect > A,effect > regulator > A
+0.75,0.7,0.01,K05,0,0,effect,effect
+0.0,0.7,0.015,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.015,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.015,K05,0,0,effect,effect
+0.25,0.7,0.015,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.015,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.015,K05,0,0,effect,effect
+0.5,0.7,0.015,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.015,K3,1,1,effect > regulator > A,effect > regulator
+0.5,0.7,0.015,K05,0,0,effect,effect
+0.75,0.7,0.015,input,1,1,effect > A,effect > regulator > A
+0.75,0.7,0.015,K3,1,1,effect > A,effect > regulator > A
+0.75,0.7,0.015,K05,0,0,effect,effect
+0.0,0.7,0.02,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.02,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.02,K05,0,0,effect,effect
+0.25,0.7,0.02,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.02,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.02,K05,0,0,effect,effect
+0.5,0.7,0.02,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.02,K3,1,1,effect > regulator > A,effect > regulator
+0.5,0.7,0.02,K05,0,0,effect,effect
+0.75,0.7,0.02,input,1,1,effect > A,effect > regulator > A
+0.75,0.7,0.02,K3,1,1,effect > A,effect > regulator > A
+0.75,0.7,0.02,K05,0,0,effect,effect
+0.0,0.7,0.025,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.025,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.025,K05,0,0,effect,effect
+0.25,0.7,0.025,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.025,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.025,K05,0,0,effect,effect
+0.5,0.7,0.025,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.025,K3,1,1,effect > regulator > A,effect > regulator
+0.5,0.7,0.025,K05,0,0,effect,effect
+0.75,0.7,0.025,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.025,K3,1,1,effect > A,effect > regulator > A
+0.75,0.7,0.025,K05,0,0,effect,effect
+0.0,0.7,0.03,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.03,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.03,K05,0,0,effect,effect
+0.25,0.7,0.03,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.03,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.03,K05,0,0,effect,effect
+0.5,0.7,0.03,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.03,K3,1,1,effect > regulator > A,effect > regulator
+0.5,0.7,0.03,K05,0,0,effect,effect
+0.75,0.7,0.03,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.03,K3,1,1,effect > A,effect > regulator > A
+0.75,0.7,0.03,K05,0,0,effect,effect
+0.0,0.7,0.035,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.035,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.035,K05,0,0,effect,effect
+0.25,0.7,0.035,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.035,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.035,K05,0,0,effect,effect
+0.5,0.7,0.035,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.035,K3,1,1,effect > regulator > A,effect > regulator
+0.5,0.7,0.035,K05,0,0,effect,effect
+0.75,0.7,0.035,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.035,K3,1,1,effect > A,effect > regulator > A
+0.75,0.7,0.035,K05,1,1,effect,effect > regulator
+0.0,0.7,0.04,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.04,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.04,K05,0,0,effect,effect
+0.25,0.7,0.04,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.04,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.04,K05,0,0,effect,effect
+0.5,0.7,0.04,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.04,K3,1,1,effect > regulator > A,effect > regulator
+0.5,0.7,0.04,K05,0,0,effect,effect
+0.75,0.7,0.04,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.04,K3,1,1,effect > A,effect > regulator > A
+0.75,0.7,0.04,K05,1,1,effect,effect > regulator
+0.0,0.7,0.045,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.045,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.045,K05,0,0,effect,effect
+0.25,0.7,0.045,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.045,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.045,K05,0,0,effect,effect
+0.5,0.7,0.045,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.045,K3,1,1,effect > regulator > A,effect > regulator
+0.5,0.7,0.045,K05,0,0,effect,effect
+0.75,0.7,0.045,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.045,K3,1,1,effect > A,effect > regulator > A
+0.75,0.7,0.045,K05,1,1,effect,effect > regulator
+0.0,0.7,0.05,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.05,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.05,K05,0,0,effect,effect
+0.25,0.7,0.05,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.05,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.05,K05,0,0,effect,effect
+0.5,0.7,0.05,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.05,K3,1,1,effect > regulator > A,effect > regulator
+0.5,0.7,0.05,K05,0,0,effect,effect
+0.75,0.7,0.05,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.05,K3,1,1,effect > A,effect > regulator > A
+0.75,0.7,0.05,K05,1,1,effect,effect > regulator
+0.0,0.7,0.055,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.055,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.055,K05,0,0,effect,effect
+0.25,0.7,0.055,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.055,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.055,K05,0,0,effect,effect
+0.5,0.7,0.055,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.055,K3,1,1,effect > regulator > A,effect > regulator
+0.5,0.7,0.055,K05,0,0,effect,effect
+0.75,0.7,0.055,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.055,K3,1,1,effect > A,effect > regulator > A
+0.75,0.7,0.055,K05,1,1,effect,effect > regulator
+0.0,0.7,0.06,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.06,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.06,K05,0,0,effect,effect
+0.25,0.7,0.06,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.06,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.06,K05,0,0,effect,effect
+0.5,0.7,0.06,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.06,K3,1,1,effect > regulator > A,effect > regulator
+0.5,0.7,0.06,K05,0,0,effect,effect
+0.75,0.7,0.06,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.06,K3,1,1,effect > A,effect > regulator > A
+0.75,0.7,0.06,K05,1,1,effect,effect > regulator
+0.0,0.7,0.065,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.065,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.065,K05,0,0,effect,effect
+0.25,0.7,0.065,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.065,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.065,K05,0,0,effect,effect
+0.5,0.7,0.065,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.065,K3,1,1,effect > regulator > A,effect > regulator
+0.5,0.7,0.065,K05,0,0,effect,effect
+0.75,0.7,0.065,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.065,K3,1,1,effect > A,effect > regulator > A
+0.75,0.7,0.065,K05,1,1,effect,effect > regulator
+0.0,0.7,0.07,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.07,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.07,K05,0,0,effect,effect
+0.25,0.7,0.07,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.07,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.07,K05,0,0,effect,effect
+0.5,0.7,0.07,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.07,K3,1,1,effect > regulator > A,effect > regulator
+0.5,0.7,0.07,K05,0,0,effect,effect
+0.75,0.7,0.07,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.07,K3,1,1,effect > A,effect > regulator > A
+0.75,0.7,0.07,K05,1,1,effect,effect > regulator
+0.0,0.7,0.075,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.075,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.075,K05,0,0,effect,effect
+0.25,0.7,0.075,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.075,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.075,K05,0,0,effect,effect
+0.5,0.7,0.075,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.075,K3,1,1,effect > regulator > A,effect > regulator
+0.5,0.7,0.075,K05,0,0,effect,effect
+0.75,0.7,0.075,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.075,K3,1,1,effect > A,effect > regulator > A
+0.75,0.7,0.075,K05,1,1,effect,effect > regulator
+0.0,0.7,0.08,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.08,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.08,K05,0,0,effect,effect
+0.25,0.7,0.08,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.08,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.08,K05,0,0,effect,effect
+0.5,0.7,0.08,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.08,K3,1,1,effect > regulator > A,effect > regulator
+0.5,0.7,0.08,K05,0,0,effect,effect
+0.75,0.7,0.08,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.08,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.08,K05,1,1,effect,effect > regulator
+0.0,0.7,0.085,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.085,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.085,K05,0,0,effect,effect
+0.25,0.7,0.085,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.085,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.085,K05,0,0,effect,effect
+0.5,0.7,0.085,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.085,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.085,K05,0,0,effect,effect
+0.75,0.7,0.085,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.085,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.085,K05,1,1,effect,effect > regulator
+0.0,0.7,0.09,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.09,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.09,K05,0,0,effect,effect
+0.25,0.7,0.09,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.09,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.09,K05,0,0,effect,effect
+0.5,0.7,0.09,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.09,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.09,K05,0,0,effect,effect
+0.75,0.7,0.09,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.09,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.09,K05,1,1,effect,effect > regulator
+0.0,0.7,0.095,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.095,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.095,K05,0,0,effect,effect
+0.25,0.7,0.095,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.095,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.095,K05,0,0,effect,effect
+0.5,0.7,0.095,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.095,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.095,K05,0,0,effect,effect
+0.75,0.7,0.095,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.095,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.095,K05,1,1,effect,effect > regulator
+0.0,0.7,0.1,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.1,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.1,K05,0,0,effect,effect
+0.25,0.7,0.1,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.1,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.1,K05,0,0,effect,effect
+0.5,0.7,0.1,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.1,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.1,K05,0,0,effect,effect
+0.75,0.7,0.1,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.1,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.1,K05,1,1,effect,effect > regulator
+0.0,0.7,0.105,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.105,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.105,K05,0,0,effect,effect
+0.25,0.7,0.105,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.105,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.105,K05,0,0,effect,effect
+0.5,0.7,0.105,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.105,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.105,K05,0,0,effect,effect
+0.75,0.7,0.105,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.105,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.105,K05,1,1,effect,effect > regulator
+0.0,0.7,0.11,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.11,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.11,K05,0,0,effect,effect
+0.25,0.7,0.11,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.11,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.11,K05,0,0,effect,effect
+0.5,0.7,0.11,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.11,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.11,K05,0,0,effect,effect
+0.75,0.7,0.11,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.11,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.11,K05,1,1,effect,effect > regulator
+0.0,0.7,0.115,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.115,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.115,K05,0,0,effect,effect
+0.25,0.7,0.115,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.115,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.115,K05,0,0,effect,effect
+0.5,0.7,0.115,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.115,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.115,K05,0,0,effect,effect
+0.75,0.7,0.115,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.115,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.115,K05,1,1,effect,effect > regulator
+0.0,0.7,0.12,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.12,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.12,K05,0,0,effect,effect
+0.25,0.7,0.12,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.12,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.12,K05,0,0,effect,effect
+0.5,0.7,0.12,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.12,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.12,K05,0,0,effect,effect
+0.75,0.7,0.12,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.12,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.12,K05,1,1,effect,effect > regulator
+0.0,0.7,0.125,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.125,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.125,K05,0,0,effect,effect
+0.25,0.7,0.125,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.125,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.125,K05,0,0,effect,effect
+0.5,0.7,0.125,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.125,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.125,K05,0,0,effect,effect
+0.75,0.7,0.125,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.125,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.125,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.13,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.13,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.13,K05,0,0,effect,effect
+0.25,0.7,0.13,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.13,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.13,K05,0,0,effect,effect
+0.5,0.7,0.13,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.13,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.13,K05,0,0,effect,effect
+0.75,0.7,0.13,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.13,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.13,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.135,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.135,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.135,K05,0,0,effect,effect
+0.25,0.7,0.135,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.135,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.135,K05,0,0,effect,effect
+0.5,0.7,0.135,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.135,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.135,K05,0,0,effect,effect
+0.75,0.7,0.135,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.135,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.135,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.14,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.14,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.14,K05,0,0,effect,effect
+0.25,0.7,0.14,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.14,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.14,K05,0,0,effect,effect
+0.5,0.7,0.14,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.14,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.14,K05,0,0,effect,effect
+0.75,0.7,0.14,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.14,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.14,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.145,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.145,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.145,K05,0,0,effect,effect
+0.25,0.7,0.145,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.145,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.145,K05,0,0,effect,effect
+0.5,0.7,0.145,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.145,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.145,K05,0,0,effect,effect
+0.75,0.7,0.145,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.145,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.145,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.15,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.15,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.15,K05,0,0,effect,effect
+0.25,0.7,0.15,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.15,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.15,K05,0,0,effect,effect
+0.5,0.7,0.15,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.15,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.15,K05,0,0,effect,effect
+0.75,0.7,0.15,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.15,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.15,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.155,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.155,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.155,K05,0,0,effect,effect
+0.25,0.7,0.155,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.155,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.155,K05,0,0,effect,effect
+0.5,0.7,0.155,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.155,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.155,K05,0,0,effect,effect
+0.75,0.7,0.155,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.155,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.155,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.16,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.16,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.16,K05,0,0,effect,effect
+0.25,0.7,0.16,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.16,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.16,K05,0,0,effect,effect
+0.5,0.7,0.16,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.16,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.16,K05,0,0,effect,effect
+0.75,0.7,0.16,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.16,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.16,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.165,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.165,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.165,K05,0,0,effect,effect
+0.25,0.7,0.165,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.165,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.165,K05,0,0,effect,effect
+0.5,0.7,0.165,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.165,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.165,K05,0,0,effect,effect
+0.75,0.7,0.165,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.165,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.165,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.17,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.17,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.17,K05,0,0,effect,effect
+0.25,0.7,0.17,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.17,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.17,K05,0,0,effect,effect
+0.5,0.7,0.17,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.17,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.17,K05,1,1,effect,effect > regulator
+0.75,0.7,0.17,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.17,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.17,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.17500000000000002,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.17500000000000002,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.17500000000000002,K05,0,0,effect,effect
+0.25,0.7,0.17500000000000002,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.17500000000000002,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.17500000000000002,K05,0,0,effect,effect
+0.5,0.7,0.17500000000000002,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.17500000000000002,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.17500000000000002,K05,1,1,effect,effect > regulator
+0.75,0.7,0.17500000000000002,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.17500000000000002,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.17500000000000002,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.18,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.18,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.18,K05,0,0,effect,effect
+0.25,0.7,0.18,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.18,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.18,K05,0,0,effect,effect
+0.5,0.7,0.18,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.18,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.18,K05,1,1,effect,effect > regulator
+0.75,0.7,0.18,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.18,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.18,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.185,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.185,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.185,K05,0,0,effect,effect
+0.25,0.7,0.185,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.185,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.185,K05,0,0,effect,effect
+0.5,0.7,0.185,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.185,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.185,K05,1,1,effect,effect > regulator
+0.75,0.7,0.185,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.185,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.185,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.19,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.19,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.19,K05,0,0,effect,effect
+0.25,0.7,0.19,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.19,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.19,K05,0,0,effect,effect
+0.5,0.7,0.19,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.19,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.19,K05,1,1,effect,effect > regulator
+0.75,0.7,0.19,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.19,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.19,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.195,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.195,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.195,K05,0,0,effect,effect
+0.25,0.7,0.195,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.195,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.195,K05,0,0,effect,effect
+0.5,0.7,0.195,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.195,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.195,K05,1,1,effect,effect > regulator
+0.75,0.7,0.195,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.195,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.195,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.2,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.2,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.2,K05,0,0,effect,effect
+0.25,0.7,0.2,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.2,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.2,K05,0,0,effect,effect
+0.5,0.7,0.2,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.2,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.2,K05,1,1,effect,effect > regulator
+0.75,0.7,0.2,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.2,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.2,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.20500000000000002,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.20500000000000002,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.20500000000000002,K05,0,0,effect,effect
+0.25,0.7,0.20500000000000002,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.20500000000000002,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.20500000000000002,K05,0,0,effect,effect
+0.5,0.7,0.20500000000000002,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.20500000000000002,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.20500000000000002,K05,1,1,effect,effect > regulator
+0.75,0.7,0.20500000000000002,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.20500000000000002,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.20500000000000002,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.21,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.21,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.21,K05,0,0,effect,effect
+0.25,0.7,0.21,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.21,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.21,K05,0,0,effect,effect
+0.5,0.7,0.21,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.21,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.21,K05,1,1,effect,effect > regulator
+0.75,0.7,0.21,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.21,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.21,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.215,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.215,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.215,K05,0,0,effect,effect
+0.25,0.7,0.215,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.215,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.215,K05,0,0,effect,effect
+0.5,0.7,0.215,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.215,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.215,K05,1,1,effect,effect > regulator
+0.75,0.7,0.215,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.215,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.215,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.22,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.22,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.22,K05,0,0,effect,effect
+0.25,0.7,0.22,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.22,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.22,K05,0,0,effect,effect
+0.5,0.7,0.22,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.22,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.22,K05,1,0,effect > regulator,effect > regulator
+0.75,0.7,0.22,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.22,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.22,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.225,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.225,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.225,K05,0,0,effect,effect
+0.25,0.7,0.225,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.225,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.225,K05,0,0,effect,effect
+0.5,0.7,0.225,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.225,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.225,K05,1,0,effect > regulator,effect > regulator
+0.75,0.7,0.225,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.225,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.225,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.23,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.23,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.23,K05,0,0,effect,effect
+0.25,0.7,0.23,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.23,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.23,K05,0,0,effect,effect
+0.5,0.7,0.23,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.23,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.23,K05,1,0,effect > regulator,effect > regulator
+0.75,0.7,0.23,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.23,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.23,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.23500000000000001,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.23500000000000001,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.23500000000000001,K05,0,0,effect,effect
+0.25,0.7,0.23500000000000001,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.23500000000000001,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.23500000000000001,K05,1,1,effect,effect > regulator
+0.5,0.7,0.23500000000000001,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.23500000000000001,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.23500000000000001,K05,1,0,effect > regulator,effect > regulator
+0.75,0.7,0.23500000000000001,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.23500000000000001,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.23500000000000001,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.24,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.24,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.24,K05,0,0,effect,effect
+0.25,0.7,0.24,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.24,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.24,K05,1,1,effect,effect > regulator
+0.5,0.7,0.24,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.24,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.24,K05,1,0,effect > regulator,effect > regulator
+0.75,0.7,0.24,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.24,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.24,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.245,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.245,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.245,K05,0,0,effect,effect
+0.25,0.7,0.245,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.245,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.245,K05,1,1,effect,effect > regulator
+0.5,0.7,0.245,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.245,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.245,K05,1,0,effect > regulator,effect > regulator
+0.75,0.7,0.245,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.245,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.245,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.25,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.25,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.25,K05,0,0,effect,effect
+0.25,0.7,0.25,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.25,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.25,K05,1,1,effect,effect > regulator
+0.5,0.7,0.25,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.25,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.25,K05,1,0,effect > regulator,effect > regulator
+0.75,0.7,0.25,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.25,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.25,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.255,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.255,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.255,K05,0,0,effect,effect
+0.25,0.7,0.255,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.255,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.255,K05,1,1,effect,effect > regulator
+0.5,0.7,0.255,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.255,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.255,K05,1,0,effect > regulator,effect > regulator
+0.75,0.7,0.255,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.255,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.255,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.26,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.26,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.26,K05,0,0,effect,effect
+0.25,0.7,0.26,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.26,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.26,K05,1,1,effect,effect > regulator
+0.5,0.7,0.26,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.26,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.26,K05,1,0,effect > regulator,effect > regulator
+0.75,0.7,0.26,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.26,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.26,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.265,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.265,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.265,K05,0,0,effect,effect
+0.25,0.7,0.265,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.265,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.265,K05,1,1,effect,effect > regulator
+0.5,0.7,0.265,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.265,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.265,K05,1,0,effect > regulator,effect > regulator
+0.75,0.7,0.265,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.265,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.265,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.27,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.27,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.27,K05,0,0,effect,effect
+0.25,0.7,0.27,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.27,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.27,K05,1,1,effect,effect > regulator
+0.5,0.7,0.27,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.27,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.27,K05,1,0,effect > regulator,effect > regulator
+0.75,0.7,0.27,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.27,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.27,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.275,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.275,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.275,K05,0,0,effect,effect
+0.25,0.7,0.275,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.275,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.275,K05,1,1,effect,effect > regulator
+0.5,0.7,0.275,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.275,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.275,K05,1,0,effect > regulator,effect > regulator
+0.75,0.7,0.275,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.275,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.275,K05,1,0,effect > regulator,effect > regulator
+0.0,0.7,0.28,input,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.28,K3,1,1,effect > A|regulator,effect > regulator
+0.0,0.7,0.28,K05,0,0,effect,effect
+0.25,0.7,0.28,input,1,0,effect > regulator > A,effect > regulator > A
+0.25,0.7,0.28,K3,1,1,effect > regulator > A,effect > regulator
+0.25,0.7,0.28,K05,1,0,effect > regulator,effect > regulator
+0.5,0.7,0.28,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.28,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,0.7,0.28,K05,1,0,effect > regulator,effect > regulator
+0.75,0.7,0.28,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.28,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,0.7,0.28,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.0,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.0,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.0,K05,0,0,effect,effect
+0.25,1.0,0.0,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.0,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.0,K05,0,0,effect,effect
+0.5,1.0,0.0,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.0,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.0,K05,1,1,effect,effect > regulator
+0.75,1.0,0.0,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.0,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.0,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.005,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.005,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.005,K05,0,0,effect,effect
+0.25,1.0,0.005,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.005,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.005,K05,0,0,effect,effect
+0.5,1.0,0.005,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.005,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.005,K05,1,1,effect,effect > regulator
+0.75,1.0,0.005,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.005,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.005,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.01,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.01,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.01,K05,0,0,effect,effect
+0.25,1.0,0.01,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.01,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.01,K05,0,0,effect,effect
+0.5,1.0,0.01,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.01,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.01,K05,1,1,effect,effect > regulator
+0.75,1.0,0.01,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.01,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.01,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.015,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.015,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.015,K05,0,0,effect,effect
+0.25,1.0,0.015,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.015,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.015,K05,0,0,effect,effect
+0.5,1.0,0.015,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.015,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.015,K05,1,1,effect,effect > regulator
+0.75,1.0,0.015,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.015,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.015,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.02,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.02,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.02,K05,0,0,effect,effect
+0.25,1.0,0.02,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.02,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.02,K05,0,0,effect,effect
+0.5,1.0,0.02,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.02,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.02,K05,1,1,effect,effect > regulator
+0.75,1.0,0.02,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.02,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.02,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.025,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.025,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.025,K05,0,0,effect,effect
+0.25,1.0,0.025,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.025,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.025,K05,0,0,effect,effect
+0.5,1.0,0.025,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.025,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.025,K05,1,1,effect,effect > regulator
+0.75,1.0,0.025,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.025,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.025,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.03,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.03,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.03,K05,0,0,effect,effect
+0.25,1.0,0.03,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.03,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.03,K05,0,0,effect,effect
+0.5,1.0,0.03,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.03,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.03,K05,1,1,effect,effect > regulator
+0.75,1.0,0.03,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.03,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.03,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.035,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.035,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.035,K05,0,0,effect,effect
+0.25,1.0,0.035,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.035,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.035,K05,0,0,effect,effect
+0.5,1.0,0.035,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.035,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.035,K05,1,1,effect,effect > regulator
+0.75,1.0,0.035,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.035,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.035,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.04,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.04,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.04,K05,0,0,effect,effect
+0.25,1.0,0.04,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.04,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.04,K05,0,0,effect,effect
+0.5,1.0,0.04,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.04,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.04,K05,1,1,effect,effect > regulator
+0.75,1.0,0.04,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.04,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.04,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.045,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.045,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.045,K05,0,0,effect,effect
+0.25,1.0,0.045,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.045,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.045,K05,0,0,effect,effect
+0.5,1.0,0.045,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.045,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.045,K05,1,1,effect,effect > regulator
+0.75,1.0,0.045,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.045,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.045,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.05,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.05,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.05,K05,0,0,effect,effect
+0.25,1.0,0.05,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.05,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.05,K05,0,0,effect,effect
+0.5,1.0,0.05,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.05,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.05,K05,1,1,effect,effect > regulator
+0.75,1.0,0.05,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.05,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.05,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.055,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.055,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.055,K05,0,0,effect,effect
+0.25,1.0,0.055,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.055,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.055,K05,0,0,effect,effect
+0.5,1.0,0.055,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.055,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.055,K05,1,1,effect,effect > regulator
+0.75,1.0,0.055,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.055,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.055,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.06,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.06,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.06,K05,0,0,effect,effect
+0.25,1.0,0.06,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.06,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.06,K05,0,0,effect,effect
+0.5,1.0,0.06,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.06,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.06,K05,1,1,effect,effect > regulator
+0.75,1.0,0.06,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.06,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.06,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.065,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.065,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.065,K05,0,0,effect,effect
+0.25,1.0,0.065,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.065,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.065,K05,0,0,effect,effect
+0.5,1.0,0.065,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.065,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.065,K05,1,1,effect,effect > regulator
+0.75,1.0,0.065,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.065,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.065,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.07,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.07,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.07,K05,0,0,effect,effect
+0.25,1.0,0.07,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.07,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.07,K05,0,0,effect,effect
+0.5,1.0,0.07,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.07,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.07,K05,1,1,effect,effect > regulator
+0.75,1.0,0.07,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.07,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.07,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.075,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.075,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.075,K05,0,0,effect,effect
+0.25,1.0,0.075,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.075,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.075,K05,0,0,effect,effect
+0.5,1.0,0.075,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.075,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.075,K05,1,1,effect,effect > regulator
+0.75,1.0,0.075,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.075,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.075,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.08,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.08,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.08,K05,0,0,effect,effect
+0.25,1.0,0.08,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.08,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.08,K05,0,0,effect,effect
+0.5,1.0,0.08,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.08,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.08,K05,1,1,effect,effect > regulator
+0.75,1.0,0.08,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.08,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.08,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.085,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.085,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.085,K05,0,0,effect,effect
+0.25,1.0,0.085,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.085,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.085,K05,0,0,effect,effect
+0.5,1.0,0.085,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.085,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.085,K05,1,1,effect,effect > regulator
+0.75,1.0,0.085,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.085,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.085,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.09,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.09,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.09,K05,0,0,effect,effect
+0.25,1.0,0.09,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.09,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.09,K05,0,0,effect,effect
+0.5,1.0,0.09,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.09,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.09,K05,1,1,effect,effect > regulator
+0.75,1.0,0.09,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.09,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.09,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.095,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.095,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.095,K05,0,0,effect,effect
+0.25,1.0,0.095,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.095,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.095,K05,0,0,effect,effect
+0.5,1.0,0.095,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.095,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.095,K05,1,1,effect,effect > regulator
+0.75,1.0,0.095,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.095,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.095,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.1,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.1,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.1,K05,0,0,effect,effect
+0.25,1.0,0.1,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.1,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.1,K05,0,0,effect,effect
+0.5,1.0,0.1,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.1,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.1,K05,1,1,effect,effect > regulator
+0.75,1.0,0.1,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.1,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.1,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.105,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.105,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.105,K05,0,0,effect,effect
+0.25,1.0,0.105,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.105,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.105,K05,1,1,effect,effect > regulator
+0.5,1.0,0.105,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.105,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.105,K05,1,1,effect,effect > regulator
+0.75,1.0,0.105,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.105,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.105,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.11,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.11,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.11,K05,0,0,effect,effect
+0.25,1.0,0.11,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.11,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.11,K05,1,1,effect,effect > regulator
+0.5,1.0,0.11,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.11,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.11,K05,1,1,effect,effect > regulator
+0.75,1.0,0.11,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.11,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.11,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.115,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.115,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.115,K05,0,0,effect,effect
+0.25,1.0,0.115,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.115,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.115,K05,1,1,effect,effect > regulator
+0.5,1.0,0.115,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.115,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.115,K05,1,1,effect,effect > regulator
+0.75,1.0,0.115,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.115,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.115,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.12,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.12,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.12,K05,0,0,effect,effect
+0.25,1.0,0.12,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.12,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.12,K05,1,1,effect,effect > regulator
+0.5,1.0,0.12,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.12,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.12,K05,1,1,effect,effect > regulator
+0.75,1.0,0.12,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.12,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.12,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.125,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.125,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.125,K05,0,0,effect,effect
+0.25,1.0,0.125,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.125,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.125,K05,1,1,effect,effect > regulator
+0.5,1.0,0.125,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.125,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.125,K05,1,1,effect,effect > regulator
+0.75,1.0,0.125,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.125,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.125,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.13,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.13,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.13,K05,0,0,effect,effect
+0.25,1.0,0.13,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.13,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.13,K05,1,1,effect,effect > regulator
+0.5,1.0,0.13,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.13,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.13,K05,1,1,effect,effect > regulator
+0.75,1.0,0.13,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.13,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.13,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.135,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.135,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.135,K05,0,0,effect,effect
+0.25,1.0,0.135,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.135,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.135,K05,1,1,effect,effect > regulator
+0.5,1.0,0.135,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.135,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.135,K05,1,1,effect,effect > regulator
+0.75,1.0,0.135,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.135,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.135,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.14,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.14,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.14,K05,0,0,effect,effect
+0.25,1.0,0.14,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.14,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.14,K05,1,1,effect,effect > regulator
+0.5,1.0,0.14,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.14,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.14,K05,1,1,effect,effect > regulator
+0.75,1.0,0.14,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.14,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.14,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.145,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.145,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.145,K05,0,0,effect,effect
+0.25,1.0,0.145,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.145,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.145,K05,1,1,effect,effect > regulator
+0.5,1.0,0.145,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.145,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.145,K05,1,1,effect,effect > regulator
+0.75,1.0,0.145,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.145,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.145,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.15,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.15,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.15,K05,0,0,effect,effect
+0.25,1.0,0.15,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.15,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.15,K05,1,1,effect,effect > regulator
+0.5,1.0,0.15,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.15,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.15,K05,1,1,effect,effect > regulator
+0.75,1.0,0.15,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.15,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.15,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.155,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.155,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.155,K05,0,0,effect,effect
+0.25,1.0,0.155,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.155,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.155,K05,1,1,effect,effect > regulator
+0.5,1.0,0.155,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.155,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.155,K05,1,1,effect,effect > regulator
+0.75,1.0,0.155,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.155,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.155,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.16,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.16,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.16,K05,0,0,effect,effect
+0.25,1.0,0.16,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.16,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.16,K05,1,1,effect,effect > regulator
+0.5,1.0,0.16,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.16,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.16,K05,1,1,effect,effect > regulator
+0.75,1.0,0.16,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.16,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.16,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.165,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.165,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.165,K05,0,0,effect,effect
+0.25,1.0,0.165,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.165,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.165,K05,1,1,effect,effect > regulator
+0.5,1.0,0.165,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.165,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.165,K05,1,1,effect,effect > regulator
+0.75,1.0,0.165,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.165,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.165,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.17,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.17,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.17,K05,0,0,effect,effect
+0.25,1.0,0.17,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.17,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.17,K05,1,1,effect,effect > regulator
+0.5,1.0,0.17,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.17,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.17,K05,1,1,effect,effect > regulator
+0.75,1.0,0.17,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.17,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.17,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.17500000000000002,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.17500000000000002,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.17500000000000002,K05,0,0,effect,effect
+0.25,1.0,0.17500000000000002,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.17500000000000002,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.17500000000000002,K05,1,1,effect,effect > regulator
+0.5,1.0,0.17500000000000002,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.17500000000000002,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.17500000000000002,K05,1,0,effect > regulator,effect > regulator
+0.75,1.0,0.17500000000000002,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.17500000000000002,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.17500000000000002,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.18,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.18,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.18,K05,1,1,effect,effect > regulator
+0.25,1.0,0.18,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.18,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.18,K05,1,1,effect,effect > regulator
+0.5,1.0,0.18,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.18,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.18,K05,1,0,effect > regulator,effect > regulator
+0.75,1.0,0.18,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.18,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.18,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.185,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.185,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.185,K05,1,1,effect,effect > regulator
+0.25,1.0,0.185,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.185,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.185,K05,1,1,effect,effect > regulator
+0.5,1.0,0.185,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.185,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.185,K05,1,0,effect > regulator,effect > regulator
+0.75,1.0,0.185,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.185,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.185,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.19,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.19,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.19,K05,1,1,effect,effect > regulator
+0.25,1.0,0.19,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.19,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.19,K05,1,1,effect,effect > regulator
+0.5,1.0,0.19,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.19,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.19,K05,1,0,effect > regulator,effect > regulator
+0.75,1.0,0.19,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.19,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.19,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.195,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.195,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.195,K05,1,1,effect,effect > regulator
+0.25,1.0,0.195,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.195,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.195,K05,1,1,effect,effect > regulator
+0.5,1.0,0.195,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.195,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.195,K05,1,0,effect > regulator,effect > regulator
+0.75,1.0,0.195,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.195,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.195,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.2,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.2,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.2,K05,1,1,effect,effect > regulator
+0.25,1.0,0.2,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.2,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.2,K05,1,1,effect,effect > regulator
+0.5,1.0,0.2,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.2,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.2,K05,1,0,effect > regulator,effect > regulator
+0.75,1.0,0.2,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.2,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.2,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.20500000000000002,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.20500000000000002,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.20500000000000002,K05,1,1,effect,effect > regulator
+0.25,1.0,0.20500000000000002,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.20500000000000002,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.20500000000000002,K05,1,1,effect,effect > regulator
+0.5,1.0,0.20500000000000002,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.20500000000000002,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.20500000000000002,K05,1,0,effect > regulator,effect > regulator
+0.75,1.0,0.20500000000000002,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.20500000000000002,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.20500000000000002,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.21,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.21,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.21,K05,1,1,effect,effect > regulator
+0.25,1.0,0.21,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.21,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.21,K05,1,1,effect,effect > regulator
+0.5,1.0,0.21,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.21,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.21,K05,1,0,effect > regulator,effect > regulator
+0.75,1.0,0.21,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.21,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.21,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.215,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.215,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.215,K05,1,1,effect,effect > regulator
+0.25,1.0,0.215,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.215,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.215,K05,1,1,effect,effect > regulator
+0.5,1.0,0.215,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.215,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.215,K05,1,0,effect > regulator,effect > regulator
+0.75,1.0,0.215,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.215,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.215,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.22,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.22,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.22,K05,1,1,effect,effect > regulator
+0.25,1.0,0.22,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.22,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.22,K05,1,1,effect,effect > regulator
+0.5,1.0,0.22,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.22,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.22,K05,1,0,effect > regulator,effect > regulator
+0.75,1.0,0.22,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.22,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.22,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.225,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.225,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.225,K05,1,1,effect,effect > regulator
+0.25,1.0,0.225,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.225,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.225,K05,1,1,effect,effect > regulator
+0.5,1.0,0.225,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.225,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.225,K05,1,0,effect > regulator,effect > regulator
+0.75,1.0,0.225,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.225,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.225,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.23,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.23,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.23,K05,1,1,effect,effect > regulator
+0.25,1.0,0.23,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.23,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.23,K05,1,1,effect,effect > regulator
+0.5,1.0,0.23,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.23,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.23,K05,1,0,effect > regulator,effect > regulator
+0.75,1.0,0.23,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.23,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.23,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.23500000000000001,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.23500000000000001,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.23500000000000001,K05,1,1,effect,effect > regulator
+0.25,1.0,0.23500000000000001,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.23500000000000001,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.23500000000000001,K05,1,1,effect,effect > regulator
+0.5,1.0,0.23500000000000001,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.23500000000000001,K3,1,1,effect > regulator > A,effect > regulator
+0.5,1.0,0.23500000000000001,K05,1,0,effect > regulator,effect > regulator
+0.75,1.0,0.23500000000000001,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.23500000000000001,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.23500000000000001,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.24,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.24,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.24,K05,1,1,effect,effect > regulator
+0.25,1.0,0.24,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.24,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.24,K05,1,1,effect,effect > regulator
+0.5,1.0,0.24,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.24,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.24,K05,1,0,effect > regulator,effect > regulator
+0.75,1.0,0.24,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.24,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.24,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.245,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.245,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.245,K05,1,1,effect,effect > regulator
+0.25,1.0,0.245,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.245,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.245,K05,1,1,effect,effect > regulator
+0.5,1.0,0.245,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.245,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.245,K05,1,0,effect > regulator,effect > regulator
+0.75,1.0,0.245,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.245,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.245,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.25,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.25,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.25,K05,1,1,effect,effect > regulator
+0.25,1.0,0.25,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.25,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.25,K05,1,0,effect > regulator,effect > regulator
+0.5,1.0,0.25,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.25,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.25,K05,1,0,effect > regulator,effect > regulator
+0.75,1.0,0.25,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.25,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.25,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.255,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.255,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.255,K05,1,1,effect,effect > regulator
+0.25,1.0,0.255,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.255,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.255,K05,1,0,effect > regulator,effect > regulator
+0.5,1.0,0.255,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.255,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.255,K05,1,0,effect > regulator,effect > regulator
+0.75,1.0,0.255,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.255,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.255,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.26,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.26,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.26,K05,1,1,effect,effect > regulator
+0.25,1.0,0.26,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.26,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.26,K05,1,0,effect > regulator,effect > regulator
+0.5,1.0,0.26,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.26,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.26,K05,1,0,effect > regulator,effect > regulator
+0.75,1.0,0.26,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.26,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.26,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.265,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.265,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.265,K05,1,1,effect,effect > regulator
+0.25,1.0,0.265,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.265,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.265,K05,1,0,effect > regulator,effect > regulator
+0.5,1.0,0.265,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.265,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.265,K05,1,0,effect > regulator,effect > regulator
+0.75,1.0,0.265,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.265,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.265,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.27,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.27,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.27,K05,1,1,effect,effect > regulator
+0.25,1.0,0.27,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.27,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.27,K05,1,0,effect > regulator,effect > regulator
+0.5,1.0,0.27,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.27,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.27,K05,1,0,effect > regulator,effect > regulator
+0.75,1.0,0.27,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.27,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.27,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.275,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.275,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.275,K05,1,1,effect,effect > regulator
+0.25,1.0,0.275,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.275,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.275,K05,1,0,effect > regulator,effect > regulator
+0.5,1.0,0.275,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.275,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.275,K05,1,0,effect > regulator,effect > regulator
+0.75,1.0,0.275,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.275,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.275,K05,1,0,effect > regulator,effect > regulator
+0.0,1.0,0.28,input,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.28,K3,1,1,effect > A|regulator,effect > regulator
+0.0,1.0,0.28,K05,1,1,effect,effect > regulator
+0.25,1.0,0.28,input,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.28,K3,1,1,effect > regulator > A,effect > regulator
+0.25,1.0,0.28,K05,1,0,effect > regulator,effect > regulator
+0.5,1.0,0.28,input,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.28,K3,1,0,effect > regulator > A,effect > regulator > A
+0.5,1.0,0.28,K05,1,0,effect > regulator,effect > regulator
+0.75,1.0,0.28,input,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.28,K3,1,0,effect > regulator > A,effect > regulator > A
+0.75,1.0,0.28,K05,1,0,effect > regulator,effect > regulator

@@ -1,0 +1,43 @@
+key,group,role,component,dose,dose_unit,dose_text,src_line
+cnki:Yan2017_TaorenDahuang_RSM,对照,정상,,,,,314
+cnki:Yan2017_TaorenDahuang_RSM,模型,모델,,,,,318
+cnki:Yan2017_TaorenDahuang_RSM,PS (0.5),투여,桃仁(PS),0.08,g·kg-1,1:0 总生药量为临床等效量0.5倍,140
+cnki:Yan2017_TaorenDahuang_RSM,PS (1),투여,桃仁(PS),0.16,g·kg-1,1:0 总生药量为临床等效量1倍,141
+cnki:Yan2017_TaorenDahuang_RSM,PS (2),투여,桃仁(PS),0.32,g·kg-1,1:0 总生药量为临床等效量2倍,142
+cnki:Yan2017_TaorenDahuang_RSM,PS (4),투여,桃仁(PS),0.64,g·kg-1,1:0 总生药量为临床等效量4倍,143
+cnki:Yan2017_TaorenDahuang_RSM,PS (6),투여,桃仁(PS),0.96,g·kg-1,1:0 总生药量为临床等效量6倍,144
+cnki:Yan2017_TaorenDahuang_RSM,PS (10),투여,桃仁(PS),1.60,g·kg-1,1:0 总生药量为临床等效量10倍,145
+cnki:Yan2017_TaorenDahuang_RSM,RRR (0.5),투여,大黄(RRR),0.08,g·kg-1,0:1 总生药量为临床等效量0.5倍,146
+cnki:Yan2017_TaorenDahuang_RSM,RRR (1),투여,大黄(RRR),0.16,g·kg-1,0:1 总生药量为临床等效量1倍,147
+cnki:Yan2017_TaorenDahuang_RSM,RRR (2),투여,大黄(RRR),0.32,g·kg-1,0:1 总生药量为临床等效量2倍,148
+cnki:Yan2017_TaorenDahuang_RSM,RRR (4),투여,大黄(RRR),0.64,g·kg-1,0:1 总生药量为临床等效量4倍,149
+cnki:Yan2017_TaorenDahuang_RSM,RRR (6),투여,大黄(RRR),0.96,g·kg-1,0:1 总生药量为临床等效量6倍,150
+cnki:Yan2017_TaorenDahuang_RSM,RRR (10),투여,大黄(RRR),1.60,g·kg-1,0:1 总生药量为临床等效量10倍,151
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (1:5, 1)",투여,桃仁(PS),,g·kg-1,配比1:5 总量0.08g/kg(1倍),152
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (1:5, 1)",투여,大黄(RRR),,g·kg-1,配比1:5 总量0.08g/kg(1倍),152
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (1:5, 6)",투여,桃仁(PS),,g·kg-1,配比1:5 总量0.96g/kg(6倍),197
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (1:5, 6)",투여,大黄(RRR),,g·kg-1,配比1:5 总量0.96g/kg(6倍),197
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (2:5, 2)",투여,桃仁(PS),,g·kg-1,配比2:5 总量0.32g/kg(2倍),198
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (2:5, 2)",투여,大黄(RRR),,g·kg-1,配比2:5 总量0.32g/kg(2倍),198
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (2:5, 7)",투여,桃仁(PS),,g·kg-1,配比2:5 总量1.12g/kg(7倍),199
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (2:5, 7)",투여,大黄(RRR),,g·kg-1,配比2:5 总量1.12g/kg(7倍),199
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (2:3, 3)",투여,桃仁(PS),,g·kg-1,配比2:3 总量0.48g/kg(3倍),200
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (2:3, 3)",투여,大黄(RRR),,g·kg-1,配比2:3 总量0.48g/kg(3倍),200
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (2:3, 8)",투여,桃仁(PS),,g·kg-1,配比2:3 总量1.28g/kg(8倍),201
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (2:3, 8)",투여,大黄(RRR),,g·kg-1,配比2:3 总量1.28g/kg(8倍),201
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (1:1, 4)",투여,桃仁(PS),,g·kg-1,配比1:1 总量0.64g/kg(4倍),202
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (1:1, 4)",투여,大黄(RRR),,g·kg-1,配比1:1 总量0.64g/kg(4倍),202
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (1:1, 9)",투여,桃仁(PS),,g·kg-1,配比1:1 总量1.44g/kg(9倍),203
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (1:1, 9)",투여,大黄(RRR),,g·kg-1,配比1:1 总量1.44g/kg(9倍),203
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (3:2, 4)",투여,桃仁(PS),,g·kg-1,配比3:2 总量0.64g/kg(4倍),204
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (3:2, 4)",투여,大黄(RRR),,g·kg-1,配比3:2 总量0.64g/kg(4倍),204
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (3:2, 8)",투여,桃仁(PS),,g·kg-1,配比3:2 总量1.28g/kg(8倍),205
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (3:2, 8)",투여,大黄(RRR),,g·kg-1,配比3:2 总量1.28g/kg(8倍),205
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (5:2, 4)",투여,桃仁(PS),,g·kg-1,配比5:2 总量0.64g/kg(4倍),206
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (5:2, 4)",투여,大黄(RRR),,g·kg-1,配比5:2 总量0.64g/kg(4倍),206
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (5:2, 10)",투여,桃仁(PS),,g·kg-1,配比5:2 总量1.60g/kg(10倍),207
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (5:2, 10)",투여,大黄(RRR),,g·kg-1,配比5:2 总量1.60g/kg(10倍),207
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (5:1, 5)",투여,桃仁(PS),,g·kg-1,配比5:1 总量0.80g/kg(5倍),208
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (5:1, 5)",투여,大黄(RRR),,g·kg-1,配比5:1 总量0.80g/kg(5倍),208
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (5:1, 12)",투여,桃仁(PS),,g·kg-1,配比5:1 总量1.92g/kg(12倍),209
+cnki:Yan2017_TaorenDahuang_RSM,"PS-RRR (5:1, 12)",투여,大黄(RRR),,g·kg-1,配比5:1 总量1.92g/kg(12倍),209

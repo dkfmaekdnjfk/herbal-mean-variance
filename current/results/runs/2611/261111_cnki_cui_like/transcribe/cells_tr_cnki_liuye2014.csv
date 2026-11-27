@@ -1,0 +1,85 @@
+key,table,group,endpoint,unit,mean,disp,n,sig,layer,src_line
+cnki:LiuYe2014_HuangqiGegen_thesis,表1,正常组,造模前血糖,mmol·L-1,8.81,1.17,11,,효능,730
+cnki:LiuYe2014_HuangqiGegen_thesis,表1,正常组,治疗30d血糖,mmol·L-1,6.14,0.60,11,▲,효능,746
+cnki:LiuYe2014_HuangqiGegen_thesis,表1,模型组,造模前血糖,mmol·L-1,8.35,1.08,15,,효능,732
+cnki:LiuYe2014_HuangqiGegen_thesis,表1,模型组,治疗30d血糖,mmol·L-1,28.38,2.46,11,,효능,747
+cnki:LiuYe2014_HuangqiGegen_thesis,表1,中药对照组,造模前血糖,mmol·L-1,8.40,1.13,15,,효능,735
+cnki:LiuYe2014_HuangqiGegen_thesis,表1,中药对照组,治疗30d血糖,mmol·L-1,26.49,4.29,11,,효능,748
+cnki:LiuYe2014_HuangqiGegen_thesis,表1,黄芪组,造模前血糖,mmol·L-1,8.46,1.01,15,,효능,738
+cnki:LiuYe2014_HuangqiGegen_thesis,表1,黄芪组,治疗30d血糖,mmol·L-1,21.84,4.63,11,▲,효능,749
+cnki:LiuYe2014_HuangqiGegen_thesis,表1,葛根组,造模前血糖,mmol·L-1,8.28,1.16,15,,효능,741
+cnki:LiuYe2014_HuangqiGegen_thesis,表1,葛根组,治疗30d血糖,mmol·L-1,16.97,7.04,11,▲△,효능,750
+cnki:LiuYe2014_HuangqiGegen_thesis,表1,黄芪葛根汤组,造模前血糖,mmol·L-1,8.57,1.05,15,,효능,744
+cnki:LiuYe2014_HuangqiGegen_thesis,表1,黄芪葛根汤组,治疗30d血糖,mmol·L-1,16.16,4.25,11,▲△,효능,751
+cnki:LiuYe2014_HuangqiGegen_thesis,表2,正常组,CHO,mmol·L-1,1.23,0.16,11,▲,효능,769
+cnki:LiuYe2014_HuangqiGegen_thesis,表2,正常组,TG,mmol·L-1,0.48,0.11,11,▲,효능,786
+cnki:LiuYe2014_HuangqiGegen_thesis,表2,模型组,CHO,mmol·L-1,1.55,0.08,11,,효능,771
+cnki:LiuYe2014_HuangqiGegen_thesis,表2,模型组,TG,mmol·L-1,1.09,0.14,11,,효능,787
+cnki:LiuYe2014_HuangqiGegen_thesis,表2,中药对照组,CHO,mmol·L-1,1.22,0.19,11,▲,효능,774
+cnki:LiuYe2014_HuangqiGegen_thesis,表2,中药对照组,TG,mmol·L-1,0.59,0.36,11,▲,효능,788
+cnki:LiuYe2014_HuangqiGegen_thesis,表2,黄芪组,CHO,mmol·L-1,1.25,0.26,11,▲,효능,777
+cnki:LiuYe2014_HuangqiGegen_thesis,表2,黄芪组,TG,mmol·L-1,0.58,0.21,11,▲,효능,789
+cnki:LiuYe2014_HuangqiGegen_thesis,表2,葛根组,CHO,mmol·L-1,1.21,0.21,11,▲,효능,780
+cnki:LiuYe2014_HuangqiGegen_thesis,表2,葛根组,TG,mmol·L-1,0.57,0.23,11,▲,효능,790
+cnki:LiuYe2014_HuangqiGegen_thesis,表2,黄芪葛根汤组,CHO,mmol·L-1,1.19,0.21,11,▲,효능,783
+cnki:LiuYe2014_HuangqiGegen_thesis,表2,黄芪葛根汤组,TG,mmol·L-1,0.55,0.33,11,,효능,791
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,正常组,ADPN,μg·L-1,9.40,2.85,11,▲,효능,839
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,正常组,GLUT4,μg·L-1,9.22,0.21,11,▲,효능,840
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,正常组,INS,μg·L-1,9.84,0.74,11,▲,효능,841
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,正常组,LEP,μg·L-1,9.24,0.54,11,▲,효능,864
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,模型组,ADPN,μg·L-1,7.11,1.92,11,,효능,847
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,模型组,GLUT4,μg·L-1,6.14,0.22,11,,효능,848
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,模型组,INS,μg·L-1,7.37,1.02,11,,효능,849
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,模型组,LEP,μg·L-1,6.41,0.08,11,,효능,865
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,中药对照组,ADPN,μg·L-1,7.18,1.96,11,,효능,850
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,中药对照组,GLUT4,μg·L-1,6.23,0.24,11,,효능,851
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,中药对照组,INS,μg·L-1,7.73,0.87,11,,효능,852
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,中药对照组,LEP,μg·L-1,6.78,0.24,11,,효능,866
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,黄芪组,ADPN,μg·L-1,8.30,2.24,11,,효능,853
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,黄芪组,GLUT4,μg·L-1,8.82,0.33,11,▲,효능,854
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,黄芪组,INS,μg·L-1,9.30,0.81,11,▲,효능,855
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,黄芪组,LEP,μg·L-1,8.50,0.10,11,▲,효능,867
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,葛根组,ADPN,μg·L-1,7.82,1.79,11,,효능,856
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,葛根组,GLUT4,μg·L-1,6.29,0.24,11,,효능,857
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,葛根组,INS,μg·L-1,7.93,0.84,11,,효능,858
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,葛根组,LEP,μg·L-1,7.13,0.18,11,▲,효능,868
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,黄芪葛根汤组,ADPN,μg·L-1,8.19,2.22,11,,효능,859
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,黄芪葛根汤组,GLUT4,μg·L-1,9.05,0.51,11,,효능,860
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,黄芪葛根汤组,INS,μg·L-1,9.61,0.85,11,,효능,861
+cnki:LiuYe2014_HuangqiGegen_thesis,表4,黄芪葛根汤组,LEP,μg·L-1,8.74,0.14,11,,효능,869
+cnki:LiuYe2014_HuangqiGegen_thesis,表6,正常组,IL-12,ng·L-1,6.04,0.79,11,▲,효능,916
+cnki:LiuYe2014_HuangqiGegen_thesis,表6,正常组,IL-15,ng·L-1,10.01,0.27,11,▲,효능,933
+cnki:LiuYe2014_HuangqiGegen_thesis,表6,模型组,IL-12,ng·L-1,8.71,1.79,11,,효능,918
+cnki:LiuYe2014_HuangqiGegen_thesis,表6,模型组,IL-15,ng·L-1,15.14,0.36,11,,효능,934
+cnki:LiuYe2014_HuangqiGegen_thesis,表6,中药对照组,IL-12,ng·L-1,8.02,0.98,11,,효능,921
+cnki:LiuYe2014_HuangqiGegen_thesis,表6,中药对照组,IL-15,ng·L-1,14.41,0.46,11,▲,효능,935
+cnki:LiuYe2014_HuangqiGegen_thesis,表6,黄芪组,IL-12,ng·L-1,6.42,0.93,11,▲,효능,924
+cnki:LiuYe2014_HuangqiGegen_thesis,表6,黄芪组,IL-15,ng·L-1,12.13,0.94,11,▲,효능,936
+cnki:LiuYe2014_HuangqiGegen_thesis,表6,葛根组,IL-12,ng·L-1,7.26,1.23,11,▲,효능,927
+cnki:LiuYe2014_HuangqiGegen_thesis,表6,葛根组,IL-15,ng·L-1,13.39,0.74,11,▲,효능,937
+cnki:LiuYe2014_HuangqiGegen_thesis,表6,黄芪葛根汤组,IL-12,ng·L-1,6.67,0.79,11,▲,효능,930
+cnki:LiuYe2014_HuangqiGegen_thesis,表6,黄芪葛根汤组,IL-15,ng·L-1,11.83,0.57,11,▲,효능,938
+cnki:LiuYe2014_HuangqiGegen_thesis,表8,正常组,Adipo R2/β-actin,,0.98,0.14,3,▲▲,효능,974
+cnki:LiuYe2014_HuangqiGegen_thesis,表8,正常组,PPARα/β-actin,,0.96,0.19,3,▲▲,효능,975
+cnki:LiuYe2014_HuangqiGegen_thesis,表8,模型组,Adipo R2/β-actin,,0.50,0.08,3,,효능,977
+cnki:LiuYe2014_HuangqiGegen_thesis,表8,模型组,PPARα/β-actin,,0.56,0.06,3,,효능,978
+cnki:LiuYe2014_HuangqiGegen_thesis,表8,中药对照组,Adipo R2/β-actin,,0.48,0.15,3,,효능,980
+cnki:LiuYe2014_HuangqiGegen_thesis,表8,中药对照组,PPARα/β-actin,,0.72,0.17,3,,효능,981
+cnki:LiuYe2014_HuangqiGegen_thesis,表8,黄芪组,Adipo R2/β-actin,,0.55,0.19,3,,효능,983
+cnki:LiuYe2014_HuangqiGegen_thesis,表8,黄芪组,PPARα/β-actin,,0.95,0.19,3,▲,효능,984
+cnki:LiuYe2014_HuangqiGegen_thesis,表8,葛根组,Adipo R2/β-actin,,0.73,0.10,3,△,효능,986
+cnki:LiuYe2014_HuangqiGegen_thesis,表8,葛根组,PPARα/β-actin,,0.94,0.15,3,▲,효능,987
+cnki:LiuYe2014_HuangqiGegen_thesis,表8,黄芪葛根汤,Adipo R2/β-actin,,0.84,0.11,3,▲▲△△,효능,989
+cnki:LiuYe2014_HuangqiGegen_thesis,表8,黄芪葛根汤,PPARα/β-actin,,0.95,0.17,3,▲,효능,990
+cnki:LiuYe2014_HuangqiGegen_thesis,表9,正常组,Adipo R2/β-actin,,0.77,0.04,3,▲▲,효능,1026
+cnki:LiuYe2014_HuangqiGegen_thesis,表9,正常组,PPARα/β-actin,,0.89,0.05,3,▲,효능,1027
+cnki:LiuYe2014_HuangqiGegen_thesis,表9,模型组,Adipo R2/β-actin,,0.58,0.04,3,,효능,1028
+cnki:LiuYe2014_HuangqiGegen_thesis,表9,模型组,PPARα/β-actin,,0.72,0.04,3,,효능,1029
+cnki:LiuYe2014_HuangqiGegen_thesis,表9,中药对照组,Adipo R2/β-actin,,0.59,0.06,3,,효능,1030
+cnki:LiuYe2014_HuangqiGegen_thesis,表9,中药对照组,PPARα/β-actin,,0.78,0.05,3,,효능,1031
+cnki:LiuYe2014_HuangqiGegen_thesis,表9,黄芪组,Adipo R2/β-actin,,0.67,0.05,3,▲,효능,1032
+cnki:LiuYe2014_HuangqiGegen_thesis,表9,黄芪组,PPARα/β-actin,,0.83,0.04,3,▲,효능,1033
+cnki:LiuYe2014_HuangqiGegen_thesis,表9,葛根组,Adipo R2/β-actin,,0.78,0.04,3,▲▲△,효능,1034
+cnki:LiuYe2014_HuangqiGegen_thesis,表9,葛根组,PPARα/β-actin,,0.84,0.03,3,▲▲,효능,1035
+cnki:LiuYe2014_HuangqiGegen_thesis,表9,黄芪葛根汤,Adipo R2/β-actin,,0.72,0.03,3,▲▲△,효능,1036
+cnki:LiuYe2014_HuangqiGegen_thesis,表9,黄芪葛根汤,PPARα/β-actin,,0.85,0.07,3,▲▲,효능,1037

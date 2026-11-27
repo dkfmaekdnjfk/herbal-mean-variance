@@ -1,0 +1,11 @@
+{
+  "elapsed_seconds": 2.13770262489561,
+  "row_counts": {
+    "moments.csv": 12312,
+    "beta_contrasts.csv": 2052,
+    "choice_intervals.csv": 8771,
+    "choice_changes.csv": 6046,
+    "layer_moments.csv": 1008
+  },
+  "source_hashes_unchanged": true
+}

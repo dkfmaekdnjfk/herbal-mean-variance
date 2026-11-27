@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-11-12T00:08:50.698897+09:00",
+  "source_hashes": {
+    "results/final/261101_lianhua_selection/pair_terms.csv": "e1c3e89e3a556040472751fc8ce090d8ff7b341e4c42a88d2331f0bb2bbd3260",
+    "results/final/261101_lianhua_selection/split_evaluations.csv": "ba7d4af2e5586e0c6dd6019fcefc8b41accc9332fbb5ea0683a8a1c5212d6b7a",
+    "results/final/261101_lianhua_selection/pair_definitions.csv": "02971fe04f10d7e78bd1e5c8dcf68f761e1abb2e17a5b21d7827c1a8216742fb",
+    "results/final/261101_lianhua_selection/candidate_summary.csv": "5aa7bc6a9b2a50daee5373b9626650b99b187493fb31cfaf143772f72c012939",
+    "results/final/261101_lianhua_selection/analysis_plan.json": "17bb58de409eea049feb7094f6d36166d2a9f9653e5d41f8f0528144e2f5b908",
+    "results/final/261101_lianhua_selection/analysis_metadata.json": "15e4f5e6e93ef9ed14d33d00ae7e36882c92139b19c1e8ad94d3efe1ebc086fe",
+    "results/final/261101_lianhua_selection/partitions.json": "54e769655a5055e821266f234f694d122ab9ce3daf6e8dbdc5e8d13c97a9d6dd",
+    "results/final/261101_lianhua_selection/verification.json": "55a7d26f2b089c4a37cec510b79f3272cfb30c0c8f0235224d93346fd16a3939",
+    "results/final/261101_lianhua_selection/source_record.json": "b94efd0bf2ea799762e290927c87f74b807b2c89706b3d6bcd2064f2664bdc65",
+    "results/final/261101_lianhua_selection/summary.json": "766e8f133745ee7fae13b104651e01eb0cda87cb03ecc275aaab69b5caecb93e",
+    "obsidian/99_Assets/research_deliveries/20261006_lianhua_provenance/extracted/Lianhua_Provenance_Evidence_20261006/original/DataSheet1.docx": "c9a124d770ddf82bbbdc5a736b951c031417b8bbd87e43ee220b20e30e5e24b6",
+    "obsidian/99_Assets/research_deliveries/20261006_lianhua_provenance/extracted/Lianhua_Provenance_Evidence_20261006/original/source.xml": "51e7fca0478de474f9629e5f2504495337a69507ed2a8647f35d2fdbbabba82a",
+    "code/scripts/261112_lianhua_candidate_comparison/compare.py": "40d6ba811b73b03af6acb7b364764c2cb0c5e93cabf28e0ea4d488ff623b7f29",
+    "code/scripts/261112_lianhua_candidate_comparison/DESIGN.md": "230c255dee3f618027c42fe1595f41543ee0bb0ea0df0d1b55793aad42cac17e"
+  },
+  "source_pair_rows_checked": 84000,
+  "primary_evaluations": 2000,
+  "all_pair_summary_rows": 21,
+  "new_model_fits": 0,
+  "new_splits": 0,
+  "existing_inputs_unchanged": true,
+  "all_checks_passed": true,
+  "paired_comparison_evaluations": 6000,
+  "quantiles": "Descriptive across dependent splits, not confidence intervals"
+}

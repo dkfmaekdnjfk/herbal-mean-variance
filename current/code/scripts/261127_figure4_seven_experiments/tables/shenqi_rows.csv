@@ -1,0 +1,41 @@
+set,panel,table,endpoint,group_A,group_AB,B_added,x_mean_shift_over_gap,variance_ratio,quadrant,A_dose,A_dose_fill,nA,nAB,colour,x_direction_source
+shenqi_lishengzhi2004,-,表1,左股骨 BMD,桂附组,肾气组,Liuwei herbs,0.7391304347826085,1.4600694444444442,up_right,GF 0.54,full,9.0,9.0,#25498A,normal-model
+shenqi_lishengzhi2004,-,表2,CT,桂附组,肾气组,Liuwei herbs,0.6021505376344086,1.0683567544664927,up_right,GF 0.54,full,9.0,9.0,#25498A,normal-model
+shenqi_lishengzhi2004,-,表2,T,桂附组,肾气组,Liuwei herbs,0.5662188099808062,2.2181982797645996,up_right,GF 0.54,full,9.0,9.0,#25498A,normal-model
+shenqi_lishengzhi2004,-,表3,s-Ca,桂附组,肾气组,Liuwei herbs,-16.000000000000355,0.3436385255648039,down_left,GF 0.54,full,9.0,9.0,#25498A,normal-model
+shenqi_lishengzhi2004,-,表3,s-P,桂附组,肾气组,Liuwei herbs,-1.968750000000002,1.3493521069278644,up_left,GF 0.54,full,9.0,9.0,#25498A,normal-model
+shenqi_lishengzhi2004,-,表3,s-ALP,桂附组,肾气组,Liuwei herbs,1.4356060606060606,0.8878486645862179,down_right,GF 0.54,full,9.0,9.0,#25498A,author
+shenqi_lishengzhi2004,-,表3,s-ACP,桂附组,肾气组,Liuwei herbs,0.5494505494505495,1.1706530502553079,up_right,GF 0.54,full,9.0,9.0,#25498A,normal-model
+shenqi_lishengzhi2004,-,表4,Ca,桂附组,肾气组,Liuwei herbs,0.5551724137931032,0.61311854752581,down_right,GF 0.54,full,9.0,9.0,#25498A,normal-model
+shenqi_lishengzhi2004,-,表4,P,桂附组,肾气组,Liuwei herbs,0.7292110874200423,1.0136517191910779,up_right,GF 0.54,full,9.0,9.0,#25498A,normal-model
+shenqi_lishengzhi2004,-,表5,最大载量,桂附组,肾气组,Liuwei herbs,0.6014492753623193,1.4278955805497273,up_right,GF 0.54,full,9.0,9.0,#25498A,normal-model
+shenqi_lishengzhi2004,-,表5,弹性模量,桂附组,肾气组,Liuwei herbs,0.6513569937369519,1.330535424553813,up_right,GF 0.54,full,9.0,9.0,#25498A,normal-model
+shenqi_lishengzhi2004,-,表5,最大挠度,桂附组,肾气组,Liuwei herbs,0.6122448979591836,1.4046639231824416,up_right,GF 0.54,full,9.0,9.0,#25498A,normal-model
+shenqi_lishengzhi2004,-,表6,TBV,桂附组,肾气组,Liuwei herbs,0.45080091533180794,1.1100127551020404,up_right,GF 0.54,full,9.0,10.0,#25498A,normal-model
+shenqi_lishengzhi2004,-,表6,TRS,桂附组,肾气组,Liuwei herbs,0.6766055045871561,1.3082575077961467,up_right,GF 0.54,full,9.0,10.0,#25498A,normal-model
+shenqi_lishengzhi2004,-,表6,TFS,桂附组,肾气组,Liuwei herbs,0.5982274741506646,0.9655791859567903,down_right,GF 0.54,full,9.0,10.0,#25498A,normal-model
+shenqi_lishengzhi2004,-,表6,AFS,桂附组,肾气组,Liuwei herbs,0.5490331491712707,1.0391234916411431,up_right,GF 0.54,full,9.0,10.0,#25498A,normal-model
+shenqi_lishengzhi2004,-,表6,MAR,桂附组,肾气组,Liuwei herbs,0.6000000000000004,0.4624000000000001,down_right,GF 0.54,full,9.0,10.0,#25498A,normal-model
+shenqi_lishengzhi2004,-,表6,BFR,桂附组,肾气组,Liuwei herbs,0.5250000000000001,0.6049382716049385,down_right,GF 0.54,full,9.0,10.0,#25498A,normal-model
+shenqi_lishengzhi2004,-,表7,TGF-β1,桂附组,肾气组,Liuwei herbs,0.6525423728813563,0.6694214876033059,down_right,GF 0.54,full,9.0,9.0,#25498A,normal-model
+shenqi_lishengzhi2004,-,表7,bFGF,桂附组,肾气组,Liuwei herbs,0.38558558558558576,1.2631372856135954,up_right,GF 0.54,full,9.0,9.0,#25498A,normal-model
+shenqi_lishengzhi2004,-,表1,左股骨 BMD,六味组,肾气组,Guizhi–Fuzi,0.28985507246376824,1.90702947845805,up_right,LW 6.66,full,10.0,9.0,#CA402A,normal-model
+shenqi_lishengzhi2004,-,表2,CT,六味组,肾气组,Guizhi–Fuzi,0.0904203323558163,0.770511227948157,down_right,LW 6.66,full,10.0,9.0,#CA402A,normal-model
+shenqi_lishengzhi2004,-,表2,T,六味组,肾气组,Guizhi–Fuzi,0.255278310940499,3.0625,up_right,LW 6.66,full,10.0,9.0,#CA402A,normal-model
+shenqi_lishengzhi2004,-,表3,s-Ca,六味组,肾气组,Guizhi–Fuzi,-12.000000000000266,0.2822265625,down_left,LW 6.66,full,10.0,9.0,#CA402A,normal-model
+shenqi_lishengzhi2004,-,表3,s-P,六味组,肾气组,Guizhi–Fuzi,-1.281250000000001,2.2896468144044317,up_left,LW 6.66,full,10.0,9.0,#CA402A,normal-model
+shenqi_lishengzhi2004,-,表3,s-ALP,六味组,肾气组,Guizhi–Fuzi,0.17803030303030365,0.8517059760376947,down_right,LW 6.66,full,10.0,9.0,#CA402A,author
+shenqi_lishengzhi2004,-,表3,s-ACP,六味组,肾气组,Guizhi–Fuzi,0.098901098901099,0.7744,down_right,LW 6.66,full,10.0,9.0,#CA402A,normal-model
+shenqi_lishengzhi2004,-,表4,Ca,六味组,肾气组,Guizhi–Fuzi,0.1896551724137931,0.5798333473613332,down_right,LW 6.66,full,10.0,9.0,#CA402A,normal-model
+shenqi_lishengzhi2004,-,表4,P,六味组,肾气组,Guizhi–Fuzi,0.14285714285714307,1.0240748045876251,up_right,LW 6.66,full,10.0,9.0,#CA402A,normal-model
+shenqi_lishengzhi2004,-,表5,最大载量,六味组,肾气组,Guizhi–Fuzi,0.038043478260869984,1.1474638933400363,up_right,LW 6.66,full,10.0,9.0,#CA402A,normal-model
+shenqi_lishengzhi2004,-,表5,弹性模量,六味组,肾气组,Guizhi–Fuzi,0.12734864300626295,0.9840639999999999,down_right,LW 6.66,full,10.0,9.0,#CA402A,normal-model
+shenqi_lishengzhi2004,-,表5,最大挠度,六味组,肾气组,Guizhi–Fuzi,0.0612244897959182,1.5147928994082842,up_right,LW 6.66,full,10.0,9.0,#CA402A,normal-model
+shenqi_lishengzhi2004,-,表6,TBV,六味组,肾气组,Guizhi–Fuzi,0.17105263157894748,1.101255292224531,up_right,LW 6.66,full,10.0,10.0,#CA402A,normal-model
+shenqi_lishengzhi2004,-,表6,TRS,六味组,肾气组,Guizhi–Fuzi,0.2568807339449542,1.1526591140050435,up_right,LW 6.66,full,10.0,10.0,#CA402A,normal-model
+shenqi_lishengzhi2004,-,表6,TFS,六味组,肾气组,Guizhi–Fuzi,0.18316100443131467,1.3127407431690408,up_right,LW 6.66,full,10.0,10.0,#CA402A,normal-model
+shenqi_lishengzhi2004,-,表6,AFS,六味组,肾气组,Guizhi–Fuzi,0.1291436464088396,1.265625,up_right,LW 6.66,full,10.0,10.0,#CA402A,normal-model
+shenqi_lishengzhi2004,-,表6,MAR,六味组,肾气组,Guizhi–Fuzi,0.15555555555555578,0.3686224489795918,down_right,LW 6.66,full,10.0,10.0,#CA402A,normal-model
+shenqi_lishengzhi2004,-,表6,BFR,六味组,肾气组,Guizhi–Fuzi,0.09999999999999996,1.0,line,LW 6.66,full,10.0,10.0,#CA402A,normal-model
+shenqi_lishengzhi2004,-,表7,TGF-β1,六味组,肾气组,Guizhi–Fuzi,0.1822033898305084,0.7813297193877552,down_right,LW 6.66,full,10.0,9.0,#CA402A,normal-model
+shenqi_lishengzhi2004,-,表7,bFGF,六味组,肾气组,Guizhi–Fuzi,0.12432432432432444,1.2195841209829865,up_right,LW 6.66,full,10.0,9.0,#CA402A,normal-model

@@ -1,0 +1,154 @@
+key,table,group,endpoint,unit,mean,disp,n,sig,layer,src_line
+cnki:LiLei2014_Zhizibaipi_thesis,表4-1,正常,ALT,U.L-1,61.42,12.47,8,,효능,2892
+cnki:LiLei2014_Zhizibaipi_thesis,表4-1,正常,AST,U.L-1,173.85,33.78,8,,효능,2893
+cnki:LiLei2014_Zhizibaipi_thesis,表4-1,湿热模型,ALT,U.L-1,81.62,15.88,8,1),효능,2894
+cnki:LiLei2014_Zhizibaipi_thesis,表4-1,湿热模型,AST,U.L-1,242.42,42.11,8,1),효능,2895
+cnki:LiLei2014_Zhizibaipi_thesis,表4-1,阳黄证模型,ALT,U.L-1,105.38,22.75,8,2),효능,2896
+cnki:LiLei2014_Zhizibaipi_thesis,表4-1,阳黄证模型,AST,U.L-1,300.27,59.76,8,2),효능,2897
+cnki:LiLei2014_Zhizibaipi_thesis,表4-1,茵栀黄颗粒,ALT,U.L-1,78.85,20.09,8,4),효능,2899
+cnki:LiLei2014_Zhizibaipi_thesis,表4-1,茵栀黄颗粒,AST,U.L-1,219.80,30.40,8,4),효능,2900
+cnki:LiLei2014_Zhizibaipi_thesis,表4-1,栀子柏皮汤 2.0,ALT,U.L-1,65.12,14.33,8,4),효능,2902
+cnki:LiLei2014_Zhizibaipi_thesis,表4-1,栀子柏皮汤 2.0,AST,U.L-1,183.98,22.68,8,4),효능,2903
+cnki:LiLei2014_Zhizibaipi_thesis,表4-1,栀子柏皮汤 4.0,ALT,U.L-1,60.53,19.4,8,4),효능,2905
+cnki:LiLei2014_Zhizibaipi_thesis,表4-1,栀子柏皮汤 4.0,AST,U.L-1,199.33,26.95,8,4),효능,2906
+cnki:LiLei2014_Zhizibaipi_thesis,表4-1,栀子柏皮汤 8.0,ALT,U.L-1,57.33,15.08,8,4),효능,2908
+cnki:LiLei2014_Zhizibaipi_thesis,表4-1,栀子柏皮汤 8.0,AST,U.L-1,140.26,23.00,8,4),효능,2909
+cnki:LiLei2014_Zhizibaipi_thesis,表4-2,正常,总胆红素,μmol.L-1,3.23,022,8,,효능,2928
+cnki:LiLei2014_Zhizibaipi_thesis,表4-2,正常,胆汁酸,μmol.L-1,19.81,4.27,8,,효능,2929
+cnki:LiLei2014_Zhizibaipi_thesis,表4-2,湿热模型,总胆红素,μmol.L-1,4.36,0.36,8,1),효능,2931
+cnki:LiLei2014_Zhizibaipi_thesis,表4-2,湿热模型,胆汁酸,μmol.L-1,27.13,6.12,8,1),효능,2932
+cnki:LiLei2014_Zhizibaipi_thesis,表4-2,阳黄证模型,总胆红素,μmol.L-1,6.73,0.56,8,2),효능,2934
+cnki:LiLei2014_Zhizibaipi_thesis,表4-2,阳黄证模型,胆汁酸,μmol.L-1,36.26,6.05,8,2),효능,2935
+cnki:LiLei2014_Zhizibaipi_thesis,表4-2,茵栀黄颗粒,总胆红素,μmol.L-1,4.69,0.50,8,4),효능,2937
+cnki:LiLei2014_Zhizibaipi_thesis,表4-2,茵栀黄颗粒,胆汁酸,μmol.L-1,22.50,5.19,8,2),효능,2938
+cnki:LiLei2014_Zhizibaipi_thesis,表4-2,栀子柏皮汤 2.0,总胆红素,μmol.L-1,5.55,0.44,8,3),효능,2940
+cnki:LiLei2014_Zhizibaipi_thesis,表4-2,栀子柏皮汤 2.0,胆汁酸,μmol.L-1,32.58,4.20,8,,효능,2941
+cnki:LiLei2014_Zhizibaipi_thesis,表4-2,栀子柏皮汤 4.0,总胆红素,μmol.L-1,4.64,0.57,8,4),효능,2943
+cnki:LiLei2014_Zhizibaipi_thesis,表4-2,栀子柏皮汤 4.0,胆汁酸,μmol.L-1,22.87,3.48,8,4),효능,2944
+cnki:LiLei2014_Zhizibaipi_thesis,表4-2,栀子柏皮汤 8.0,总胆红素,μmol.L-1,3.72,0.44,8,4),효능,2946
+cnki:LiLei2014_Zhizibaipi_thesis,表4-2,栀子柏皮汤 8.0,胆汁酸,μmol.L-1,21.55,4.75,8,4),효능,2947
+cnki:LiLei2014_Zhizibaipi_thesis,表4-3,正常,C3,g/L,0.52,0.01,8,,효능,2971
+cnki:LiLei2014_Zhizibaipi_thesis,表4-3,正常,C4,g/L,0.041,0.001,8,,효능,2972
+cnki:LiLei2014_Zhizibaipi_thesis,表4-3,湿热模型,C3,g/L,0.48,0.01,8,,효능,2973
+cnki:LiLei2014_Zhizibaipi_thesis,表4-3,湿热模型,C4,g/L,0.046,0.001,8,,효능,2974
+cnki:LiLei2014_Zhizibaipi_thesis,表4-3,阳黄证模型,C3,g/L,0.72,0.01,8,2),효능,2975
+cnki:LiLei2014_Zhizibaipi_thesis,表4-3,阳黄证模型,C4,g/L,0.053,0.001,8,1),효능,2976
+cnki:LiLei2014_Zhizibaipi_thesis,表4-3,茵栀黄颗粒,C3,g/L,0.47,0.01,8,4),효능,2978
+cnki:LiLei2014_Zhizibaipi_thesis,表4-3,茵栀黄颗粒,C4,g/L,0.036,0.001,8,4),효능,2979
+cnki:LiLei2014_Zhizibaipi_thesis,表4-3,栀子柏皮汤 2.0,C3,g/L,0.43,0.01,8,4),효능,2981
+cnki:LiLei2014_Zhizibaipi_thesis,表4-3,栀子柏皮汤 2.0,C4,g/L,0.035,0.001,8,4),효능,2982
+cnki:LiLei2014_Zhizibaipi_thesis,表4-3,栀子柏皮汤 4.0,C3,g/L,0.41,0.01,8,4),효능,2984
+cnki:LiLei2014_Zhizibaipi_thesis,表4-3,栀子柏皮汤 4.0,C4,g/L,0.035,0.001,8,4),효능,2985
+cnki:LiLei2014_Zhizibaipi_thesis,表4-3,栀子柏皮汤 8.0,C3,g/L,0.46,0.01,8,4),효능,2987
+cnki:LiLei2014_Zhizibaipi_thesis,表4-3,栀子柏皮汤 8.0,C4,g/L,0.038,0.001,8,4),효능,2988
+cnki:LiLei2014_Zhizibaipi_thesis,表4-4,正常组,MDA,nmol/mgprot,3.44,0.33,8,,효능,3011
+cnki:LiLei2014_Zhizibaipi_thesis,表4-4,正常组,SOD,U/mgprot,339.91,82.13,8,,효능,3012
+cnki:LiLei2014_Zhizibaipi_thesis,表4-4,湿热模型,MDA,nmol/mgprot,3.74,1.37,8,,효능,3013
+cnki:LiLei2014_Zhizibaipi_thesis,表4-4,湿热模型,SOD,U/mgprot,229.63,61.05,8,1),효능,3014
+cnki:LiLei2014_Zhizibaipi_thesis,表4-4,阳黄证模型,MDA,nmol/mgprot,6.01,0.95,8,2),효능,3015
+cnki:LiLei2014_Zhizibaipi_thesis,表4-4,阳黄证模型,SOD,U/mgprot,172.18,55.71,8,2),효능,3016
+cnki:LiLei2014_Zhizibaipi_thesis,表4-4,茵栀黄颗粒,MDA,nmol/mgprot,6.03,0.88,8,,효능,3018
+cnki:LiLei2014_Zhizibaipi_thesis,表4-4,茵栀黄颗粒,SOD,U/mgprot,317.98,74.11,8,4),효능,3019
+cnki:LiLei2014_Zhizibaipi_thesis,表4-4,栀子柏皮汤 2.0,MDA,nmol/mgprot,6.70,0.97,8,,효능,3021
+cnki:LiLei2014_Zhizibaipi_thesis,表4-4,栀子柏皮汤 2.0,SOD,U/mgprot,165.50,43.90,8,,효능,3022
+cnki:LiLei2014_Zhizibaipi_thesis,表4-4,栀子柏皮汤 4.0,MDA,nmol/mgprot,4.41,0.30,8,3),효능,3024
+cnki:LiLei2014_Zhizibaipi_thesis,表4-4,栀子柏皮汤 4.0,SOD,U/mgprot,262.80,50.12,8,3),효능,3025
+cnki:LiLei2014_Zhizibaipi_thesis,表4-4,栀子柏皮汤 8.0,MDA,nmol/mgprot,9.84,0.83,8,,효능,3027
+cnki:LiLei2014_Zhizibaipi_thesis,表4-4,栀子柏皮汤 8.0,SOD,U/mgprot,442.73,99.74,8,4),효능,3028
+cnki:LiLei2014_Zhizibaipi_thesis,表4-5,正常组,权重评分,,0.38,0.52,8,,효능,3097
+cnki:LiLei2014_Zhizibaipi_thesis,表4-5,湿热模型组,权重评分,,3.25,1.67,8,1),효능,3098
+cnki:LiLei2014_Zhizibaipi_thesis,表4-5,阳黄证模型组,权重评分,,7.00,1.93,8,2),효능,3099
+cnki:LiLei2014_Zhizibaipi_thesis,表4-5,阳性药组,权重评分,,4.13,2.10,8,4),효능,3100
+cnki:LiLei2014_Zhizibaipi_thesis,表4-5,栀子柏皮汤 2.0,权重评分,,4.63,1.69,8,3),효능,3101
+cnki:LiLei2014_Zhizibaipi_thesis,表4-5,栀子柏皮汤 4.0,权重评分,,3.63,2.07,8,4),효능,3102
+cnki:LiLei2014_Zhizibaipi_thesis,表4-5,栀子柏皮汤 8.0,权重评分,,3.38,2.26,8,4),효능,3103
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,正常组,ALT,U/L,47.37,5.53,8,,효능,3274
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,正常组,AST,U/L,114.87,15.21,8,,효능,3275
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,正常组,总胆红素,μmol/L,3.44,0.64,8,,효능,3313
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,阳黄证模型组,ALT,U/L,157.10,15.87,8,2),효능,3277
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,阳黄证模型组,AST,U/L,589.75,73.69,8,2),효능,3278
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,阳黄证模型组,总胆红素,μmol/L,6.21,0.81,8,2),효능,3314
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,阳性药组,ALT,U/L,109.55,10.41,8,3),효능,3281
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,阳性药组,AST,U/L,404.11,65.09,8,3),효능,3282
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,阳性药组,总胆红素,μmol/L,3.93,0.51,8,4),효능,3315
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,全方组,ALT,U/L,85.21,8.77,8,4),효능,3285
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,全方组,AST,U/L,300.82,45.60,8,4),효능,3286
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,全方组,总胆红素,μmol/L,4.49,0.70,8,3),효능,3316
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,栀子黄柏组,ALT,U/L,87.33,12.41,8,4),효능,3289
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,栀子黄柏组,AST,U/L,285.46,40.30,8,4),효능,3290
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,栀子黄柏组,总胆红素,μmol/L,4.93,0.37,8,3),효능,3317
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,栀子甘草组,ALT,U/L,76.95,10.10,8,4),효능,3293
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,栀子甘草组,AST,U/L,277.62,49.45,8,4),효능,3294
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,栀子甘草组,总胆红素,μmol/L,5.57,0.73,8,,효능,3318
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,黄柏甘草组,ALT,U/L,123.05,19.74,8,,효능,3297
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,黄柏甘草组,AST,U/L,506.61,95.49,8,,효능,3298
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,黄柏甘草组,总胆红素,μmol/L,6.03,0.80,8,,효능,3319
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,栀子组,ALT,U/L,104.66,8.07,8,3),효능,3301
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,栀子组,AST,U/L,425.33,87.62,8,3),효능,3302
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,栀子组,总胆红素,μmol/L,5.89,0.75,8,,효능,3320
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,黄柏组,ALT,U/L,144.30,13.91,8,,효능,3305
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,黄柏组,AST,U/L,529.17,103.50,8,,효능,3306
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,黄柏组,总胆红素,μmol/L,5.99,0.69,8,,효능,3321
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,甘草组,ALT,U/L,168.22,13.55,8,,효능,3309
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,甘草组,AST,U/L,569.55,88.99,8,,효능,3310
+cnki:LiLei2014_Zhizibaipi_thesis,表5-1,甘草组,总胆红素,μmol/L,6.03,0.90,8,,효능,3322
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,正常组,胆汁酸,μmol/L,15.15,3.41,8,,효능,3343
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,正常组,C3,g/L,0.44,0.02,8,,효능,3344
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,正常组,C4,g/L,0.018,0.001,8,,효능,3359
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,阳黄证模型组,胆汁酸,μmol/L,206.87,9.05,8,2),효능,3346
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,阳黄证模型组,C3,g/L,0.63,0.04,8,2),효능,3347
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,阳黄证模型组,C4,g/L,0.036,0.001,8,1),효능,3360
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,阳性药组,胆汁酸,μmol/L,143.52,8.50,8,3),효능,3349
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,阳性药组,C3,g/L,0.48,0.02,8,4),효능,3350
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,阳性药组,C4,g/L,0.023,0.001,8,4),효능,3361
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,全方组,胆汁酸,μmol/L,153.44,8.70,8,3),효능,3352
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,全方组,C3,g/L,0.55,0.02,8,3),효능,3353
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,全方组,C4,g/L,0.025,0.001,8,4),효능,3362
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,栀子黄柏组,胆汁酸,μmol/L,127.52,9.04,8,4),효능,3355
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,栀子黄柏组,C3,g/L,0.57,0.01,8,3),효능,3356
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,栀子黄柏组,C4,g/L,0.020,0.001,8,4),효능,3363
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,栀子甘草组,胆汁酸,μmol/L,119.75,10.08,8,4),효능,3371
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,栀子甘草组,C3,g/L,0.53,0.01,8,4),효능,3372
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,栀子甘草组,C4,g/L,0.027,0.001,8,4),효능,3388
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,黄柏甘草组,胆汁酸,μmol/L,195.03,6.40,8,,효능,3374
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,黄柏甘草组,C3,g/L,0.56,0.02,8,3),효능,3375
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,黄柏甘草组,C4,g/L,0.027,0.001,8,4),효능,3389
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,栀子组,胆汁酸,μmol/L,107.51,9.71,8,4),효능,3378
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,栀子组,C3,g/L,0.54,0.02,8,3),효능,3379
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,栀子组,C4,g/L,0.027,0.001,8,4),효능,3390
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,黄柏组,胆汁酸,μmol/L,187.02,8.73,8,,효능,3382
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,黄柏组,C3,g/L,0.62,0.01,8,,효능,3383
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,黄柏组,C4,g/L,0.035,0.001,8,,효능,3391
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,甘草组,胆汁酸,μmol/L,218.25,5.28,8,,효능,3386
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,甘草组,C3,g/L,0.65,0.01,8,,효능,3387
+cnki:LiLei2014_Zhizibaipi_thesis,表5-2,甘草组,C4,g/L,0.037,0.001,8,,효능,3392
+cnki:LiLei2014_Zhizibaipi_thesis,表6-3,正常组,MDA,nmol/mgprot,3.74,0.78,8,,효능,3413
+cnki:LiLei2014_Zhizibaipi_thesis,表6-3,正常组,SOD,U/mgprot,72.58,8.55,8,,효능,3414
+cnki:LiLei2014_Zhizibaipi_thesis,表6-3,阳黄证模型组,MDA,nmol/mgprot,5.76,1.20,8,2),효능,3416
+cnki:LiLei2014_Zhizibaipi_thesis,表6-3,阳黄证模型组,SOD,U/mgprot,57.91,8.64,8,2),효능,3417
+cnki:LiLei2014_Zhizibaipi_thesis,表6-3,阳性药组,MDA,nmol/mgprot,6.02,1.08,8,,효능,3420
+cnki:LiLei2014_Zhizibaipi_thesis,表6-3,阳性药组,SOD,U/mgprot,68.40,10.29,8,3),효능,3421
+cnki:LiLei2014_Zhizibaipi_thesis,表6-3,全方组,MDA,nmol/mgprot,6.24,1.24,8,,효능,3424
+cnki:LiLei2014_Zhizibaipi_thesis,表6-3,全方组,SOD,U/mgprot,82.36,9.01,8,4),효능,3425
+cnki:LiLei2014_Zhizibaipi_thesis,表6-3,栀子黄柏组,MDA,nmol/mgprot,6.23,1.59,8,,효능,3428
+cnki:LiLei2014_Zhizibaipi_thesis,表6-3,栀子黄柏组,SOD,U/mgprot,67.22,8.61,8,3),효능,3429
+cnki:LiLei2014_Zhizibaipi_thesis,表6-3,栀子甘草组,MDA,nmol/mgprot,4.83,1.50,8,3),효능,3432
+cnki:LiLei2014_Zhizibaipi_thesis,表6-3,栀子甘草组,SOD,U/mgprot,66.13,9.26,8,3),효능,3433
+cnki:LiLei2014_Zhizibaipi_thesis,表6-3,黄柏甘草组,MDA,nmol/mgprot,6.34,1.66,8,,효능,3436
+cnki:LiLei2014_Zhizibaipi_thesis,表6-3,黄柏甘草组,SOD,U/mgprot,73.46,11.80,8,4),효능,3437
+cnki:LiLei2014_Zhizibaipi_thesis,表6-3,栀子组,MDA,nmol/mgprot,6.61,1.69,8,,효능,3440
+cnki:LiLei2014_Zhizibaipi_thesis,表6-3,栀子组,SOD,U/mgprot,77.29,12.95,8,4),효능,3441
+cnki:LiLei2014_Zhizibaipi_thesis,表6-3,黄柏组,MDA,nmol/mgprot,6.73,1.54,8,,효능,3444
+cnki:LiLei2014_Zhizibaipi_thesis,表6-3,黄柏组,SOD,U/mgprot,79.46,9.04,8,4),효능,3445
+cnki:LiLei2014_Zhizibaipi_thesis,表6-3,甘草组,MDA,nmol/mgprot,7.12,1.94,8,,효능,3448
+cnki:LiLei2014_Zhizibaipi_thesis,表6-3,甘草组,SOD,U/mgprot,76.17,8.33,8,4),효능,3449
+cnki:LiLei2014_Zhizibaipi_thesis,表6-4,正常组,权重评分,,0.38,0.48,8,,효능,3538
+cnki:LiLei2014_Zhizibaipi_thesis,表6-4,阳黄证模型组,权重评分,,5.88,2.52,8,2),효능,3539
+cnki:LiLei2014_Zhizibaipi_thesis,表6-4,阳性药组,权重评分,,2.50,1.66,8,4),효능,3540
+cnki:LiLei2014_Zhizibaipi_thesis,表6-4,全方组,权重评分,,2.75,1.85,8,4),효능,3541
+cnki:LiLei2014_Zhizibaipi_thesis,表6-4,栀子黄柏组,权重评分,,3.38,1.73,8,4),효능,3542
+cnki:LiLei2014_Zhizibaipi_thesis,表6-4,栀子甘草组,权重评分,,3.63,2.18,8,4),효능,3543
+cnki:LiLei2014_Zhizibaipi_thesis,表6-4,黄柏甘草组,权重评分,,4.88,2.09,8,3),효능,3544
+cnki:LiLei2014_Zhizibaipi_thesis,表6-4,栀子组,权重评分,,4.63,2.06,8,3),효능,3545
+cnki:LiLei2014_Zhizibaipi_thesis,表6-4,黄柏组,权重评分,,5.63,2.00,8,,효능,3546
+cnki:LiLei2014_Zhizibaipi_thesis,表6-4,甘草组,权重评分,,5.50,1.80,8,,효능,3547

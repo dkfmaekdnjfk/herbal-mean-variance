@@ -1,0 +1,41 @@
+{
+  "draws": 50000,
+  "seed": 261025,
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "numpy": "2.4.4",
+  "pandas": "3.0.3",
+  "scipy": "1.18.0",
+  "matplotlib": "3.10.9",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "input_hashes": {
+    "results/final/261001c_herb_pair_analysis/transcribed/cxc_outcomes_all.csv": "3020e90435bda4482445d3b3b508960ec2addf71c0a30472a6d642b720989f22",
+    "results/final/261001c_herb_pair_analysis/transcribed/cxc_herb_design.csv": "64753fe78319f1c6a3b182b85ff03caa6bcae1695fa959d465a7fb8b2be218ee",
+    "obsidian/99_Assets/research_deliveries/20261003_net_pharm/05_extracted/studies/Xueshuantong_2014_Volume_1_Source_and_Results/sources/PMC4232446.1.xml": "6387bd4deaf8f1bb90567e2c338bd88d95ec80fdf6ff37c31fcc5282dd14f648",
+    "obsidian/99_Assets/research_deliveries/20261003_net_pharm/05_extracted/studies/Xueshuantong_2014_Volume_1_Source_and_Results/sources/pone.0112675.s001.docx": "26680da38336fb8dab1acb2474098c98db76dcba3aba005c6396031abae38a93",
+    "code/scripts/261001c_herb_pair_analysis/data.py": "69f53e1501324c926522ec42a5e9be9dfeb4858b5401214f3c644d82a12e4921",
+    "code/scripts/_figstyle.py": "3f40e7b1015cd159b6d07b6686ce8d1a6700de3dcffc1895678a651d0e8d0ce6"
+  },
+  "code_hashes": {
+    "run_analysis.py": "fef882d267b0549af2b198c8eed99383c5367636ccb9e40e45dc87d5976c521a",
+    "analysis.py": "e82ecfe196a227c95e4a3c48b851d7ac003ddad17e857853cea7d0e96eb2281b",
+    "figures.py": "6091c6549a04016194821988aa0454d80dfda9de8078532192f2013f6466bb6d",
+    "make_report.py": "aa8efa6c3b65b4f966eee002c7a705ab91eb3c7dd5ec1dda6098a46c9132e571",
+    "verify.py": "365d1480373354f86bfa7b3e9a1d8ca9af7d8c45dbeecde7da3aad653613cc8d",
+    "report_tables.py": "b7d0c5608bc8fa05971eb3a18163fd99c50274965eada18852a4546d849c3967",
+    "source.py": "b4e53ea11ed28d32b1a8bd7e8cd9305fca045e3cfb063258383264120e9b7618"
+  },
+  "verified_source_cells": 143,
+  "analysis_rows": 99,
+  "hypothesis": "H5",
+  "source_unit": "Independent rat groups; n=10; no individual measurements available",
+  "report_hash": "1580b48f4b2b121d7684eaad6c703405ea83e5ed5a7632465b183009b2a8f637",
+  "figure_hashes": {
+    "figure2_selection.pdf": "1c99af62cad962a243a3ea46c7f29b9b270b5b36bc4ff2bcca352b8d69800b84",
+    "figure2_selection.png": "f8883d5224ad69df4650475ef62cf05bab5f8c8ffc3522237a75ecfe10fcc9e3",
+    "figure3_uncertainty.png": "54b195404264236bcf65a027c1d7ea3c3123188caedc26e64e74b99d5426bc9e",
+    "figure3_uncertainty.pdf": "18a95b512b6815261f79562245c08a61a607a0390ac4085d8f3b7e3ddb989d48",
+    "figure1_mean_variance.png": "aff7f9f2c6992ae1154a9d32b56514520cda3f57a9d2c7a388b3959f2bee25be",
+    "figure1_mean_variance.pdf": "404de4a3bc9d3138bc85b6d85a9b5325dd12a52f3a454a0c5ffcbc6e58f1dd5a"
+  },
+  "finalization": "Final report/figure code and outputs recorded after render corrections; statistical calculation code and input hashes unchanged."
+}

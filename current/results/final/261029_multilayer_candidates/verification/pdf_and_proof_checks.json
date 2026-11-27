@@ -1,0 +1,42 @@
+{
+  "figure7_candidates": {
+    "pdfinfo": "Creator:         Matplotlib v3.10.9, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.10.9\nCreationDate:    Thu Oct 29 16:58:58 2026 KST\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       467.52 x 509.76 pts\nPage rot:        0\nFile size:       53837 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "pdffonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nGOFYPY+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     16  0\nGOFYPY+ArialMT                       CID TrueType      Identity-H       yes yes yes     23  0\nGCWXDV+DejaVuSans-Oblique            CID TrueType      Identity-H       yes yes yes     30  0\nBMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     37  0\n",
+    "pdf_text_characters": 1007,
+    "proof_pixels": [
+      974,
+      1062
+    ],
+    "color_vision_model": "RGB matrix approximation, not clinical simulation"
+  },
+  "success_regions": {
+    "pdfinfo": "Creator:         Matplotlib v3.10.9, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.10.9\nCreationDate:    Thu Oct 29 16:59:01 2026 KST\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       467.52 x 405.12 pts\nPage rot:        0\nFile size:       65535 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "pdffonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nGOFYPY+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     28  0\nGOFYPY+ArialMT                       CID TrueType      Identity-H       yes yes yes     35  0\n",
+    "pdf_text_characters": 736,
+    "proof_pixels": [
+      974,
+      844
+    ],
+    "color_vision_model": "RGB matrix approximation, not clinical simulation"
+  },
+  "exposure_geometry": {
+    "pdfinfo": "Creator:         Matplotlib v3.10.9, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.10.9\nCreationDate:    Thu Oct 29 16:59:02 2026 KST\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       467.52 x 373.92 pts\nPage rot:        0\nFile size:       235816 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "pdffonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nGOFYPY+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     21  0\nGOFYPY+ArialMT                       CID TrueType      Identity-H       yes yes yes     28  0\nGCWXDV+DejaVuSans-Oblique            CID TrueType      Identity-H       yes yes yes     35  0\nBMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     42  0\n",
+    "pdf_text_characters": 806,
+    "proof_pixels": [
+      974,
+      779
+    ],
+    "color_vision_model": "RGB matrix approximation, not clinical simulation"
+  },
+  "geometry_variance": {
+    "pdfinfo": "Creator:         Matplotlib v3.10.9, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.10.9\nCreationDate:    Thu Oct 29 16:59:02 2026 KST\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       467.52 x 246.24 pts\nPage rot:        0\nFile size:       41477 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "pdffonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nGOFYPY+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     15  0\nGOFYPY+ArialMT                       CID TrueType      Identity-H       yes yes yes     22  0\nBMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     29  0\n",
+    "pdf_text_characters": 440,
+    "proof_pixels": [
+      974,
+      513
+    ],
+    "color_vision_model": "RGB matrix approximation, not clinical simulation"
+  }
+}

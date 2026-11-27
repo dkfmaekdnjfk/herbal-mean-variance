@@ -1,0 +1,35 @@
+{
+  "python": "3.14.7",
+  "libraries": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.3",
+    "scipy": "1.18.0",
+    "matplotlib": "3.10.9",
+    "lxml": "5.4.0"
+  },
+  "tasks": [
+    {
+      "task": "theory",
+      "exit_code": 0
+    },
+    {
+      "task": "beta",
+      "exit_code": 0
+    },
+    {
+      "task": "sensitivity",
+      "exit_code": 0
+    },
+    {
+      "task": "cnki",
+      "exit_code": 0
+    },
+    {
+      "task": "cxc",
+      "exit_code": 0
+    }
+  ],
+  "passed": true,
+  "execution_context": "Copied corrected supplementary current/ tree outside the private project; PYTHONPATH unset.",
+  "tested_input_manifest_sha256": "4d56ab718b58efc405751055da6c1d9898563a819a2e149eeba54308425f654e"
+}

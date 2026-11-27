@@ -1,0 +1,122 @@
+[
+  {
+    "group": "Control",
+    "berberine_uM": 0,
+    "evodiamine_uM": 0,
+    "printed_percent": {
+      "G0_G1": "34.32",
+      "G2_M": "21.30",
+      "S": "44.38"
+    }
+  },
+  {
+    "group": "Ber 1 μM",
+    "berberine_uM": 1,
+    "evodiamine_uM": 0,
+    "printed_percent": {
+      "G0_G1": "34.42",
+      "G2_M": "23.78",
+      "S": "41.80"
+    }
+  },
+  {
+    "group": "Ber 5 μM",
+    "berberine_uM": 5,
+    "evodiamine_uM": 0,
+    "printed_percent": {
+      "G0_G1": "34.48",
+      "G2_M": "26.17",
+      "S": "39.35"
+    }
+  },
+  {
+    "group": "Ber 10 μM",
+    "berberine_uM": 10,
+    "evodiamine_uM": 0,
+    "printed_percent": {
+      "G0_G1": "38.19",
+      "G2_M": "22.24",
+      "S": "39.57"
+    }
+  },
+  {
+    "group": "Ber 15 μM",
+    "berberine_uM": 15,
+    "evodiamine_uM": 0,
+    "printed_percent": {
+      "G0_G1": "37.00",
+      "G2_M": "23.86",
+      "S": "39.15"
+    }
+  },
+  {
+    "group": "Ber 30 μM",
+    "berberine_uM": 30,
+    "evodiamine_uM": 0,
+    "printed_percent": {
+      "G0_G1": "41.95",
+      "G2_M": "21.72",
+      "S": "36.33"
+    }
+  },
+  {
+    "group": "Evo 45 μM",
+    "berberine_uM": 0,
+    "evodiamine_uM": 45,
+    "printed_percent": {
+      "G0_G1": "3.14",
+      "G2_M": "73.27",
+      "S": "23.59"
+    }
+  },
+  {
+    "group": "Ber 1 μM+ Evo 45 μM",
+    "berberine_uM": 1,
+    "evodiamine_uM": 45,
+    "printed_percent": {
+      "G0_G1": "5.64",
+      "G2_M": "67.41",
+      "S": "26.95"
+    }
+  },
+  {
+    "group": "Ber 5 μM+ Evo 45 μM",
+    "berberine_uM": 5,
+    "evodiamine_uM": 45,
+    "printed_percent": {
+      "G0_G1": "7.81",
+      "G2_M": "64.83",
+      "S": "27.35"
+    }
+  },
+  {
+    "group": "Ber 10 μM+ Evo 45 μM",
+    "berberine_uM": 10,
+    "evodiamine_uM": 45,
+    "printed_percent": {
+      "G0_G1": "8.17",
+      "G2_M": "62.96",
+      "S": "28.87"
+    }
+  },
+  {
+    "group": "Ber 15 μM+ Evo 45 μM",
+    "berberine_uM": 15,
+    "evodiamine_uM": 45,
+    "printed_percent": {
+      "G0_G1": "10.30",
+      "G2_M": "55.72",
+      "S": "33.98"
+    }
+  },
+  {
+    "group": "Ber 30 μM+ Evo 45 μM",
+    "berberine_uM": 30,
+    "evodiamine_uM": 45,
+    "printed_percent": {
+      "G0_G1": "22.89",
+      "G2_M": "42.76",
+      "S": "34.35"
+    }
+  }
+]

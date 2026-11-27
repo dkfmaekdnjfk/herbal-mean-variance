@@ -1,0 +1,582 @@
+{
+  "dose_order_micromolar": [
+    [
+      0,
+      0
+    ],
+    [
+      30,
+      0
+    ],
+    [
+      0,
+      0.8
+    ],
+    [
+      30,
+      0.8
+    ]
+  ],
+  "endpoints": [
+    {
+      "table": 2,
+      "pdf_page": 4,
+      "printed_page": 101,
+      "cell_line": "HCT116",
+      "endpoint": "cell_viability",
+      "unit": "%",
+      "primary": true,
+      "n": 3,
+      "replicate_structure": "not_resolved_from_published_methods",
+      "means": [
+        100.0,
+        83.5,
+        86.22,
+        56.04
+      ],
+      "sds": [
+        2.36,
+        1.85,
+        6.32,
+        9.91
+      ],
+      "printed_cells": [
+        "100.00 ± 2.36",
+        "83.50 ± 1.85",
+        "86.22 ± 6.32",
+        "56.04 ± 9.91"
+      ],
+      "mean_rounding_half": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ]
+    },
+    {
+      "table": 2,
+      "pdf_page": 4,
+      "printed_page": 101,
+      "cell_line": "RKO",
+      "endpoint": "cell_viability",
+      "unit": "%",
+      "primary": true,
+      "n": 3,
+      "replicate_structure": "not_resolved_from_published_methods",
+      "means": [
+        100.0,
+        97.21,
+        96.21,
+        65.18
+      ],
+      "sds": [
+        4.75,
+        5.77,
+        0.51,
+        4.34
+      ],
+      "printed_cells": [
+        "100.00 ± 4.75",
+        "97.21 ± 5.77",
+        "96.21 ± 0.51",
+        "65.18 ± 4.34"
+      ],
+      "mean_rounding_half": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ]
+    },
+    {
+      "table": 3,
+      "pdf_page": 4,
+      "printed_page": 101,
+      "cell_line": "HCT116",
+      "endpoint": "wound_closure",
+      "unit": "%",
+      "primary": false,
+      "n": 3,
+      "replicate_structure": "three_observed_fields_not_established_biological_repeats",
+      "means": [
+        39.22,
+        33.03,
+        31.53,
+        3.9
+      ],
+      "sds": [
+        3.14,
+        2.79,
+        1.92,
+        1.21
+      ],
+      "printed_cells": [
+        "39.22 ± 3.14",
+        "33.03 ± 2.79",
+        "31.53 ± 1.92",
+        "3.90 ± 1.21"
+      ],
+      "mean_rounding_half": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ]
+    },
+    {
+      "table": 3,
+      "pdf_page": 4,
+      "printed_page": 101,
+      "cell_line": "RKO",
+      "endpoint": "wound_closure",
+      "unit": "%",
+      "primary": false,
+      "n": 3,
+      "replicate_structure": "three_observed_fields_not_established_biological_repeats",
+      "means": [
+        50.07,
+        49.07,
+        49.56,
+        13.3
+      ],
+      "sds": [
+        2.93,
+        4.34,
+        3.62,
+        1.84
+      ],
+      "printed_cells": [
+        "50.07 ± 2.93",
+        "49.07 ± 4.34",
+        "49.56 ± 3.62",
+        "13.30 ± 1.84"
+      ],
+      "mean_rounding_half": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ]
+    },
+    {
+      "table": 4,
+      "pdf_page": 5,
+      "printed_page": 102,
+      "cell_line": "HCT116",
+      "endpoint": "migration_count",
+      "unit": "cells",
+      "primary": false,
+      "n": 3,
+      "replicate_structure": "three_observed_fields_not_established_biological_repeats",
+      "means": [
+        3941.0,
+        3667.0,
+        3637.0,
+        1978.0
+      ],
+      "sds": [
+        264.0,
+        237.0,
+        158.0,
+        125.0
+      ],
+      "printed_cells": [
+        "3941 ± 264",
+        "3667 ± 237",
+        "3637 ± 158",
+        "1978 ± 125"
+      ],
+      "mean_rounding_half": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "table": 4,
+      "pdf_page": 5,
+      "printed_page": 102,
+      "cell_line": "RKO",
+      "endpoint": "migration_count",
+      "unit": "cells",
+      "primary": false,
+      "n": 3,
+      "replicate_structure": "three_observed_fields_not_established_biological_repeats",
+      "means": [
+        4074.0,
+        3936.0,
+        3876.0,
+        2942.0
+      ],
+      "sds": [
+        129.0,
+        60.0,
+        61.0,
+        82.0
+      ],
+      "printed_cells": [
+        "4074 ± 129",
+        "3936 ± 60",
+        "3876 ± 61",
+        "2942 ± 82"
+      ],
+      "mean_rounding_half": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "table": 5,
+      "pdf_page": 5,
+      "printed_page": 102,
+      "cell_line": "HCT116",
+      "endpoint": "invasion_count",
+      "unit": "cells",
+      "primary": false,
+      "n": 3,
+      "replicate_structure": "three_observed_fields_not_established_biological_repeats",
+      "means": [
+        5230.0,
+        5089.0,
+        4820.0,
+        2639.0
+      ],
+      "sds": [
+        144.0,
+        124.0,
+        59.0,
+        290.0
+      ],
+      "printed_cells": [
+        "5230 ± 144",
+        "5089 ± 124",
+        "4820 ± 59",
+        "2639 ± 290"
+      ],
+      "mean_rounding_half": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "table": 5,
+      "pdf_page": 5,
+      "printed_page": 102,
+      "cell_line": "RKO",
+      "endpoint": "invasion_count",
+      "unit": "cells",
+      "primary": false,
+      "n": 3,
+      "replicate_structure": "three_observed_fields_not_established_biological_repeats",
+      "means": [
+        4602.0,
+        4231.0,
+        4143.0,
+        2645.0
+      ],
+      "sds": [
+        143.0,
+        175.0,
+        150.0,
+        226.0
+      ],
+      "printed_cells": [
+        "4602 ± 143",
+        "4231 ± 175",
+        "4143 ± 150",
+        "2645 ± 226"
+      ],
+      "mean_rounding_half": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "table": 6,
+      "pdf_page": 6,
+      "printed_page": 103,
+      "cell_line": "HCT116",
+      "endpoint": "PI3K_expression",
+      "unit": "ratio_to_beta_actin",
+      "primary": false,
+      "n": 3,
+      "replicate_structure": "not_resolved_from_published_methods",
+      "means": [
+        0.95,
+        0.96,
+        0.97,
+        0.59
+      ],
+      "sds": [
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "printed_cells": [
+        "0.95 ± 0.01",
+        "0.96 ± 0.01",
+        "0.97 ± 0.01",
+        "0.59 ± 0.01"
+      ],
+      "mean_rounding_half": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ]
+    },
+    {
+      "table": 6,
+      "pdf_page": 6,
+      "printed_page": 103,
+      "cell_line": "HCT116",
+      "endpoint": "Akt_expression",
+      "unit": "ratio_to_beta_actin",
+      "primary": false,
+      "n": 3,
+      "replicate_structure": "not_resolved_from_published_methods",
+      "means": [
+        0.97,
+        0.96,
+        0.84,
+        0.62
+      ],
+      "sds": [
+        0.03,
+        0.02,
+        0.06,
+        0.04
+      ],
+      "printed_cells": [
+        "0.97 ± 0.03",
+        "0.96 ± 0.02",
+        "0.84 ± 0.06",
+        "0.62 ± 0.04"
+      ],
+      "mean_rounding_half": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ]
+    },
+    {
+      "table": 6,
+      "pdf_page": 6,
+      "printed_page": 103,
+      "cell_line": "HCT116",
+      "endpoint": "E-cadherin_expression",
+      "unit": "ratio_to_beta_actin",
+      "primary": false,
+      "n": 3,
+      "replicate_structure": "not_resolved_from_published_methods",
+      "means": [
+        0.98,
+        0.98,
+        0.97,
+        1.21
+      ],
+      "sds": [
+        0.01,
+        0.01,
+        0.04,
+        0.01
+      ],
+      "printed_cells": [
+        "0.98 ± 0.01",
+        "0.98 ± 0.01",
+        "0.97 ± 0.04",
+        "1.21 ± 0.01"
+      ],
+      "mean_rounding_half": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ]
+    },
+    {
+      "table": 6,
+      "pdf_page": 6,
+      "printed_page": 103,
+      "cell_line": "HCT116",
+      "endpoint": "N-cadherin_expression",
+      "unit": "ratio_to_beta_actin",
+      "primary": false,
+      "n": 3,
+      "replicate_structure": "not_resolved_from_published_methods",
+      "means": [
+        0.94,
+        0.94,
+        0.91,
+        0.59
+      ],
+      "sds": [
+        0.02,
+        0.02,
+        0.04,
+        0.01
+      ],
+      "printed_cells": [
+        "0.94 ± 0.02",
+        "0.94 ± 0.02",
+        "0.91 ± 0.04",
+        "0.59 ± 0.01"
+      ],
+      "mean_rounding_half": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ]
+    },
+    {
+      "table": 7,
+      "pdf_page": 6,
+      "printed_page": 103,
+      "cell_line": "RKO",
+      "endpoint": "PI3K_expression",
+      "unit": "ratio_to_beta_actin",
+      "primary": false,
+      "n": 3,
+      "replicate_structure": "not_resolved_from_published_methods",
+      "means": [
+        0.96,
+        0.95,
+        0.96,
+        0.44
+      ],
+      "sds": [
+        0.02,
+        0.01,
+        0.01,
+        0.02
+      ],
+      "printed_cells": [
+        "0.96 ± 0.02",
+        "0.95 ± 0.01",
+        "0.96 ± 0.01",
+        "0.44 ± 0.02"
+      ],
+      "mean_rounding_half": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ]
+    },
+    {
+      "table": 7,
+      "pdf_page": 6,
+      "printed_page": 103,
+      "cell_line": "RKO",
+      "endpoint": "Akt_expression",
+      "unit": "ratio_to_beta_actin",
+      "primary": false,
+      "n": 3,
+      "replicate_structure": "not_resolved_from_published_methods",
+      "means": [
+        0.97,
+        0.95,
+        0.8,
+        0.53
+      ],
+      "sds": [
+        0.01,
+        0.01,
+        0.02,
+        0.04
+      ],
+      "printed_cells": [
+        "0.97 ± 0.01",
+        "0.95 ± 0.01",
+        "0.80 ± 0.02",
+        "0.53 ± 0.04"
+      ],
+      "mean_rounding_half": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ]
+    },
+    {
+      "table": 7,
+      "pdf_page": 6,
+      "printed_page": 103,
+      "cell_line": "RKO",
+      "endpoint": "E-cadherin_expression",
+      "unit": "ratio_to_beta_actin",
+      "primary": false,
+      "n": 3,
+      "replicate_structure": "not_resolved_from_published_methods",
+      "means": [
+        0.96,
+        0.98,
+        0.98,
+        1.33
+      ],
+      "sds": [
+        0.03,
+        0.01,
+        0.02,
+        0.04
+      ],
+      "printed_cells": [
+        "0.96 ± 0.03",
+        "0.98 ± 0.01",
+        "0.98 ± 0.02",
+        "1.33 ± 0.04"
+      ],
+      "mean_rounding_half": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ]
+    },
+    {
+      "table": 7,
+      "pdf_page": 6,
+      "printed_page": 103,
+      "cell_line": "RKO",
+      "endpoint": "N-cadherin_expression",
+      "unit": "ratio_to_beta_actin",
+      "primary": false,
+      "n": 3,
+      "replicate_structure": "not_resolved_from_published_methods",
+      "means": [
+        0.98,
+        0.95,
+        0.93,
+        0.47
+      ],
+      "sds": [
+        0.02,
+        0.02,
+        0.01,
+        0.03
+      ],
+      "printed_cells": [
+        "0.98 ± 0.02",
+        "0.95 ± 0.02",
+        "0.93 ± 0.01",
+        "0.47 ± 0.03"
+      ],
+      "mean_rounding_half": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "title": "연화청온 후보 선정과 평가의 분리",
+  "locked_at": "2026-11-01T10:59:13+09:00",
+  "design_status": "locked_before_new_split_generation_or_fitting; existing results known; not prospectively registered",
+  "question": "학습 batch에서 고른 음의 성분쌍 기여가 선정에 쓰지 않은 batch에서도 유지되는가?",
+  "input": "results/final/261018_lianhua_pair/published_measurements.csv",
+  "input_sha256": "268e781eb054e998a6dbe4005a6bdec6370c0fdaee51bdfce5460432c74ebc35",
+  "source_tables": [
+    "Zhou2021 Supplementary Table S3: 40 batch × 7 contents mg/g",
+    "Table 3: printed PT U/µg"
+  ],
+  "response": "potency_PT_U_per_ug_as_printed",
+  "features": [
+    "chlorogenic_acid",
+    "rutin",
+    "forsythoside_A",
+    "phillyrin",
+    "isochlorogenic_acid_C",
+    "isochlorogenic_acid_B",
+    "caffeic_acid"
+  ],
+  "existing_candidate": [
+    2,
+    5
+  ],
+  "existing_candidate_role": "comparison only; does not determine selection",
+  "model": {
+    "fit_function": "code/scripts/261006_candidate_verification/model_audit.py:fit",
+    "alpha": 1.0,
+    "nuisance": "intercept only",
+    "scaling": "training sample SD ddof=1; beta back-transformed to mg/g",
+    "response_rule": "printed PT; S05/S27 not swapped or replaced; no log"
+  },
+  "splits": {
+    "generator": "numpy.random.Generator(PCG64)",
+    "seed": 20261101,
+    "unique_unordered_partitions": 1000,
+    "primary_train_n": 20,
+    "primary_test_n": 20,
+    "both_orientations": true,
+    "evaluations_per_scenario": 2000,
+    "assignment": "batch row jointly carries content and response; input sorted S01..S40; sample permutations independent of response",
+    "duplicate_rule": "canonical sorted halves; reject duplicate unordered partitions"
+  },
+  "scenarios": [
+    "all_40",
+    "remove_S40_same_partitions"
+  ],
+  "sensitivity": "Remove S40 only from its assigned side; train/test sizes 19/20 or 20/19. Not a correction for common reference error.",
+  "selection": {
+    "eligible_pairs": "all 21 i<j in fixed feature order",
+    "score": "2*beta_i*beta_j*sample_cov_train_ij; original (U/µg)^2 units",
+    "rule": "smallest strictly negative score; if none, no candidate",
+    "ties": "exact equality: first i then j in fixed feature order; no outcome-driven tolerance"
+  },
+  "evaluation": {
+    "primary": "selected pair term on held-out content covariance with training beta frozen; sign frequency and q025/q50/q975",
+    "magnitude": "pair_sum_variance/(beta_i^2*test_var_i + beta_j^2*test_var_j), artificial covariance-zero comparison; not add-on variance ratio",
+    "fixed_candidate": "same training beta, evaluate fixed pair (2,5) train and held-out; selection frequency and rank",
+    "whole_model": "test diagonal sum, all 21 pair terms, predicted variance; observed variance=residual variance+predicted variance+2cov; prediction squared error versus training-mean baseline",
+    "summaries": "all splits, selected-pair strata, test-side S40 strata; no chosen best split",
+    "no_candidate": "count explicitly; selected-pair summaries conditional on selection; fixed candidate and prediction summaries include all evaluations"
+  },
+  "inference": "No p-values or confidence intervals. Quantiles and frequencies summarize dependent partitions of the same 40 batches; no independent replication claim or population probability.",
+  "not_identified": [
+    "component causal effects",
+    "A versus same A+B",
+    "biological separation of saturation and cancellation",
+    "external-batch generalization",
+    "prior literature-wide selection error"
+  ],
+  "preservation": "Do not call existing main_analysis/bootstrap/exclusions/cross_validation. Import fit only. Preserve all existing results and manuscripts.",
+  "outputs": [
+    "partitions.json",
+    "input_source_audit.json",
+    "split_evaluations.csv",
+    "pair_terms.csv",
+    "coefficients.csv",
+    "predictions.csv",
+    "summary.json",
+    "candidate_summary.csv",
+    "report.md",
+    "report.html",
+    "analysis_metadata.json",
+    "verification.json"
+  ],
+  "interpretation_rule": "Report pair replacement, sign reversals, whole-model result and weak prediction alongside maintained negative terms; neither selected pair nor original pair must pass to retain other evidence."
+}

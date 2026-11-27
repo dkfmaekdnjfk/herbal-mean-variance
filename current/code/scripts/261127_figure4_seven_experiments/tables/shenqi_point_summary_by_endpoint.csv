@@ -1,0 +1,21 @@
+group,points,round_flag,extreme_flag,either,gray_points,gray_round_or_extreme,gray_not_secured_by_rounding,gray_touch_boundary,gray_mean_sign_by_rounding,mean_sign_by_rounding
+shenqi_lishengzhi2004|表1|左股骨 BMD,2,0,0,0,0,0,0,0,0,0
+shenqi_lishengzhi2004|表2|CT,2,0,0,0,1,0,0,0,0,0
+shenqi_lishengzhi2004|表2|T,2,0,0,0,0,0,0,0,0,0
+shenqi_lishengzhi2004|表3|s-Ca,2,0,0,0,0,0,0,0,0,0
+shenqi_lishengzhi2004|表3|s-P,2,0,0,0,0,0,0,0,0,0
+shenqi_lishengzhi2004|表3|s-ALP,2,0,0,0,2,0,0,0,0,0
+shenqi_lishengzhi2004|表3|s-ACP,2,0,0,0,1,0,0,0,0,0
+shenqi_lishengzhi2004|表4|Ca,2,0,0,0,2,0,0,0,0,0
+shenqi_lishengzhi2004|表4|P,2,0,0,0,0,0,0,0,0,0
+shenqi_lishengzhi2004|表5|最大载量,2,0,0,0,0,0,0,0,0,0
+shenqi_lishengzhi2004|表5|弹性模量,2,0,0,0,1,0,0,0,0,0
+shenqi_lishengzhi2004|表5|最大挠度,2,0,0,0,0,0,0,0,0,0
+shenqi_lishengzhi2004|表6|TBV,2,0,0,0,0,0,0,0,0,0
+shenqi_lishengzhi2004|表6|TRS,2,0,0,0,0,0,0,0,0,0
+shenqi_lishengzhi2004|表6|TFS,2,0,0,0,1,0,0,0,0,0
+shenqi_lishengzhi2004|表6|AFS,2,0,0,0,0,0,0,0,0,0
+shenqi_lishengzhi2004|表6|MAR,2,0,0,0,2,0,0,0,0,0
+shenqi_lishengzhi2004|表6|BFR,2,0,0,0,1,0,0,0,0,0
+shenqi_lishengzhi2004|表7|TGF-β1,2,0,0,0,2,0,0,0,0,0
+shenqi_lishengzhi2004|表7|bFGF,2,0,0,0,0,0,0,0,0,0

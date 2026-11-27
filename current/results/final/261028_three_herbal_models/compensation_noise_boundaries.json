@@ -1,0 +1,68 @@
+{
+  "extraction": {
+    "0.0": {
+      "status": "crossing",
+      "q": 0.5696020579467223
+    },
+    "0.5": {
+      "status": "beyond-grid",
+      "q": null
+    },
+    "1.0": {
+      "status": "beyond-grid",
+      "q": null
+    },
+    "1.5": {
+      "status": "beyond-grid",
+      "q": null
+    },
+    "2.0": {
+      "status": "beyond-grid",
+      "q": null
+    }
+  },
+  "ph": {
+    "0.0": {
+      "status": "beyond-grid",
+      "q": null
+    },
+    "0.5": {
+      "status": "beyond-grid",
+      "q": null
+    },
+    "1.0": {
+      "status": "beyond-grid",
+      "q": null
+    },
+    "1.5": {
+      "status": "beyond-grid",
+      "q": null
+    },
+    "2.0": {
+      "status": "beyond-grid",
+      "q": null
+    }
+  },
+  "modulation": {
+    "0.0": {
+      "status": "crossing",
+      "q": 0.2338330229639905
+    },
+    "0.5": {
+      "status": "crossing",
+      "q": 0.46415609390791357
+    },
+    "1.0": {
+      "status": "crossing",
+      "q": 0.5123739119265156
+    },
+    "1.5": {
+      "status": "crossing",
+      "q": 0.5311755279387944
+    },
+    "2.0": {
+      "status": "crossing",
+      "q": 0.5404686671317538
+    }
+  }
+}

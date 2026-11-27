@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "local_links_and_wikilinks_checked": 61,
+  "math_delimiters_balanced": true,
+  "korean_text_kana_check": true,
+  "flow_javascript_syntax": "passed",
+  "original_files_sha256_unchanged": true,
+  "overview_pending_changes": [
+    "담당 작업 갱신: analysis"
+  ],
+  "concurrent_review": "Change flags retained; other sessions not silently acknowledged.",
+  "scope": "New Figure 6 manuscript sections, detailed Methods, EXP, role plan and flow card. External DOI availability and browser rendering not tested."
+}

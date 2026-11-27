@@ -1,0 +1,7 @@
+key,group,role,component,dose,dose_unit,dose_text,src_line
+cnki:Nie2022_JinquegenShenxiao_thesis,S,정상,,,,假手术组仅切开皮肤及肌层后缝合；1%CMC 10ml/kg,642
+cnki:Nie2022_JinquegenShenxiao_thesis,A0B0,모델,,,,模型组 1%CMC溶液 10ml/kg,642
+cnki:Nie2022_JinquegenShenxiao_thesis,EM,양성,恩格列净,10,mg/kg,Em组予恩格列净10mg kg,642
+cnki:Nie2022_JinquegenShenxiao_thesis,A1B1,투여,肾消通络方,15.3,g/kg,AIBI 组予肾消通络方 15.3g'kg,640
+cnki:Nie2022_JinquegenShenxiao_thesis,A0B1,투여,肾消通络方去金雀根,12.2,g/kg,AoBI组予肾消通络方去金雀根 12.2g'kg,641
+cnki:Nie2022_JinquegenShenxiao_thesis,A1B0,투여,金雀根,3.1,g/kg,A Bo组予金雀根 3.1g'kg,641

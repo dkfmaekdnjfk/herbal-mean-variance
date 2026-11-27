@@ -1,0 +1,19 @@
+Computed half_constant_0125
+Computed half_constant_05
+Computed hill_exponent_2
+Computed parallel_weight_0
+Computed parallel_weight_1
+Computed interaction_0
+Computed interaction_1
+Computed target_noise_0
+Computed target_noise_024
+Computed function_noise_0
+Computed function_noise_024
+Computed two_point
+Computed three_point
+Computed manufacture_absorption_positive
+Computed manufacture_absorption_negative
+Computed beta_02
+Computed beta_04
+Computed beta_06
+MATCH moments.csv 11286 rows

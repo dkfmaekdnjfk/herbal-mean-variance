@@ -1,0 +1,149 @@
+{
+  "created_at": "2026-11-12T00:13:42.640800+09:00",
+  "base": {
+    "d": 0,
+    "q": 0.05,
+    "s": 0.19,
+    "rho": 1,
+    "beta": 0.0,
+    "target2_weight": 0.55,
+    "target_noise": 0.12,
+    "function_noise": 0.12,
+    "interaction": 0.5,
+    "K": 3,
+    "a_dose": 1.0,
+    "candidate_dose": 1.0,
+    "beta_max": 0.8,
+    "reg_half": 0.25,
+    "uptake_max": 0.5,
+    "reg_exponent": 1.0
+  },
+  "variants": {
+    "half_constant_0125": {
+      "reg_half": 0.125
+    },
+    "half_constant_05": {
+      "reg_half": 0.5
+    },
+    "hill_exponent_2": {
+      "reg_exponent": 2.0
+    },
+    "parallel_weight_0": {
+      "target2_weight": 0.0
+    },
+    "parallel_weight_1": {
+      "target2_weight": 1.0
+    },
+    "interaction_0": {
+      "interaction": 0.0
+    },
+    "interaction_1": {
+      "interaction": 1.0
+    },
+    "target_noise_0": {
+      "target_noise": 0.0
+    },
+    "target_noise_024": {
+      "target_noise": 0.24
+    },
+    "function_noise_0": {
+      "function_noise": 0.0
+    },
+    "function_noise_024": {
+      "function_noise": 0.24
+    },
+    "two_point": {},
+    "three_point": {},
+    "manufacture_absorption_positive": {},
+    "manufacture_absorption_negative": {},
+    "beta_02": {
+      "beta_max": 0.2
+    },
+    "beta_04": {
+      "beta_max": 0.4
+    },
+    "beta_06": {
+      "beta_max": 0.6
+    }
+  },
+  "alphas": [
+    0.25,
+    0.5
+  ],
+  "betas": [
+    0.0,
+    0.8
+  ],
+  "q": [
+    0.0,
+    0.005,
+    0.01,
+    0.015,
+    0.02,
+    0.025,
+    0.03,
+    0.035,
+    0.04,
+    0.045,
+    0.05,
+    0.055,
+    0.06,
+    0.065,
+    0.07,
+    0.075,
+    0.08,
+    0.085,
+    0.09,
+    0.095,
+    0.1,
+    0.105,
+    0.11,
+    0.115,
+    0.12,
+    0.125,
+    0.13,
+    0.135,
+    0.14,
+    0.145,
+    0.15,
+    0.155,
+    0.16,
+    0.165,
+    0.17,
+    0.17500000000000002,
+    0.18,
+    0.185,
+    0.19,
+    0.195,
+    0.2,
+    0.20500000000000002,
+    0.21,
+    0.215,
+    0.22,
+    0.225,
+    0.23,
+    0.23500000000000001,
+    0.24,
+    0.245,
+    0.25,
+    0.255,
+    0.26,
+    0.265,
+    0.27,
+    0.275,
+    0.28
+  ],
+  "power": 15,
+  "seed": 261029,
+  "verification_power": 17,
+  "verification_seed": 261112,
+  "source_hashes": {
+    "results/final/261031_beta_ablation/moments.csv": "f94c67a174b1198a422d4e8017eac89c7aa1665471e86b0cffe30f8edfc4a267",
+    "code/scripts/261029_multilayer_candidates/model.py": "25ee60e43b8a2d7728e78cab80b2d832a5ae53209ca2bcc3c60ea2aa7a3e8cec",
+    "code/scripts/261029_multilayer_candidates/analyze.py": "ac43942ad1dbbfe521b08b7aabd49b1c33f3382f4caac98cdcc6740101807085",
+    "code/scripts/261112_model_assumptions/model.py": "7c1b465806bc0cad786af57911ff6180fa24e68bd3296397147e81efaec8f8da",
+    "code/scripts/261112_model_assumptions/DESIGN.md": "c0b9e729c9a438bf11d3d128d445a23009c598c71ade1f4b0ced4a9f88972434",
+    "code/scripts/261112_model_assumptions/run_analysis.py": "5ebe73c8ef08084b90b8d27f249df932002650b969920c15f2ee843739989ff7",
+    "code/scripts/261029_multilayer_minimal/model.py": "942f188eb50d7a3879cc865bef015b3ccddcaac31015df7d1d3583ba3f54adf0"
+  }
+}

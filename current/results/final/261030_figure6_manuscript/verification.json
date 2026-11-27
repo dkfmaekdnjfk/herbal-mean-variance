@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "source_rows_read": 11,
+  "figure6_rows_checked": 4,
+  "quadrature_n": 96,
+  "max_48_vs_96_difference": 9.159339953157541e-16,
+  "old_block_change_input": {
+    "extraction": 0.0,
+    "modulation": -0.06886574074074056
+  },
+  "eta0_modulation_crossing_x": 0.4114285714285715,
+  "original_files_unchanged": true,
+  "original_sha256": {
+    "code/scripts/261028_three_herbal_models/model.py": "92614dbcd62cc24489af02f7b3cf6b944681f9ef8fac170865e818164cac4b11",
+    "results/final/261030_theory_conditions/figure_connections.csv": "3584901ded9f195f298a5214f852e3ab1eae0e745b5b3ab877f01bc0482cbd09",
+    "code/scripts/261029_case_figures/plot_figures.py": "50d51a7f7a727c71eb5c2cc0fd778e3b94831cce1a436b1562891bcb9f40d6f6",
+    "results/final/261029_case_figures/figure6.png": "f2ce2e2a1ff5dc6dc9d2857f518b540bfccb87aba1eca1bed283f81cc3761c58",
+    "results/final/261029_case_figures/figure6.pdf": "e786095e28ffb0189ecdc96606195026aff99709a2990be08ba0c5a1abd303f0",
+    "results/final/261029_case_figures/figure6.svg": "22bab2e70d85e1654095918a74f31104592cc054f989e4875edcbf5ccf33d537"
+  }
+}

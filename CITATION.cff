@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the source studies when using the data or code."
+type: software
+title: "A Mean–Variance Evaluation Framework for Herb Addition: Conditions and Exploratory Application to Published Data — Extended Supplements and Code"
+authors:
+  - family-names: Cho
+    given-names: JongHyeok
+repository-code: "https://github.com/dkfmaekdnjfk/herbal-mean-variance"
+url: "https://github.com/dkfmaekdnjfk/herbal-mean-variance"
